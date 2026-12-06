@@ -8,31 +8,60 @@ Each line is a question the managing authority does not publish. They are not
 blockers: every one of them is recorded on the dashboard as unknown rather than
 guessed, which is the safe state. Making the call turns a blank into an answer.
 
-## 2027-04-16 — Saratoga, WY  `saratoga`
+## 2027-07-01 — Chitina, AK  `chitina`
 
-- **307-328-4200** — Managing authority, Rawlins Field Office, 307-328-4200.
+- **907-823-2242** — Elias National Park & Preserve (907-822-5234; Chitina Ranger Station 907-823-2242); BLM Glennallen Field Office (Liberty Falls, 907-822-3217)
+  <sub>authority</sub>
+- **907-822-3217** — Elias National Park & Preserve (907-822-5234; Chitina Ranger Station 907-823-2242); BLM Glennallen Field Office (Liberty Falls, 907-822-3217)
+  <sub>authority</sub>
+- **907-822-5234** — Elias National Park & Preserve (907-822-5234; Chitina Ranger Station 907-823-2242); BLM Glennallen Field Office (Liberty Falls, 907-822-3217)
+  <sub>authority</sub>
+- **907-822-3217** — BLM Glennallen Field Office (907-822-3217) holds the map and trail details per NPS.
   <sub>trails.0</sub>
-- **307-328-4200** — Rawlins Field Office 307-328-4200 would settle it.
-  <sub>trails.0</sub>
 
-## 2027-05-01 — Twin Falls, ID  `twin-falls`
+## 2027-07-03 — McCarthy / Kennecott, AK  `mccarthy`
 
-- **208-677-6600** — No road name, length, surface or difficulty is published; the Burley Field Office, 208-677-6600, would settle it.
+- **907-822-5234** — Stop at the Slana Ranger Station at Mile 0.2 for current road conditions, or call the park on 907-822-5234 first.
+  <sub>offroad.0</sub>
+
+## 2027-07-09 — Valdez, AK  `valdez`
+
+- **907-835-4526** — Valdez Parks & Rec, 907-835-4526.
+  <sub>dogs_needs_check.0</sub>
+
+## 2027-07-19 — Cooper Landing, AK  `cooper-landing`
+
+- **907-743-9500** — Chugach National Forest, 907-743-9500.
+  <sub>trails.3</sub>
+- **(907) 288-3178** — Seward Ranger District, (907) 288-3178.
+  <sub>dogs_unpublished.action</sub>
+- **907-288-3178** — Seward Ranger District 907-288-3178 for the state of the top five miles.
   <sub>offroad.2</sub>
-
-## 2027-05-03 — Stanley / Sawtooth NRA, ID  `sawtooth-nra`
-
-- **208-423-7500** — A call to the Sawtooth NF Supervisor's Office, 208-423-7500, would settle whether it is driveable in early May.
-  <sub>offroad.2</sub>
-
-## 2027-05-30 — Banff NP (Tunnel Mountain), AB  `banff`
-
-- **403-522-3833** — Do not plan a day on it; ring Lake Louise on 403-522-3833 for that week's conditions before considering it.
-  <sub>trails.5</sub>
-- **403-762-1550** — Keep dogs on leash and under physical control at all times.' The dogs page adds the caveat that 'Dogs are not allowed on some trails' and points at the trail restrictions list, so `dogs: true` below means 'permitted under the park-wide summer rule, no restriction found for this trail' — check the Important Bulletins page on arrival, 403-762-1550.
+- **907-743-9500** — Chugach National Forest Supervisor's Office, 907-743-9500, or the Seward Ranger District would settle it.
   <sub>dogs_stop_level</sub>
 
-## 2027-06-26 — Fairbanks / North Pole, AK  `fairbanks-1`
+## 2027-07-23 — Seward, AK  `seward`
+
+- **(907) 288-3178** — Ptarmigan Lake — Chugach NF, Seward Ranger District, (907) 288-3178.
+  <sub>dogs_needs_check.1</sub>
+- **907-288-3178** — Forest Service: "A 12 mile gravel road climbing from the Hope area to a high valley containing past and present mining activity." Seward Ranger District 907-288-3178 covers it.
+  <sub>offroad.0</sub>
+
+## 2027-08-01 — Homer, AK  `homer`
+
+- **907-235-3170** — Homer City Hall, 907-235-3170, parks@ci.homer.ak.us.
+  <sub>trails.5</sub>
+- **(907) 235-3130** — Phone the Homer City Clerk on (907) 235-3130 (clerk@cityofhomer-ak.gov) and ask for the trail dog rule in Homer City Code Title 20 — one call covers the Spit trail and Diamond Creek, since both are city-managed.
+  <sub>dogs_unpublished.action</sub>
+- **907-235-3170** — Homer City Hall, 907-235-3170 / parks@ci.homer.ak.us, would settle Bishop's Beach; Kachemak Bay State Park would settle the other two — and it matters, because a water taxi is involved and the operator's own dog policy is a second question on top of the park's.
+  <sub>dogs_stop_level</sub>
+
+## 2027-08-07 — Talkeetna, AK  `talkeetna`
+
+- **(907) 861-7801** — Phone the Matanuska-Susitna Borough on (907) 861-7801 and ask for Land & Resource Management (which matsu.gov/trails names as the trails contact) or Parks, Recreation, Trails & Library Services.
+  <sub>dogs_unpublished.action</sub>
+
+## 2027-08-23 — Fairbanks / North Pole, AK  `fairbanks-1`
 
 - **(907) 459-7307** — Boreal Forest and Seasonal Wetland Trail — ADF&G Creamer's Field, (907) 459-7307.
   <sub>dogs_needs_check.3</sub>
@@ -45,82 +74,19 @@ guessed, which is the safe state. Making the call turns a blank into an answer.
 - **907-451-2695** — Alaska State Parks' own trail record, carrying the agency's Northern Region contact number 907-451-2695.
   <sub>trails.0</sub>
 
-## 2027-07-03 — Talkeetna, AK  `talkeetna`
-
-- **(907) 861-7801** — Phone the Matanuska-Susitna Borough on (907) 861-7801 and ask for Land & Resource Management (which matsu.gov/trails names as the trails contact) or Parks, Recreation, Trails & Library Services.
-  <sub>dogs_unpublished.action</sub>
-
-## 2027-07-10 — Cooper Landing, AK  `cooper-landing`
-
-- **907-743-9500** — Chugach National Forest, 907-743-9500.
-  <sub>trails.3</sub>
-- **(907) 288-3178** — Seward Ranger District, (907) 288-3178.
-  <sub>dogs_unpublished.action</sub>
-- **907-288-3178** — Seward Ranger District 907-288-3178 for the state of the top five miles.
-  <sub>offroad.2</sub>
-- **907-743-9500** — Chugach National Forest Supervisor's Office, 907-743-9500, or the Seward Ranger District would settle it.
-  <sub>dogs_stop_level</sub>
-
-## 2027-07-14 — Seward, AK  `seward`
-
-- **(907) 288-3178** — Ptarmigan Lake — Chugach NF, Seward Ranger District, (907) 288-3178.
-  <sub>dogs_needs_check.1</sub>
-- **907-288-3178** — Forest Service: "A 12 mile gravel road climbing from the Hope area to a high valley containing past and present mining activity." Seward Ranger District 907-288-3178 covers it.
-  <sub>offroad.0</sub>
-
-## 2027-07-23 — Homer, AK  `homer`
-
-- **907-235-3170** — Homer City Hall, 907-235-3170, parks@ci.homer.ak.us.
-  <sub>trails.5</sub>
-- **(907) 235-3130** — Phone the Homer City Clerk on (907) 235-3130 (clerk@cityofhomer-ak.gov) and ask for the trail dog rule in Homer City Code Title 20 — one call covers the Spit trail and Diamond Creek, since both are city-managed.
-  <sub>dogs_unpublished.action</sub>
-- **907-235-3170** — Homer City Hall, 907-235-3170 / parks@ci.homer.ak.us, would settle Bishop's Beach; Kachemak Bay State Park would settle the other two — and it matters, because a water taxi is involved and the operator's own dog policy is a second question on top of the park's.
-  <sub>dogs_stop_level</sub>
-
-## 2027-08-10 — Valdez, AK  `valdez`
-
-- **907-835-4526** — Valdez Parks & Rec, 907-835-4526.
-  <sub>dogs_needs_check.0</sub>
-
-## 2027-08-15 — Chitina, AK  `chitina`
-
-- **907-822-5234** — Elias National Park & Preserve (907-822-5234; Chitina Ranger Station 907-823-2242); BLM Glennallen Field Office (Liberty Falls, 907-822-3217)
-  <sub>authority</sub>
-- **907-823-2242** — Elias National Park & Preserve (907-822-5234; Chitina Ranger Station 907-823-2242); BLM Glennallen Field Office (Liberty Falls, 907-822-3217)
-  <sub>authority</sub>
-- **907-822-3217** — Elias National Park & Preserve (907-822-5234; Chitina Ranger Station 907-823-2242); BLM Glennallen Field Office (Liberty Falls, 907-822-3217)
-  <sub>authority</sub>
-- **907-822-3217** — BLM Glennallen Field Office (907-822-3217) holds the map and trail details per NPS.
-  <sub>trails.0</sub>
-
-## 2027-08-17 — McCarthy / Kennecott, AK  `mccarthy`
-
-- **907-822-5234** — Stop at the Slana Ranger Station at Mile 0.2 for current road conditions, or call the park on 907-822-5234 first.
-  <sub>offroad.0</sub>
-
-## 2027-08-23 — Fairbanks, AK (Dalton Hwy / Arctic Circle base)  `fairbanks-2`
-
-- **907-459-7307** — Alaska State Parks, Northern Area Office, Chena River SRA (907-451-2695); BLM Eastern Interior Field Office, White Mountains NRA (907-474-2200); ADF&G Creamer's Field Migratory Waterfowl Refuge (Farmhouse Visitor Center 907-459-7307)
-  <sub>authority</sub>
-- **907-474-2200** — Alaska State Parks, Northern Area Office, Chena River SRA (907-451-2695); BLM Eastern Interior Field Office, White Mountains NRA (907-474-2200); ADF&G Creamer's Field Migratory Waterfowl Refuge (Farmhouse Visitor Center 907-459-7307)
-  <sub>authority</sub>
-- **907-451-2695** — Alaska State Parks, Northern Area Office, Chena River SRA (907-451-2695); BLM Eastern Interior Field Office, White Mountains NRA (907-474-2200); ADF&G Creamer's Field Migratory Waterfowl Refuge (Farmhouse Visitor Center 907-459-7307)
-  <sub>authority</sub>
-- **907-451-2695** — Northern Area Office 907-451-2695.
-  <sub>trails.2</sub>
-- **907-474-2200** — Managing authority, Eastern Interior Field Office, 907-474-2200.
-  <sub>trails.3</sub>
-- **907-474-2200** — 907-474-2200 would settle it.
-  <sub>trails.3</sub>
-- **907-459-7307** — Whether the Boreal Forest Trail is open by 23 Aug 2027 — Farmhouse Visitor Center 907-459-7307.
-  <sub>trails.4</sub>
-
 ## 2027-09-17 — Dease Lake, BC  `dease-lake`
 
 - **250-771-4591** — BC Parks Stikine Area 250-771-4591 is the number that would settle all three, and is worth the call anyway to ask whether Telegraph Creek Road is in shape in mid-September.
   <sub>trails.0</sub>
 - **250-771-4591** — Two numbers settle it: Edziza Trails direct, and BC Parks Stikine Area 250-771-4591.
   <sub>trails.1</sub>
+
+## 2027-09-28 — Banff NP (Tunnel Mountain), AB  `banff`
+
+- **403-522-3833** — Do not plan a day on it; ring Lake Louise on 403-522-3833 for that week's conditions before considering it.
+  <sub>trails.5</sub>
+- **403-762-1550** — Keep dogs on leash and under physical control at all times.' The dogs page adds the caveat that 'Dogs are not allowed on some trails' and points at the trail restrictions list, so `dogs: true` below means 'permitted under the park-wide summer rule, no restriction found for this trail' — check the Important Bulletins page on arrival, 403-762-1550.
+  <sub>dogs_stop_level</sub>
 
 ## 2027-10-03 — Winthrop, WA (North Cascades)  `winthrop`
 
@@ -248,43 +214,55 @@ guessed, which is the safe state. Making the call turns a blank into an answer.
 - **970-529-4465** — Mesa Verde NP, 970-529-4465 — confirm the Mesa Top Loop Road is open by 15 April.
   <sub>scenicDrives_patch.0</sub>
 
-## 2028-04-30 — Salida, CO  `salida-co`
+## 2028-05-08 — Salida, CO  `salida-co`
 
 - **719-539-3591** — Salida Ranger District 719-539-3591 will say how far up CR 240 has melted out.
   <sub>offroad.1</sub>
 - **719-539-3591** — If the 50-inch limit applies to 1434A as well as 1434, this route is not legally driveable in the truck at all — phone the Salida Ranger District (719-539-3591) rather than assume.
   <sub>offroad.3</sub>
 
-## 2028-05-07 — Buena Vista, CO  `buena-vista-co`
+## 2028-05-12 — Buena Vista, CO  `buena-vista-co`
 
 - **719-539-4591** — The road, not the Forest Service, is Chaffee County's — Road and Bridge, 719-539-4591, is who to phone for the plough line.
   <sub>offroad.2</sub>
 
-## 2028-05-21 — Pinedale / Wind River Range, WY  `wind-river-ext`
+## 2028-05-20 — Saratoga, WY  `saratoga`
+
+- **307-328-4200** — Managing authority, Rawlins Field Office, 307-328-4200.
+  <sub>trails.0</sub>
+- **307-328-4200** — Rawlins Field Office 307-328-4200 would settle it.
+  <sub>trails.0</sub>
+
+## 2028-05-25 — Pinedale / Wind River Range, WY  `wind-river-ext`
 
 - **307-367-4326** — The Forest publishes no mileage, difficulty or open date for the road — the Pinedale Ranger District (307-367-4326) and the MVUM are the authority for what is open.
   <sub>offroad.3</sub>
 - **(307) 367-4326** — Phone the Pinedale Ranger District, (307) 367-4326, before committing a day to it.
   <sub>scenicDrives_patch.0</sub>
 
-## 2028-05-28 — Scottsbluff, NE  `scottsbluff-ne`
+## 2028-05-29 — Twin Falls, ID  `twin-falls`
 
-- **308-436-3777** — The park's own number is 308-436-3777 — worth one call, since this is the only non-NPS walking at the stop.
-  <sub>trails.5</sub>
+- **208-677-6600** — No road name, length, surface or difficulty is published; the Burley Field Office, 208-677-6600, would settle it.
+  <sub>offroad.2</sub>
 
-## 2028-06-09 — Badlands/Wall, SD  `badlands-sd`
+## 2028-05-31 — Stanley / Sawtooth NRA, ID  `sawtooth-nra`
+
+- **208-423-7500** — A call to the Sawtooth NF Supervisor's Office, 208-423-7500, would settle whether it is driveable in early May.
+  <sub>offroad.2</sub>
+
+## 2028-06-19 — Badlands/Wall, SD  `badlands-sd`
 
 - **605-433-5361** — Road status by phone: 605-433-5361.
   <sub>offroad.0</sub>
 - **605-433-5361** — Phone 605-433-5361 for status.
   <sub>offroad.1</sub>
 
-## 2028-07-17 — Porcupine Mountains, MI  `porcupine-mountains-mi`
+## 2028-07-21 — Porcupine Mountains, MI  `porcupine-mountains-mi`
 
 - **906-885-5275** — Park office 906-885-5275.
   <sub>offroad.3</sub>
 
-## 2028-07-22 — Marquette, MI  `marquette-mi`
+## 2028-07-26 — Marquette, MI  `marquette-mi`
 
 - **906-486-4491** — The Road Commission publishes an All Season Roads list by township and a status line on 906-486-4491 opt.
   <sub>offroad.1</sub>
@@ -296,9 +274,9 @@ guessed, which is the safe state. Making the call turns a blank into an answer.
 
 ## 2028-09-18 — Perth/Merrickville, ON  `perth-on`
 
-- **613-264-7329** — 239; road emergency 613-264-7329.
-  <sub>offroad.0</sub>
 - **613-259-2398** — Manager of Public Works 613-259-2398 ext.
+  <sub>offroad.0</sub>
+- **613-264-7329** — 239; road emergency 613-264-7329.
   <sub>offroad.0</sub>
 
 ## 2028-09-23 — Lake Placid, NY  `lake-placid-ny`
@@ -343,3 +321,25 @@ guessed, which is the safe state. Making the call turns a blank into an answer.
 
 - **479-657-2335** — Phone Crystal Bridges Guest Services on 479-657-2335 and ask whether leashed dogs are allowed on the Art Trail and the wider museum trail network, and whether the rule differs on the paved North Forest / Orchard sections.
   <sub>dogs_unpublished.action</sub>
+
+## no date — fairbanks-2  `fairbanks-2`
+
+- **907-459-7307** — Alaska State Parks, Northern Area Office, Chena River SRA (907-451-2695); BLM Eastern Interior Field Office, White Mountains NRA (907-474-2200); ADF&G Creamer's Field Migratory Waterfowl Refuge (Farmhouse Visitor Center 907-459-7307)
+  <sub>authority</sub>
+- **907-474-2200** — Alaska State Parks, Northern Area Office, Chena River SRA (907-451-2695); BLM Eastern Interior Field Office, White Mountains NRA (907-474-2200); ADF&G Creamer's Field Migratory Waterfowl Refuge (Farmhouse Visitor Center 907-459-7307)
+  <sub>authority</sub>
+- **907-451-2695** — Alaska State Parks, Northern Area Office, Chena River SRA (907-451-2695); BLM Eastern Interior Field Office, White Mountains NRA (907-474-2200); ADF&G Creamer's Field Migratory Waterfowl Refuge (Farmhouse Visitor Center 907-459-7307)
+  <sub>authority</sub>
+- **907-451-2695** — Northern Area Office 907-451-2695.
+  <sub>trails.2</sub>
+- **907-474-2200** — Managing authority, Eastern Interior Field Office, 907-474-2200.
+  <sub>trails.3</sub>
+- **907-474-2200** — 907-474-2200 would settle it.
+  <sub>trails.3</sub>
+- **907-459-7307** — Whether the Boreal Forest Trail is open by 23 Aug 2027 — Farmhouse Visitor Center 907-459-7307.
+  <sub>trails.4</sub>
+
+## no date — scottsbluff-ne  `scottsbluff-ne`
+
+- **308-436-3777** — The park's own number is 308-436-3777 — worth one call, since this is the only non-NPS walking at the stop.
+  <sub>trails.5</sub>

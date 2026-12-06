@@ -80,7 +80,7 @@ if command -v python3 >/dev/null 2>&1; then
   # pass is nearly free and is what makes the output converged rather than
   # merely recent.
   for pass in 1 2; do
-    for s in build_strategy build_frozen build_light build_phonecraft build_drone build_passes build_legs build_costs build_petlog build_staynotes build_rigfit build_campfacts build_swaps build_bookings build_parks build_askbox; do
+    for s in build_strategy build_frozen build_light build_phonecraft build_drone build_passes build_legs build_costs build_petlog build_staynotes build_rigfit build_campfacts build_swaps build_bookings build_parks build_askbox build_parked; do
       [ -f "tools/$s.py" ] || continue
       [ "$pass" = 1 ] && say "Running $s.py ..."
       ( cd tools && python3 "$s.py" >/dev/null ) || fail "$s.py failed."

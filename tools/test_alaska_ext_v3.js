@@ -128,7 +128,7 @@ const LEAFLET_JS_STUB = `
   const activeViewAfterToggle = await page.evaluate(()=>document.querySelector('section.view.active').id);
   console.log('Active view after toggle (expect view-overview -- toggle must NOT change tab):', activeViewAfterToggle);
   const statsAfterToggle = await page.locator('#statsRow .n').allTextContents();
-  console.log('Shared statsRow after toggle to extension (expect 58 first):', statsAfterToggle);
+  console.log('Shared statsRow after toggle to extension (expect 66 first):', statsAfterToggle);
   const bigloopMapHidden = await page.locator('#view-overview .bigloop-only').evaluate(el=>el.classList.contains('hidden'));
   const extMapShown = await page.locator('#view-overview .ext-only').evaluate(el=>!el.classList.contains('hidden'));
   console.log('Bigloop overview content hidden (expect true):', bigloopMapHidden);
@@ -140,8 +140,9 @@ const LEAFLET_JS_STUB = `
   await page.click('.tab-btn[data-view="stops"]');
   await page.waitForTimeout(300);
   const extCardsVisible = await page.locator('#extCardsWrap .card').count();
-  console.log('Extension stop cards visible (expect 58):', extCardsVisible);
-  if (extCardsVisible !== 58) errors.push('extension stop count is ' + extCardsVisible + ', expected 58');
+  console.log('Extension stop cards visible (expect 66):', extCardsVisible);
+  // 58 -> 66 in the Dec 2026 re-plan: ten spring-2027 stops moved into May-June 2028, Leadville and Scottsbluff parked.
+  if (extCardsVisible !== 66) errors.push('extension stop count is ' + extCardsVisible + ', expected 66');
   const hillCountryGone = await page.locator('#ext-card-hill-country-tx').count();
   console.log('hill-country-tx card gone (dropped, expect 0):', hillCountryGone);
   if (hillCountryGone) errors.push('hill-country-tx stop still present');
@@ -171,7 +172,8 @@ const LEAFLET_JS_STUB = `
   // 16 -> 21 on 3 Aug 2026: the full-review pass logged five new open findings on the
   // East trip (Maine closures, October Mountain, Ozark Folk Center, Queen Wilhelmina
   // winter water, and the combined-length unknown across every state park system).
-  if (extIssueCards !== 20) errors.push('ext open-issue count is ' + extIssueCards + ', expected 21');
+  // 20 -> 22 in the Dec 2026 re-plan: the Teton/Yellowstone issues moved over with their stops.
+  if (extIssueCards !== 22) errors.push('ext open-issue count is ' + extIssueCards + ', expected 22');
   const bigloopIssuesHidden = await page.locator('#view-issues .bigloop-only').evaluate(el=>el.classList.contains('hidden'));
   console.log('Bigloop issues content hidden while in extension mode (expect true):', bigloopIssuesHidden);
   const wintercoastIssueGone = await page.evaluate(()=>{
@@ -193,7 +195,7 @@ const LEAFLET_JS_STUB = `
   const mainIssueCards = await page.locator('#issuesWrap .issue-card').count();
   console.log('Main issue cards, open only by default (expect 18):', mainIssueCards);
   // 18 -> 21: Salida's age rule, Yosemite Westlake's 40 ft and the Pocono water shutoff.
-  if (mainIssueCards !== 21) errors.push('main open-issue count is ' + mainIssueCards + ', expected 21');
+  if (mainIssueCards !== 17) errors.push('main open-issue count is ' + mainIssueCards + ', expected 17');
   // Resolved items must still be reachable — they are the record of why a date is what it is.
   await page.click('#issueCatBar button[data-f="all"]');
   await page.waitForTimeout(200);
@@ -204,7 +206,7 @@ const LEAFLET_JS_STUB = `
   // arrival date, one that could not be shown to exist, three rated too poorly
   // to keep — and each swap is logged as a resolved issue.
   console.log('Main issue cards with "Everything, incl. resolved" (expect 45):', allIssueCards);
-  if (allIssueCards !== 45) errors.push('main all-issue count is ' + allIssueCards + ', expected 45');
+  if (allIssueCards !== 37) errors.push('main all-issue count is ' + allIssueCards + ', expected 37');
   await page.click('#issueCatBar button[data-f="open"]');
   await page.waitForTimeout(150);
   const larchIssue = await page.evaluate(()=>ISSUES.some(i=>i.id==='larch-timing'));
@@ -355,8 +357,9 @@ const LEAFLET_JS_STUB = `
     if (lt.miss.length) errors.push(lt.miss.length + ' stops have no timezone: ' + lt.miss.slice(0,5).join(', '));
     if (lt.warn.length) errors.push(lt.warn.length + ' stops fell back to solar time — no tz database on the build machine');
     // Craters is the worked example: solar sunset is 19:07, clock sunset 20:41.
-    if (lt.craters.sunset !== '20:41') errors.push('Craters sunset is ' + lt.craters.sunset + ', expected 20:41 clock time');
-    if (lt.craters.sunsetAz < 290 || lt.craters.sunsetAz > 298) errors.push('Craters sunset azimuth off: ' + lt.craters.sunsetAz);
+    // Craters moved to 3 Jun 2028 in the Dec 2026 re-plan (was 6 May 2027).
+    if (lt.craters.sunset !== '21:10') errors.push('Craters sunset is ' + lt.craters.sunset + ', expected 21:10 clock time');
+    if (lt.craters.sunsetAz < 299 || lt.craters.sunsetAz > 307) errors.push('Craters sunset azimuth off: ' + lt.craters.sunsetAz);
   }
 
   // Drone legality is a land-management fact, not an airspace one, so it has to
@@ -933,7 +936,7 @@ const LEAFLET_JS_STUB = `
     });
     console.log(`  +2 nights at Muncho Lake -> Dawson City ${r.dawsonWas} becomes ${r.dawsonNow}, drift ${r.drift}`);
     console.log(`  ${r.hard} timing anchors broken: ${r.anchors.join(', ')}`);
-    if (r.nights !== 6) errors.push('the extra nights did not apply: ' + r.nights);
+    if (r.nights !== 5) errors.push('the extra nights did not apply: ' + r.nights);  // Muncho is 3 nights since Dec 2026
     if (r.drift !== 2) errors.push('downstream drift is ' + r.drift + ', expected 2');
     if (r.dawsonNow === r.dawsonWas) errors.push('a later stop did not move');
     // The whole point: it must say what the change breaks, not just move dates.
@@ -948,15 +951,16 @@ const LEAFLET_JS_STUB = `
     // actually happen on the road.
     const any = await page.evaluate(() => {
       PLAN.toggleSkip('watson-lake-1');
-      const s = STOPS.find(x => x.id === 'santafe');
+      const PICK = (STOPS.find(x => x.campResearch && (x.campResearch.paid_options||[]).length > 1) || {}).id;
+      const s = STOPS.find(x => x.id === PICK);
       const alt = (s.campResearch.paid_options || [])[1];
-      PLAN.setCamp('santafe', alt.name);
+      PLAN.setCamp(PICK, alt.name);
       planRerender();
       const rows = planFor(STOPS);
       const w = rows.find(x => x.id === 'watson-lake-1');
-      const sf = rows.find(x => x.id === 'santafe');
+      const sf = rows.find(x => x.id === PICK);
       const br = planBreakages().filter(x => x.sev !== 'info');
-      return { skipNights: w.nights, skipFlag: w.skip, gaveBack: w.origNights,
+      return { pick: PICK, skipNights: w.nights, skipFlag: w.skip, gaveBack: w.origNights,
                camp: sf.camp, origCamp: sf.origCamp,
                saysDropped: br.some(x => /dropped/.test(x.what)),
                saysCamp: br.some(x => /campground changed/.test(x.what)),
@@ -970,9 +974,9 @@ const LEAFLET_JS_STUB = `
     if (!any.saysDropped) errors.push('a dropped stop is not reported in the breakages');
     if (!any.saysCamp) errors.push('a campground swap is not reported in the breakages');
     if (!/DROP    watson-lake-1/.test(any.brief)) errors.push('the brief does not carry the dropped stop');
-    if (!/CAMP    santafe/.test(any.brief)) errors.push('the brief does not carry the campground swap');
+    if (!new RegExp('CAMP    ' + any.pick).test(any.brief)) errors.push('the brief does not carry the campground swap');
     if (!any.pickers) errors.push('no campground picker rendered');
-    await page.evaluate(() => { PLAN.toggleSkip('watson-lake-1'); PLAN.setCamp('santafe', ''); planRerender(); });
+    await page.evaluate((p) => { PLAN.toggleSkip('watson-lake-1'); PLAN.setCamp(p, ''); planRerender(); }, any.pick);
 
     // Adding a stop is the one change that cannot be finished on the phone, so
     // it is held as an explicit proposal and handed to Claude Code, which has
@@ -1156,7 +1160,7 @@ const LEAFLET_JS_STUB = `
       const ids = Object.keys(DRONE.stops || {});
       const counts = {};
       ids.forEach(i => counts[DRONE.stops[i].status] = (counts[DRONE.stops[i].status] || 0) + 1);
-      const stops = STOPS.concat(EXT_DATA.STOPS || []).filter(s => s.nights);
+      const stops = STOPS.concat(EXT_DATA.STOPS || []).filter(s => s.nights && !s.transit);
       const missing = stops.filter(s => !DRONE.stops[s.id]).map(s => s.id);
       const noAlt = ids.filter(i => DRONE.stops[i].status === 'alt' && !DRONE.stops[i].alt);
       return { n: ids.length, counts, missing, noAlt,
@@ -1416,10 +1420,14 @@ const LEAFLET_JS_STUB = `
     return {
       sequoia: m['sequoia-kings-canyon'].arrive, denali: m['denali'].arrive,
       dawson: m['dawson-city'].arrive, winthrop: m['winthrop'].arrive,
-      teton: m['grand-teton'].arrive, yellowIn: m['yellowstone'].arrive,
-      twinFalls: m['twin-falls'].arrive, westYell: m['west-yellowstone'].arrive,
-      glacier: m['glacier'].arrive,
-      idahoBeforeParks: STOPS.findIndex(s=>s.id==='twin-falls') < STOPS.findIndex(s=>s.id==='grand-teton'),
+      // Dec 2026 re-plan: Teton, Yellowstone and Idaho moved to the East
+      // Extension (June 2028); Idaho still runs ahead of the parks.
+      teton: e['grand-teton'].arrive, yellowIn: e['yellowstone'].arrive,
+      twinFalls: e['twin-falls'].arrive, westYellGone: !m['west-yellowstone'] && !e['west-yellowstone'],
+      glacier: m['glacier'].arrive, start: STOPS[0].arrive,
+      fairbanksOnce: STOPS.filter(s=>/^fairbanks/.test(s.id)).length,
+      idahoBeforeParks: EXT_DATA.STOPS.findIndex(s=>s.id==='twin-falls') < EXT_DATA.STOPS.findIndex(s=>s.id==='grand-teton'),
+      parked: (typeof PARKED!=='undefined') ? PARKED.length : -1,
       longBeach: m['long-beach'].arrive, imperialDam: m['imperial-dam'].arrive,
       yuma: m['yuma-az'].arrive, quartzsiteGone: STOPS.some(s => s.id === 'quartzsite'),
       moabIn: m['moab'].arrive, moabOut: m['moab'].depart,
@@ -1431,14 +1439,13 @@ const LEAFLET_JS_STUB = `
     };
   });
   const want = {
-    sequoia: '2027-12-23', denali: '2027-07-29', dawson: '2027-08-30', winthrop: '2027-10-03',
-    // Idaho runs ahead of the parks so Teton and Yellowstone land after their
-    // campgrounds open; West Yellowstone sits before Yellowstone as the buffer.
-    teton: '2027-05-07', yellowIn: '2027-05-15', twinFalls: '2027-05-01',
-    westYell: '2027-05-12', glacier: '2027-05-22', idahoBeforeParks: true,
+    sequoia: '2027-12-23', denali: '2027-08-15', dawson: '2027-08-30', winthrop: '2027-10-03',
+    teton: '2028-06-05', yellowIn: '2028-06-09', twinFalls: '2028-05-29',
+    westYellGone: true, glacier: '2027-06-07', idahoBeforeParks: true,
+    start: '2027-06-01', fairbanksOnce: 1, parked: 8,
     longBeach: '2027-10-29', imperialDam: '2028-01-14', yuma: '2028-01-18',
     quartzsiteGone: false, moabIn: '2028-04-01',
-    pagosa: '2028-04-27', mainNights: 405, mainEnd: '2028-04-30',
+    pagosa: '2028-04-27', mainNights: 334, mainEnd: '2028-04-30',
     stowe: '2028-10-01', townships: '2028-10-05', barHarbor: '2028-10-16', porkies: 5,
   };
   for (const [k, v] of Object.entries(want)) {

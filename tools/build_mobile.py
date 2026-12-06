@@ -101,6 +101,9 @@ DATA = {
  'bcnIssues': BCNDATA.get('issues') or [],
  'bcnLegNames': {'barcelona': BCNDATA.get('legName', 'Barcelona & Catalonia')},
  'bcnLegColors': {'barcelona': BCNDATA.get('legColor', '#d98a3c')},
+ # Stops taken off both routes, kept whole (tools/parked_db.json, build_parked.py).
+ 'parked': (json.loads((_ROOT/'tools'/'parked_db.json').read_text()).get('stops', [])
+            if (_ROOT/'tools'/'parked_db.json').exists() else []),
 }
 print(f"stops={len(DATA['stops'])} ext={len(DATA['ext'])} issues={len(DATA['issues'])} extIssues={len(DATA['extIssues'])}")
 print(f"legColors={len(LEGC)} extLegColors={len(EXTLEGC)}")
@@ -378,7 +381,7 @@ const TRIPS = {
   bigloop:    {stops:'stops', names:'legNames',   colors:'legColors',
                issues:'issues',    alerts:'legAlerts',    geom:'routeGeom',
                title:'Austin \u2192 Alaska Big Loop',
-               sub:'40ft coach + towed 4x4 \u00b7 dog & cat \u00b7 departs Mar 22, 2027'},
+               sub:'40ft coach + towed 4x4 \u00b7 dog & cat \u00b7 departs Jun 1, 2027'},
   ext:        {stops:'ext',   names:'extLegNames', colors:'extLegColors',
                issues:'extIssues', alerts:'extLegAlerts', geom:'extRouteGeom',
                title:'Northeast & Ozarks Extension',
@@ -564,7 +567,22 @@ function renderStops(){
     }
     out += cardHTML(s,i);
   });
+  out += parkedHTML();
   document.getElementById('stopsWrap').innerHTML = out;
+}
+function parkedHTML(){
+  // Only on the two road trips, not on the Cloudcroft / Barcelona one-offs.
+  const p = D.parked || [];
+  if(!p.length || (trip!=='bigloop' && trip!=='ext')) return '';
+  return '<div class="sechead">Not on the route — kept ('+p.length+')</div>' + p.map(function(x){
+    const s=x.stop, k=x.parked;
+    return '<details class="iss orange"><summary class="iss-t">'+esc(s.name)+'</summary>'+
+      '<div class="iss-s">was '+esc(k.wasArrive)+' · '+k.wasNights+' nights</div>'+
+      '<div class="iss-b"><b>Why:</b> '+esc(k.why)+'</div>'+
+      '<div class="iss-b"><b>Could go:</b> '+esc(k.whereNext)+'</div>'+
+      (s.camp?'<div class="iss-b"><b>Camp researched:</b> '+esc(s.camp)+'</div>':'')+
+      (s.blurb?'<div class="iss-b">'+esc(s.blurb)+'</div>':'')+'</details>';
+  }).join('');
 }
 function renderOffgrid(){
   const w = document.getElementById('offgridWrap');

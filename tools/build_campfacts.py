@@ -57,6 +57,14 @@ def ex(hh, decl, o='{', c='}'):
     raise ValueError('unterminated: ' + decl)
 
 
+
+def _parked_ids():
+    # Stops taken off the route keep their research in parked_db.json; records
+    # that name them are kept, not treated as errors (build_parked.py).
+    import json as _j, pathlib as _p
+    f = _p.Path(__file__).resolve().parent / 'parked_db.json'
+    return {x['stop']['id'] for x in _j.loads(f.read_text()).get('stops', [])} if f.exists() else set()
+
 def main():
     h = SRC.read_text()
     db = json.loads(DB.read_text())['stops']
@@ -64,6 +72,8 @@ def main():
     ext = json.loads(ex(h, 'const EXT_DATA ='))['STOPS']
     ids = {s['id'] for s in stops + ext}
 
+    parked = _parked_ids()
+    db = {k: v for k, v in db.items() if k not in parked}
     bad = [k for k in db if k not in ids]
     if bad:
         sys.exit('!! campfacts references unknown stop ids: ' + ', '.join(bad[:8]))

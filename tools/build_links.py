@@ -669,6 +669,14 @@ def check_no_duplicate_claims(db):
                  'would oscillate and never converge:\n  ' + '\n  '.join(bad))
 
 
+
+def _parked_ids():
+    # Stops taken off the route keep their research in parked_db.json; records
+    # that name them are kept, not treated as errors (build_parked.py).
+    import json as _j, pathlib as _p
+    f = _p.Path(__file__).resolve().parent / 'parked_db.json'
+    return {x['stop']['id'] for x in _j.loads(f.read_text()).get('stops', [])} if f.exists() else set()
+
 def main():
     db = json.loads(DB.read_text())
     check_no_duplicate_claims(db)
@@ -689,6 +697,7 @@ def main():
             continue
         apply_stop(index[sid], entry, log)
 
+    missing = [m for m in missing if m not in _parked_ids()]
     if missing:
         sys.exit('!! links_db.json names stops that do not exist: ' + ', '.join(missing))
 

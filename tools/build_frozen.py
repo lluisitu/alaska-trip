@@ -27,8 +27,8 @@ D = dt.date.fromisoformat
 #   hard  = a real-world gate. Miss it and the thing is gone or closed.
 #   soft  = a peak you want to be near. Missing it costs quality, not access.
 MAIN = [
- ('denali', 'soft', '2027-07-20', '2027-08-12',
-  'Past mosquito peak and late enough to give the Polychrome road repair a chance'),
+ ('denali', 'soft', '2027-07-20', '2027-08-20',
+  'Past mosquito peak (gone from most of the park by early August, per NPS) and into the start of fall colour at elevation; full Park Road bus service resumes in 2027'),
  ('dawson-city', 'hard', '2027-08-26', '2027-09-02',
   'Dempster tundra peaks Aug 25 - Sep 5, AND the Top of the World border closes Sep 15 for good'),
  ('winthrop', 'hard', '2027-09-28', '2027-10-05',
@@ -41,8 +41,8 @@ MAIN = [
   'First-come BLM ground, and the Yuma shop days after it are weekday-only - MLK Monday is Jan 17'),
  ('moab', 'hard', '2028-03-20', '2028-04-01',
   'Must be out before Easter Jeep Safari opens about Apr 8 and closes seven trails'),
- ('banff', 'soft', '2027-05-24', '2027-06-05',
-  'Parks Canada reservations; the campground has to be open and booked months ahead'),
+ ('banff', 'soft', '2027-09-20', '2027-10-02',
+  'Parks Canada reservations, booked on the winter launch morning; Tunnel Mountain Trailer Court closed 5 Oct in 2026, and Winthrop (larch) follows'),
 ]
 EAST = [
  ('badlands-sd', 'soft', '2028-06-01', '2028-06-20',

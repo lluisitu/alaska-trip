@@ -316,7 +316,7 @@ def main():
 
     out, counts, missing = {}, {}, []
     for s in stops:
-        if not s.get('nights'):
+        if not s.get('nights') or s.get('transit'):
             continue
         rec = D.get(s['id'])
         if not rec:

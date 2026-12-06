@@ -1,0 +1,3448 @@
+{
+ "_what": "Stops taken off both routes, kept whole so no research is lost. build_parked.py renders them in the \"Not on the route\" section of All Stops. To bring one back, move its \"stop\" object into STOPS or EXT_DATA.STOPS and re-date.",
+ "stops": [
+  {
+   "stop": {
+    "id": "bozeman",
+    "name": "Bozeman, MT",
+    "leg": "leg2",
+    "lat": 45.677,
+    "lng": -111.0429,
+    "nights": 2,
+    "arrive": "2027-05-20",
+    "depart": "2027-05-22",
+    "blurb": "Top paleontology collection, extensive T. rex/Triceratops specimens, living-history farm. Steep switchback climb to the giant concrete M overlooking Gallatin Valley; leashed dogs OK.",
+    "note": null,
+    "alltrails": [
+     {
+      "name": "Grotto Falls Trail",
+      "url": "https://www.alltrails.com/trail/us/montana/grotto-falls-trail",
+      "label": "Grotto Falls Trail",
+      "difficulty": "Easy",
+      "distance": "2.5 mi",
+      "rating": "4.8 (1318)",
+      "time": "1–1.5 hr"
+     },
+     {
+      "name": "Drinking Horse Mountain Trail",
+      "url": "https://www.alltrails.com/trail/us/montana/drinking-horse-mountain-trail",
+      "label": "Drinking Horse Mountain Trail",
+      "difficulty": "Moderate",
+      "distance": "2.4 mi",
+      "rating": "4.7 (4346)",
+      "time": "1.5–2 hr",
+      "dogs": true
+     },
+     {
+      "name": "College M and Bridger Foothills Trail",
+      "url": "https://www.alltrails.com/trail/us/montana/college-m-and-bridger-foothills-trail",
+      "label": "College M and Bridger Foothills Trail",
+      "difficulty": "Moderate",
+      "distance": "1.9 mi",
+      "rating": "4.7 (2724)",
+      "time": "1.5–2 hr",
+      "dogs": true
+     },
+     {
+      "name": "Triple Tree Trail",
+      "url": "https://www.alltrails.com/trail/us/montana/triple-tree-trail",
+      "label": "Triple Tree Trail",
+      "difficulty": "Moderate",
+      "distance": "5.5 mi",
+      "rating": "4.7 (1911)",
+      "time": "2.5–3 hr",
+      "dogs": true
+     },
+     {
+      "name": "Gallagator Linear Trail",
+      "url": "https://www.alltrails.com/trail/us/montana/gallagator-linear-trail",
+      "label": "Gallagator Linear Trail",
+      "difficulty": "Easy",
+      "distance": "2.3 mi",
+      "rating": "4.6 (855)",
+      "time": "0.5–1 hr",
+      "dogs": true
+     }
+    ],
+    "offroad": [
+     {
+      "name": "Fairy Lake Road (FSR 74)",
+      "url": "https://outsidebozeman.com/places/national-forests/gates-dates",
+      "season": "CLOSED FOR THIS STOP. The lower gate opens 1 June — \"Fairy Lake Rd. #74 and South Fork Bracket Rd. #631 - lower gates, June 1\". The stop is 20-22 May 2027, ten days early. Not a Forest Service source, so treat the exact date as indicative; the direction of the answer is not in doubt given the elevation.",
+      "note": "The rough road up the west side of the Bridger Range to Fairy Lake, north of Bozeman. Recorded because it is the obvious Bridger objective and it is the one nearby road that is definitely still gated during this stay — useful to know before driving out to find a locked gate.",
+      "rig": "truck"
+     },
+     {
+      "name": "Hyalite Canyon Road (FSR 62)",
+      "url": "https://www.fs.usda.gov/r01/custergallatin/newsroom/releases/hyalite-canyon-temporarily-close-spring-road-preservation",
+      "difficulty": "not published; the Forest Service notes only that during the spring closure the saturated roadbed \"cannot support the weight of motorized traffic\"",
+      "season": "OPEN ON THESE DATES, BUT ONLY JUST — THE TIGHTEST MARGIN ON THIS LEG. The Custer Gallatin publishes an annual spring closure of the Hyalite Canyon Recreation Corridor to all motorized vehicles \"from April 1 through May 15, with a scheduled reopening May 16.\" The stop is 20-22 May 2027, so the gate lifts four days before arrival. A late spring that pushes the reopening back takes the whole canyon out of this stop.",
+      "note": "The main recreation corridor south of Bozeman, in the Bozeman Ranger District. The closure protects the roadbed during spring break-up: \"As temperatures rise and snow melts, the ground beneath Hyalite Road becomes saturated.\" Non-motorized use is allowed throughout. No mileage or surface breakdown is published.",
+      "rig": "truck"
+     },
+     {
+      "name": "Portal Creek Road (FSR 984)",
+      "url": "https://outsidebozeman.com/places/national-forests/gates-dates",
+      "difficulty": "not published by the Forest Service",
+      "season": "PARTIAL CONFLICT, AND THE TWO AVAILABLE FIGURES DISAGREE. Outside Bozeman's gate-date list records a lower gate opening 16 May and an upper gate opening 16 June, which would put the lower section open and the upper shut on 20-22 May 2027. A separate community source states the road \"is gated near Highway 191 from December 2 through June 15th\" (https://www.bozemannet.com/forest_service_cabins/windy.php), which would make the whole road shut during the stay. Neither is a Forest Service page. Worth a call to the Bozeman Ranger District rather than a guess.",
+      "note": "Runs east off US-191 in the Gallatin Canyon into the southern Gallatin Range toward Windy Pass. The Outside Bozeman list is a 2017 compilation, so its dates are indicative rather than current.",
+      "rig": "truck"
+     },
+     {
+      "name": "Storm Castle Road (FSR 132)",
+      "url": "https://outsidebozeman.com/places/national-forests/gates-dates",
+      "season": "PARTIAL CONFLICT. The lower gate opens 16 May, the upper 16 June, with a further upper section opening 16 July — so on 20-22 May 2027 the lower road should be open and both upper sections shut. Not a Forest Service source, so treat the dates as indicative; the 16 May lower-gate pattern is corroborated by the official Hyalite reopening date.",
+      "note": "Off the Gallatin Canyon south of Bozeman, giving access to the Storm Castle and Rat Lake area. The three-stage gate structure means the driveable portion in late May is the lowest section only. No mileage, surface or difficulty published.",
+      "rig": "truck"
+     }
+    ],
+    "forum": "Best stop for laundry, groceries, RV/truck service, and reliable cell/Starlink signal on this leg.",
+    "camp": "Bozeman Hot Springs Campground",
+    "activities": [
+     {
+      "name": "Museum of the Rockies",
+      "when": "Weekday mornings, allow 2-3 hours",
+      "detail": "Top paleontology collection, extensive T. rex/Triceratops specimens, living-history farm.",
+      "entity": "Museum of the Rockies",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Museum_of_the_Rockies"
+       }
+      ]
+     },
+     {
+      "name": "The 'M' Trail / Drinking Horse Mountain",
+      "when": "Early morning before heat, lot fills by mid-morning",
+      "detail": "Steep switchback climb to the giant concrete M overlooking Gallatin Valley; leashed dogs OK.",
+      "entity": "Bridger Range",
+      "links": [
+       {
+        "label": "Wikipedia — Bridger Range",
+        "url": "https://en.wikipedia.org/wiki/Bridger_Range"
+       }
+      ]
+     },
+     {
+      "name": "Livingston is a worthwhile small-town side trip if energy permits.",
+      "entity": "Livingston, Montana",
+      "links": [
+       {
+        "label": "Wikipedia — Livingston, MT",
+        "url": "https://en.wikipedia.org/wiki/Livingston%2C_Montana"
+       }
+      ]
+     },
+     {
+      "name": "Soak at the hot springs rather than adding another long drive."
+     }
+    ],
+    "nearbyTowns": [
+     {
+      "name": "Livingston, MT",
+      "distance": "~30 min / 26 mi",
+      "note": "Historic railroad town on the Yellowstone River with gallery/main-street character."
+     },
+     {
+      "name": "Three Forks, MT",
+      "distance": "~30 min / 30 mi",
+      "note": "Headwaters of the Missouri River, near Lewis & Clark Caverns."
+     },
+     {
+      "name": "Big Sky, MT",
+      "distance": "~45 min / 45 mi",
+      "note": "Mountain resort town on the way toward Yellowstone's West Entrance."
+     }
+    ],
+    "poi": [
+     {
+      "name": "Museum of the Rockies",
+      "lat": 45.6598,
+      "lng": -111.0448,
+      "type": "sight"
+     },
+     {
+      "name": "'M' Trail Trailhead",
+      "lat": 45.7086,
+      "lng": -110.9934,
+      "type": "trail"
+     },
+     {
+      "name": "Downtown Bozeman Main Street",
+      "lat": 45.6793,
+      "lng": -111.0373,
+      "type": "town"
+     },
+     {
+      "name": "Bozeman",
+      "lat": 45.6793,
+      "lng": -111.0373,
+      "type": "saved"
+     },
+     {
+      "name": "Helena",
+      "lat": 46.5891,
+      "lng": -112.0391,
+      "type": "saved"
+     },
+     {
+      "name": "Lewis & Clark Caverns State Park",
+      "lat": 45.8342,
+      "lng": -111.8628,
+      "type": "saved"
+     },
+     {
+      "name": "Virginia City",
+      "lat": 45.2938,
+      "lng": -111.9461,
+      "type": "saved"
+     },
+     {
+      "name": "Pioneer Mountains Scenic Byway",
+      "lat": 45.7885,
+      "lng": -112.9584,
+      "type": "saved"
+     },
+     {
+      "name": "Big Hole River",
+      "lat": 45.6965,
+      "lng": -112.7482,
+      "type": "saved"
+     },
+     {
+      "name": "Montana RV pin (45.212987, -110.900338)",
+      "lat": 45.213,
+      "lng": -110.9003,
+      "type": "saved"
+     },
+     {
+      "name": "Galena Gulch Campground",
+      "lat": 46.2541,
+      "lng": -112.1828,
+      "type": "saved"
+     },
+     {
+      "name": "Montana RV pin (45.9266, -112.4055)",
+      "lat": 45.9266,
+      "lng": -112.4055,
+      "type": "saved"
+     }
+    ],
+    "weather": {
+     "flag": "green",
+     "reason": "No known seasonal-access conflict for this stop's scheduled dates."
+    },
+    "tempF": {
+     "avgMax": 65,
+     "avgMin": 42
+    },
+    "scenicDrives": [
+     {
+      "name": "Hyalite Canyon access is seasonal; obey gates and do not drive around snow closures.",
+      "url": "https://www.alltrails.com/trail/us/montana/hyalite-reservoir-road--2",
+      "rig": "truck"
+     }
+    ],
+    "campNotes": [
+     {
+      "t": "Request a site away from the highway, pool mechanical equipment, dumpsters, and group gathering areas.",
+      "k": "rig"
+     },
+     {
+      "t": "Use this short stay for supplies, tire and fluid checks, laundry, and a genuine rest period.",
+      "k": "rig"
+     }
+    ],
+    "campResearch": {
+     "verdict": "Book Bozeman Hot Springs Campground for the pool-adjacent convenience (wristbands included, short walk to the springs), but reserve a 50A full-hookup pull-through in the G/H/I/J or K rows specifically — site quality varies a lot row to row and it sits on a busy highway backed up to houses. Bozeman KOA is a solid, quieter big-rig-friendly backup if hot-springs access isn't the deciding factor.",
+     "paid_options": [
+      {
+       "name": "Bozeman Hot Springs Campground & RV Park",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Big-rig friendly; site specs list capacity up to 64 ft and a 43 ft rig was reported by a reviewer, so a 40ft coach fits. Pull-through sites: 30A water/electric (B-row), 30A full hookup back-in (C-row), 30/50A full hookup (G/H/I/J-rows), and 30/50A deluxe full-hookup back-in with concrete pad (K-row, best satellite reception). No official max-length figure published — call to confirm your specific pull-through will clear with the toad still hitched or unhitch first.",
+       "price_note": "~$80–$152/night depending on site/season (reviewers cite $100–$113 for standard/premium full-hookup sites); rates not published on-site, book via camplife.com reservation system.",
+       "pros": "Hot-springs wristbands included with stay; pools/fitness center essentially on-site; big-rig capable; multiple hookup tiers to choose from.",
+       "cons": "Backs up to houses/trailers and a busy highway (US-191) — road noise; reviewers describe some sites as rough/dusty gravel and bathhouse in poor repair; walking path to the pools gets muddy after rain; site quality varies significantly by row — pick K-row or G-J row, not B-row.",
+       "source_url": "https://bozemanhotsprings.co/site-descriptions/"
+      },
+      {
+       "name": "Bozeman KOA",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Pull-through sites with 'big rig access.' Hookups include sewer, water, electric with both 50A and 100A service available. No published max length figure, but marketed explicitly for big rigs.",
+       "price_note": "Not found in available listings — check koa.com directly for current nightly rate.",
+       "pros": "Purpose-built for large RVs, off US-191 near Four Corners/I-90 access, quieter setting than the hot-springs property, standard KOA amenities (store, wifi, laundry).",
+       "cons": "No hot springs on-site (would need to drive to Bozeman Hot Springs separately); exact max rig length and current pricing unconfirmed — call ahead.",
+       "source_url": "https://www.roverpass.com/c/bozeman-koa-bozeman-mt/"
+      }
+     ],
+     "boondock_options": [
+      {
+       "name": "Custer Gallatin National Forest campgrounds (Spire Rock, Red Mountain/Trapper Springs, Pine Creek)",
+       "type": "National Forest/BLM Campground",
+       "notes": "Low-cost (not free) NF fee campgrounds 30–50 min from Bozeman with no hookups. Spire Rock's biggest site is listed at 50 ft but is described as better suited to smaller rigs; Pine Creek reportedly has some pull-offs to 60 ft. Access roads and site spacing not confirmed for a 40ft coach + toad — treat as marginal/needs-a-call. Vault toilets only, no dump station confirmed.",
+       "source_url": "https://camperadvise.com/dispersed-camping-bozeman-montana/",
+       "rig_fit": "unclear"
+      }
+     ],
+     "caveats": "Bozeman is not peak-competitive for reservations at 10 months out, but book both options 2-3+ months ahead for late-May shoulder season anyway since Glacier-bound RV traffic ramps up by Memorial Day weekend (your dates, May 25-27, are just before Memorial Day 2027 on May 31, but the preceding weekend still sees elevated demand). No grizzly food-storage rules required in Bozeman itself. Confirm pet policies (leash rules, breed restrictions) directly with whichever campground you book, especially for the cat."
+    },
+    "tz": "America/Denver"
+   },
+   "parked": {
+    "when": "2026-12-06",
+    "why": "As a one-night stop it broke the 2-3 night minimum, and it is not worth a full stay on a June drive north.",
+    "whereNext": "Could return as a 2-3 night stay if the drive north gains days.",
+    "wasArrive": "2027-05-20",
+    "wasDepart": "2027-05-22",
+    "wasNights": 2,
+    "wasLeg": "leg2",
+    "wasTrip": "main"
+   },
+   "highlights": [
+    {
+     "stop_id": "bozeman",
+     "stop_name": "Bozeman, MT",
+     "name": "Museum of the Rockies",
+     "type": "sight",
+     "summary": "Top paleontology collection, extensive T. rex/Triceratops specimens, living-history farm.",
+     "link": "https://www.google.com/search?q=Museum%20of%20the%20Rockies%20Bozeman%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "bozeman",
+     "stop_name": "Bozeman, MT",
+     "name": "'M' Trail Trailhead",
+     "type": "trail",
+     "summary": "Named point of interest near this stop — see the itinerary panel for related activities.",
+     "link": "https://www.google.com/search?q=site%3Aalltrails.com%20%27M%27%20Trail%20Trailhead",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "bozeman",
+     "stop_name": "Bozeman, MT",
+     "name": "Bozeman",
+     "type": "saved",
+     "summary": "College town (Montana State University) and gateway to Yellowstone/Big Sky, with a walkable downtown and the Museum of the Rockies.",
+     "link": "https://www.google.com/search?q=Bozeman%20Bozeman%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "bozeman",
+     "stop_name": "Bozeman, MT",
+     "name": "Helena",
+     "type": "saved",
+     "summary": "Montana's state capital, with a historic Last Chance Gulch pedestrian district from its 1860s gold-rush origins.",
+     "link": "https://www.google.com/search?q=Helena%20Bozeman%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "bozeman",
+     "stop_name": "Bozeman, MT",
+     "name": "Lewis & Clark Caverns State Park",
+     "type": "saved",
+     "summary": "Montana's first state park — guided tours through limestone caverns with dramatic formations, a couple hours from Bozeman.",
+     "link": "https://www.google.com/search?q=Lewis%20%26%20Clark%20Caverns%20State%20Park%20Bozeman%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "bozeman",
+     "stop_name": "Bozeman, MT",
+     "name": "Virginia City",
+     "type": "saved",
+     "summary": "A well-preserved 1860s gold-rush boomtown, now a living-history site with original buildings, between Bozeman and West Yellowstone.",
+     "link": "https://www.google.com/search?q=Virginia%20City%20Bozeman%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "bozeman",
+     "stop_name": "Bozeman, MT",
+     "name": "Pioneer Mountains Scenic Byway",
+     "type": "saved",
+     "summary": "A ~49-mile paved/gravel backcountry byway through southwest Montana's Pioneer Mountains, with hot springs and ghost towns along the way.",
+     "link": "https://www.google.com/search?q=Pioneer%20Mountains%20Scenic%20Byway%20Bozeman%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "bozeman",
+     "stop_name": "Bozeman, MT",
+     "name": "Big Hole River",
+     "type": "saved",
+     "summary": "A blue-ribbon fly-fishing river in southwest Montana, also the site of the Big Hole National Battlefield.",
+     "link": "https://www.google.com/search?q=Big%20Hole%20River%20Bozeman%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "bozeman",
+     "stop_name": "Bozeman, MT",
+     "name": "Montana RV pin (45.212987, -110.900338)",
+     "type": "saved",
+     "summary": "No label saved on this pin — open it in your Google Maps list for details.",
+     "link": "https://www.google.com/search?q=Montana%20RV%20pin%20%2845.212987%2C%20-110.900338%29%20Bozeman%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "bozeman",
+     "stop_name": "Bozeman, MT",
+     "name": "Galena Gulch Campground",
+     "type": "saved",
+     "summary": "A small, primitive campground in Montana's Pioneer Mountains, near historic mining sites.",
+     "link": "https://www.google.com/search?q=Galena%20Gulch%20Campground%20Bozeman%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "bozeman",
+     "stop_name": "Bozeman, MT",
+     "name": "Montana RV pin (45.9266, -112.4055)",
+     "type": "saved",
+     "summary": "No label saved on this pin — open it in your Google Maps list for details.",
+     "link": "https://www.google.com/search?q=Montana%20RV%20pin%20%2845.9266%2C%20-112.4055%29%20Bozeman%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    }
+   ],
+   "issues": [],
+   "bookings": [
+    {
+     "id": "bozeman",
+     "trip": "main",
+     "name": "Bozeman, MT",
+     "arrive": "2027-05-20",
+     "camp": "Bozeman Hot Springs Campground",
+     "system": "walk-up / private",
+     "leadMonths": null,
+     "opensISO": null,
+     "opensLocalTime": null,
+     "confidence": "unknown",
+     "critical": false,
+     "url": null,
+     "note": "Bozeman Hot Springs Campground books through camplife.com; no published window. Reserve a 50A full-hookup pull-through in the G/H/I/J or K rows specifically — site quality varies row to row.",
+     "depart": "2027-05-22",
+     "nights": 2,
+     "what": "RV site, 2 nights — 40ft Class A + towed truck",
+     "phone": null,
+     "how": "call",
+     "howText": "Private park — call to book; no online window published."
+    }
+   ]
+  },
+  {
+   "stop": {
+    "id": "clearwater",
+    "name": "Clearwater, BC (Wells Gray PP)",
+    "leg": "leg4",
+    "lat": 51.6497,
+    "lng": -120.0399,
+    "nights": 4,
+    "arrive": "2027-09-26",
+    "depart": "2027-09-30",
+    "blurb": "A very short (~1 km round trip) walk to view Helmcken Falls, a 141 m plunge (4th tallest in Canada) on the Murtle River — the signature sight in Wells Gray Provincial Park. Easy ~3 km round trip walk to a two-tiered waterfall dropping into a deep volcanic canyon; good for kids and a quick outing.",
+    "note": null,
+    "alltrails": [
+     {
+      "name": "Dawson Falls South",
+      "url": "https://www.alltrails.com/trail/canada/british-columbia/dawson-falls-south",
+      "time": "0.5-1 hr",
+      "distance": "0.9 mi (1.4 km)",
+      "rating": "4.7 (489)",
+      "uses": [
+       "hike"
+      ],
+      "dogs": true,
+      "note": "82 ft (25 m) gain · The second of Wells Gray's three signature falls and the one the card skipped. Dawson spreads wide across the Murtle rather than plunging - a 90 m curtain rather than a drop - and it is on the same road as Helmcken, a few minutes short of it. Short, flat and easy with the dog. AllTrails reviewers describe a well-maintained main path plus a rougher side path down to the water's edge; the side path is the one that needs care."
+     },
+     {
+      "name": "Helmcken Falls Rim Trail",
+      "url": "https://www.alltrails.com/explore/trail/canada/british-columbia/helmcken-falls-rim-trail",
+      "difficulty": "Moderate",
+      "time": "2-2.5 hr",
+      "distance": "5.2 mi",
+      "rating": "4.6 (816)",
+      "uses": [
+       "hike"
+      ],
+      "dogs": true,
+      "note": "652 ft gain · The stop's obvious missing walk. Wells Gray's icon is a 141 m (463 ft) plunge on the Murtle River, and the card carried no route to it at all - only Moul Falls, which AllTrails flags CLOSED, and Trophy Meadows, which is over by late September. The rim trail follows the canyon edge above the falls from the viewpoint car park. AllTrails: the road to Helmcken Falls is plowed in winter, so late-September access is not in question; parking is limited."
+     },
+     {
+      "name": "West Lake Loop via Bailey's Chute",
+      "url": "https://www.alltrails.com/trail/canada/british-columbia/baileys-chute-west-lake-loop",
+      "difficulty": "Easy",
+      "distance": "3.3 mi",
+      "rating": "4.6 (160)",
+      "uses": [
+       "hike"
+      ],
+      "dogs": true,
+      "note": "547 ft gain · The substantial easy loop the card was missing - three waterfalls on one walk. Bailey's Chute is under 1 km in; the loop continues past Marcus Falls and Myanth Falls and comes back around West Lake. Late September is the tail of the chinook run that makes Bailey's Chute worth standing at: salmon hurl themselves at the chute and fail. The out-and-back stub to the chute alone is 0.8 mi / 82 ft / 0.5-1 hr if the loop is more than the day needs."
+     },
+     {
+      "name": "Moul Falls Trail",
+      "url": "https://www.alltrails.com/trail/canada/british-columbia/moul-falls-trail",
+      "difficulty": "Moderate",
+      "time": "1.5-2 hr",
+      "distance": "3.4 mi",
+      "rating": "1,453 reviews",
+      "uses": [
+       "hike"
+      ],
+      "note": "639 ft gain · AllTrails lists this trail as CLOSED. Check BC Parks before counting on it — it is the stop's marquee walk.",
+      "dogs": true
+     },
+     {
+      "name": "Trophy Meadows Trail",
+      "url": "https://www.alltrails.com/trail/canada/british-columbia/trophy-meadows-trail",
+      "difficulty": "Moderate",
+      "time": "4-4.5 hr",
+      "distance": "7.7 mi",
+      "rating": "698 reviews",
+      "uses": [
+       "hike"
+      ],
+      "note": "1,692 ft gain",
+      "dogs": true
+     },
+     {
+      "name": "Clearwater River Trail",
+      "url": "https://www.alltrails.com/trail/canada/british-columbia/clearwater-river-trail",
+      "rating": "70 reviews",
+      "uses": [
+       "hike"
+      ],
+      "dogs": true
+     }
+    ],
+    "offroad": [
+     {
+      "name": "Trophy Mountain Forest Service Road",
+      "url": "https://bcparks.ca/wells-gray-park/trophy-mountain/",
+      "distance": "about 11 km of gravel logging road (the Bear Creek road) branching off Clearwater Valley Road near Spahats Creek Park, up to the Trophy Mountain meadows trailhead",
+      "difficulty": "not published as a grade. Rough with loose rock, potholes and washboard, but BC Parks describes it as manageable for most cars — the truck is comfortably over-equipped",
+      "season": "BORDERLINE. Wells Gray forest service roads are not plowed in winter and the Trophy meadows sit high enough to take snow early. The stop arrives 26 Sep 2027 — the alpine flower show is long over and the first snow of the season is plausible at that elevation. Check the BC Parks Wells Gray trail-and-road status report before driving up.",
+      "note": "Replaced a vague entry with the concrete road behind it. The other half of the original phrase, Clearwater Valley Road itself, is paved for the first 42 km to the Helmcken Falls turnoff and graded gravel after — that is a scenic drive, not an offroad route, and belongs in the scenic-drives box. Trophy Mountain is the road that genuinely wants the truck.",
+      "rig": "truck"
+     }
+    ],
+    "forum": "",
+    "camp": "Dutch Lake Resort & RV Park",
+    "activities": [
+     {
+      "name": "Helmcken Falls viewpoint",
+      "when": "Any time of day; short paved/gravel walk from parking lot, best light mid-morning",
+      "detail": "A very short (~1 km round trip) walk to view Helmcken Falls, a 141 m plunge (4th tallest in Canada) on the Murtle River — the signature sight in Wells Gray Provincial Park.",
+      "entity": "Helmcken Falls",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Helmcken_Falls"
+       }
+      ]
+     },
+     {
+      "name": "Spahats Falls & Canyon",
+      "when": "Anytime, easy roadside stop 20-30 min from Clearwater",
+      "detail": "Easy ~3 km round trip walk to a two-tiered waterfall dropping into a deep volcanic canyon; good for kids and a quick outing.",
+      "entity": "Wells Gray Provincial Park",
+      "links": [
+       {
+        "label": "Wikipedia — Wells Gray Provincial Park",
+        "url": "https://en.wikipedia.org/wiki/Wells_Gray_Provincial_Park"
+       }
+      ]
+     },
+     {
+      "name": "Moul Falls Trail (with cave access)",
+      "when": "Morning start recommended in summer (can be busy/hot midday), moderate footwear needed",
+      "detail": "5-5.5 km round trip moderate hike descending to the base of Moul Falls, one of the few Wells Gray falls you can walk behind.",
+      "entity": "Wells Gray Provincial Park",
+      "links": [
+       {
+        "label": "Wikipedia — Wells Gray Provincial Park",
+        "url": "https://en.wikipedia.org/wiki/Wells_Gray_Provincial_Park"
+       }
+      ]
+     },
+     {
+      "name": "Trophy Mountain / Trophy Meadows alpine hike",
+      "when": "Best mid-July through August for wildflower bloom; start early, allow most of a day",
+      "detail": "~10.5 km moderate hike climbing into subalpine wildflower meadows with views of Sheila Lake and surrounding peaks — regarded as one of BC's best wildflower hikes.",
+      "entity": "Wells Gray Provincial Park",
+      "links": [
+       {
+        "label": "Wikipedia — Wells Gray Provincial Park",
+        "url": "https://en.wikipedia.org/wiki/Wells_Gray_Provincial_Park"
+       }
+      ]
+     },
+     {
+      "name": "Dawson Falls & Bailey's Chute short walks",
+      "when": "Anytime; Bailey's Chute best August-September for salmon viewing",
+      "detail": "Dawson Falls is a short, easy walk to a wide 'mini Niagara' curtain waterfall; Bailey's Chute is a 10-15 minute walk to rapids where migrating salmon can sometimes be seen leaping in late summer/fall.",
+      "entity": "Dawson Falls",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dawson_Falls"
+       }
+      ]
+     },
+     {
+      "name": "Dutch Lake swimming and paddling",
+      "when": "Afternoons, summer",
+      "detail": "Dutch Lake in Clearwater townsite has a sandy beach, swim floats, and calm water for kayaking/canoeing right near the RV park — an easy low-key activity day.",
+      "entity": "Clearwater, British Columbia",
+      "links": [
+       {
+        "label": "Wikipedia — Clearwater, BC",
+        "url": "https://en.wikipedia.org/wiki/Clearwater%2C_British_Columbia"
+       }
+      ]
+     },
+     {
+      "name": "Clearwater River Valley 4x4/scenic backroad drive",
+      "when": "Daytime, dry conditions preferred; good for the towed truck since RVs are not permitted deep into the park",
+      "detail": "Wells Gray's interior gravel roads (e.g., toward Murtle Lake / Clearwater Lake) are suited to a 4x4 truck rather than the motorhome, offering river canyon views and access to trailheads not reachable by RV.",
+      "entity": "Clearwater River (British Columbia)",
+      "links": [
+       {
+        "label": "Wikipedia — Clearwater River, BC",
+        "url": "https://en.wikipedia.org/wiki/Clearwater_River_%28British_Columbia%29"
+       }
+      ]
+     },
+     {
+      "name": "Helmcken Falls, Dawson Falls, Spahats Falls, Bailey’s Chute, and the main Wells Gray corridor.",
+      "entity": "Helmcken Falls",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Helmcken_Falls"
+       }
+      ]
+     },
+     {
+      "name": "The road to Helmcken Falls is generally the most reliable core access, but weather and maintenance still govern.",
+      "entity": "Helmcken Falls",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Helmcken_Falls"
+       }
+      ]
+     },
+     {
+      "name": "Clearwater is a small practical gateway; the waterfalls are the destination.",
+      "entity": "Wells Gray Provincial Park; Helmcken Falls",
+      "links": [
+       {
+        "label": "Wikipedia — Wells Gray PP",
+        "url": "https://en.wikipedia.org/wiki/Wells_Gray_Provincial_Park"
+       },
+       {
+        "label": "Wikipedia — Helmcken Falls",
+        "url": "https://en.wikipedia.org/wiki/Helmcken_Falls"
+       }
+      ]
+     }
+    ],
+    "nearbyTowns": [
+     {
+      "name": "Blue River, BC",
+      "distance": "~100 km / ~1 hr north on Hwy 5",
+      "note": "Small mountain village known as a heli-skiing base, gateway to the northern Wells Gray backcountry."
+     },
+     {
+      "name": "100 Mile House, BC",
+      "distance": "~95-100 km / ~1.25 hr west via Hwy 24 (Fishing Highway)",
+      "note": "Cariboo ranching town along a lake-dotted backroad, good detour for supplies or fishing lakes."
+     },
+     {
+      "name": "Kamloops, BC",
+      "distance": "~125 km / ~1.5 hr south on Hwy 5",
+      "note": "The nearest larger city — full grocery, hardware, and RV service options."
+     }
+    ],
+    "poi": [
+     {
+      "name": "Helmcken Falls",
+      "lat": 51.9601,
+      "lng": -120.1758,
+      "type": "sight"
+     },
+     {
+      "name": "Spahats Falls",
+      "lat": 51.7847,
+      "lng": -120.1517,
+      "type": "sight"
+     },
+     {
+      "name": "Moul Falls Trailhead",
+      "lat": 51.9058,
+      "lng": -120.1419,
+      "type": "trail"
+     },
+     {
+      "name": "Trophy Meadows Trailhead",
+      "lat": 51.7967,
+      "lng": -120.0378,
+      "type": "trail"
+     },
+     {
+      "name": "Dutch Lake Resort & RV Park",
+      "lat": 51.6497,
+      "lng": -120.0399,
+      "type": "camp"
+     },
+     {
+      "name": "Clearwater, BC town centre",
+      "lat": 51.6499,
+      "lng": -120.0398,
+      "type": "town"
+     }
+    ],
+    "weather": {
+     "flag": "green",
+     "reason": "No known seasonal-access conflict for this stop's scheduled dates."
+    },
+    "tempF": {
+     "avgMax": 56,
+     "avgMin": 39
+    },
+    "campNotes": [
+     {
+      "t": "Confirm October operation, hookups, and coach site length.",
+      "k": "rig"
+     },
+     {
+      "t": "Request a lake-side or quiet perimeter site away from restaurant/service activity, while considering soft ground.",
+      "k": "rig"
+     },
+     {
+      "t": "Freezing nights are possible; do not leave vulnerable hoses exposed.",
+      "k": "season"
+     }
+    ],
+    "campResearch": {
+     "verdict": "Book Dutch Lake Resort & RV Park (the currently planned camp) — it's confirmed big-rig friendly (reviewers cite rigs up to 40ft), has full/partial hookups, and sits 4 minutes from the Wells Gray Park entrance; the park's own BC Parks campgrounds (Clearwater Lake/Falls Creek) have zero hookups and unclear October service levels, so Dutch Lake remains the better base for a 40ft coach+toad. Reserve early since it's only 64 sites and Oct is shoulder season with reduced restaurant hours.",
+     "paid_options": [
+      {
+       "name": "Dutch Lake Resort & RV Park",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Max site 50ft length x 20ft width; 31 full-hookup sites + 33 water/electric sites; pull-throughs and back-ins available; 15/30/50-amp service. Campendium reviewer specifically notes 'many sites can easily accommodate rigs up to 40 feet,' but another review flags some sites as tight with 'table and hookups in awkward locations' — request a specific site suited to a 40ft coach + toad when booking.",
+       "price_note": "~$42+ CAD/night (2023 data — verify current 2027 rate)",
+       "pros": "4 minutes from Wells Gray Provincial Park entrance/waterfalls, lakefront setting on Dutch Lake, full hookups, on-site restaurant (The Painted Turtle), private dock, quiet (off highway/rail noise), explicitly markets 'big rigs' as an amenity.",
+       "cons": "On-site restaurant runs seasonally 'Wednesday–Sunday, weather depending' so may have very limited hours by Oct; no clear published season close date was found — call ahead to confirm it's fully open (not winterized) for Oct 9-13, 2027; small park (64 sites) so book early for fall color season.",
+       "source_url": "https://www.campendium.com/dutch-lake-resort-rv-park"
+      },
+      {
+       "name": "Clearwater Country Inn & RV Park",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Located directly in Clearwater village along Highway 5/Yellowhead corridor, generally easier highway access than lake-adjacent parks. Rig length, hookup specifics, and October operating status not confirmed in research — call the property directly.",
+       "price_note": "Not found — verify directly",
+       "pros": "In-town location, likely easy pull-in access off the highway, backup option if Dutch Lake is full.",
+       "cons": "Not lakefront/park-adjacent; limited independent review data found; verify hookups, max rig length, and fall season dates before booking.",
+       "source_url": "https://clearwatercountryinn.com/"
+      },
+      {
+       "name": "Wells Gray Park – Clearwater Lake / Falls Creek Campground (BC Parks)",
+       "type": "State Park",
+       "rig_note": "80 campsites; NO hookups — potable water taps, pit outhouses, and a sani-station only; accepts RVs, tents, yurts and teepees; some interior park road sections are gravel — fine for most RVs but no services beyond dry camping.",
+       "price_note": "Frontcountry fee $23/party/night (peak season $23–33.50/night June 15–Sept 7, 2026 schedule); reservations via camping.bcparks.ca",
+       "pros": "Camping inside Wells Gray itself, near Helmcken Falls/Clearwater Lake trailheads and canoe put-in.",
+       "cons": "No hookups at all (dry camping only) — not ideal for a 40ft coach for 4 nights; BC Parks notes the road access from Helmcken Falls to Clearwater Lake re-opens only mid-May–end of October, meaning your Oct 9-13 stay is right at the tail of the season — services (host, water turned on) may already be reduced or the campground could be in shoulder-season self-registration mode; call the Wells Gray Visitor Info Centre (1-250-674-3334) to confirm status before relying on this.",
+       "source_url": "https://gocampingbc.com/park/wells-gray-clearwater-lakefalls-creek/"
+      }
+     ],
+     "boondock_options": [],
+     "caveats": "No suitable free/dispersed boondocking option for a 40ft coach + toad was identified near Wells Gray/Clearwater — BC Parks campground roads are narrow/gravel and unserviced, and there's no BLM-equivalent Crown-land pullout confirmed large-rig-friendly close to town, so budget for a paid site. Wells Gray's deeper backcountry/upper corridor road is closed mid-December to mid-May (separate from your dates but confirms this is a shoulder-season shutdown region). Nighttime lows in the Clearwater valley in early-to-mid October can approach freezing at this elevation — check that Dutch Lake's water/sewer hookups aren't shut off for frost protection by your arrival. Verify all 2027 rates/season dates directly since most sourced data is 2023–2025.",
+     "canada_audit_2026_07": {
+      "verdict": "KEPT",
+      "previous_camp": "Dutch Lake Resort & RV Park",
+      "finding": "CANADA AUDIT: this is the stop where 'we should camp IN the park' is wrong. Wells Gray's camping season runs mid-May through September and your dates are Oct 4-8 — past the end. Pyramid is 40-42km up the park road with pit toilets and a hand pump, NO reservations (first-come only) and no hookups; Falls Creek and Clearwater Lake are further up the same corridor. Four October nights with no power, no water and no reservation guarantee, 40+km from town with a 55-60ft combination, is not a defensible upgrade. Dutch Lake keeps you serviced and 30-40 min from Helmcken and Dawson Falls — day-trip the park in the pickup, which is what the toad is for."
+     }
+    },
+    "scenicDrives": [
+     {
+      "name": "Clearwater Valley Road (Wells Gray Corridor Road)",
+      "url": "https://bcparks.ca/wells-gray-park/",
+      "note": "passes Spahats and Dawson Falls to the Helmcken Falls viewpoint, open year-round on good gravel/paved surface.",
+      "rig": "truck"
+     },
+     {
+      "name": "Green Mountain Viewpoint spur road",
+      "url": "https://wellsgray.ca/things-to-do/viewpoints/",
+      "note": "steep, narrow gravel climb to a panoramic valley viewing tower; best driven in the truck, not as a coach transfer.",
+      "rig": "truck"
+     }
+    ],
+    "tz": "America/Vancouver"
+   },
+   "parked": {
+    "when": "2026-12-06",
+    "why": "Wells Gray gave way to Jasper and Banff on the late-September return; both cannot fit before Winthrop on 3 Oct.",
+    "whereNext": "Only fits by dropping Banff or by giving up Winthrop's larch week.",
+    "wasArrive": "2027-09-26",
+    "wasDepart": "2027-09-30",
+    "wasNights": 4,
+    "wasLeg": "leg4",
+    "wasTrip": "main"
+   },
+   "highlights": [
+    {
+     "stop_id": "clearwater",
+     "stop_name": "Clearwater, BC (Wells Gray PP)",
+     "name": "Helmcken Falls",
+     "type": "sight",
+     "summary": "A very short (~1 km round trip) walk to view Helmcken Falls, a 141 m plunge (4th tallest in Canada) on the Murtle River — the signature sight in Wells Gray Provincial Park.",
+     "link": "https://www.google.com/search?q=Helmcken%20Falls%20Clearwater%2C%20BC%20%28Wells%20Gray%20PP%29",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "clearwater",
+     "stop_name": "Clearwater, BC (Wells Gray PP)",
+     "name": "Spahats Falls",
+     "type": "sight",
+     "summary": "Easy ~3 km round trip walk to a two-tiered waterfall dropping into a deep volcanic canyon; good for kids and a quick outing.",
+     "link": "https://www.google.com/search?q=Spahats%20Falls%20Clearwater%2C%20BC%20%28Wells%20Gray%20PP%29",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "clearwater",
+     "stop_name": "Clearwater, BC (Wells Gray PP)",
+     "name": "Moul Falls Trailhead",
+     "type": "trail",
+     "summary": "Named point of interest near this stop — see the itinerary panel for related activities.",
+     "link": "https://www.google.com/search?q=site%3Aalltrails.com%20Moul%20Falls%20Trailhead",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "clearwater",
+     "stop_name": "Clearwater, BC (Wells Gray PP)",
+     "name": "Trophy Meadows Trailhead",
+     "type": "trail",
+     "summary": "Named point of interest near this stop — see the itinerary panel for related activities.",
+     "link": "https://www.google.com/search?q=site%3Aalltrails.com%20Trophy%20Meadows%20Trailhead",
+     "flag": "green",
+     "flag_reason": null
+    }
+   ],
+   "issues": [],
+   "bookings": [
+    {
+     "id": "clearwater",
+     "trip": "main",
+     "name": "Clearwater, BC (Wells Gray PP)",
+     "arrive": "2027-09-26",
+     "camp": "Dutch Lake Resort & RV Park",
+     "system": "walk-up / private",
+     "leadMonths": null,
+     "opensISO": null,
+     "opensLocalTime": null,
+     "confidence": "unknown",
+     "critical": false,
+     "url": null,
+     "note": "Dutch Lake Resort & RV Park — private, big-rig friendly to ~40ft, only 64 sites, so reserve early for this October shoulder-season stay; no published window. Request a specific site suited to a 40ft coach + toad. Wells Gray PP sites book via camping.bcparks.ca.",
+     "depart": "2027-09-30",
+     "nights": 4,
+     "what": "RV site, 4 nights — 40ft Class A + towed truck",
+     "phone": null,
+     "how": "call",
+     "howText": "Private park — call to book; no online window published."
+    }
+   ]
+  },
+  {
+   "stop": {
+    "id": "fairbanks-2",
+    "name": "Fairbanks, AK (Dalton Hwy / Arctic Circle base)",
+    "leg": "leg3",
+    "lat": 64.8378,
+    "lng": -147.7164,
+    "nights": 4,
+    "arrive": "2027-08-23",
+    "depart": "2027-08-27",
+    "blurb": "Drive the towed 4x4 up the Dalton Highway (~75% gravel): Arctic Circle Wayside sign at Mile 115 is a long day-trip (~250mi RT) or push on to Coldfoot (Mile 175, ~350mi RT) with an overnight there — Coldfoot Camp has rooms/fuel. Optional multi-day extension all the way to Deadhorse/Prudhoe Bay (Mile 414) to dip a toe in the Arctic Ocean, if you want the full bragging rights — budget 2 more nights for that. Fill up before leaving Fairbanks; last reliable fuel is the Yukon River Camp (Mile 56) and Coldfoot (Mile 175); carry a full-size spare, satellite communicator (near-zero cell coverage), and expect calcium-chloride dust that pits windshields. Outdoor rock-lined hot spring lake and year-round Aurora Ice Museum; real aurora not visible in near-solstice daylight (season runs ~Aug21-Apr21).",
+    "note": "dedicated return visit for the truck-only Dalton Highway/Arctic Circle excursion Marked optional per LLuis: kept in the route/map as a bonus extension, but its 10 nights are excluded from the trip's official night/schedule totals — skip it without touching the rest of the calendar if time runs short.",
+    "alltrails": [
+     {
+      "name": "Angel Rocks Trail, Chena River SRA",
+      "url": "https://www.alltrails.com/trail/us/alaska/angel-rocks-trail",
+      "difficulty": "Moderate / Strenuous",
+      "time": "2-3 hours",
+      "distance": "3.5 mi loop",
+      "rating": "4.7 (1,343)",
+      "uses": [
+       "hike"
+      ],
+      "dogs": true,
+      "note": "approx. 900 ft gain"
+     },
+     {
+      "name": "Granite Tors Two Mile Loop, Chena River SRA",
+      "url": "https://www.alltrails.com/trail/us/alaska/granite-toors-two-mile-loop",
+      "difficulty": "Easy",
+      "time": "about 50 min",
+      "distance": "2.1 mi loop",
+      "rating": "(81)",
+      "uses": [
+       "hike"
+      ],
+      "dogs": true
+     },
+     {
+      "name": "Boreal Forest and Seasonal Wetland Trail, Creamer's Field",
+      "url": "https://www.alltrails.com/trail/us/alaska/boreal-forest-and-seasonal-wetland-trail",
+      "difficulty": "Easy",
+      "distance": "1.9 mi (3.0 km)",
+      "rating": "4.2 reviews",
+      "uses": [
+       "hike"
+      ],
+      "note": "10 ft gain",
+      "dogs": true
+     },
+     {
+      "name": "Summit Trail to Wickersham Dome, White Mountains NRA",
+      "url": "https://www.alltrails.com/trail/us/alaska/summit-trail-to-wickersham-dome",
+      "time": "about 3.5-4 hours",
+      "distance": "6.9 mi out-and-back",
+      "rating": "4.4 (294)",
+      "uses": [
+       "hike",
+       "bike"
+      ],
+      "cruise": false,
+      "cruiseWhy": "BLM lists BIKING as a permitted activity, so it is bike-legal, but 1,568 ft of climbing in 3.5 miles on an alpine tundra trail is not rail-grade and no surface description is published. Not a dog-in-the-carrier gravel cruise.",
+      "note": "1,568 ft gain · BLM publishes no seasonal closure — it is open ground, not a gated site. Late August is when the White Mountains tundra turns.",
+      "dogs": true
+     },
+     {
+      "name": "Angel Rocks to Chena Hot Springs Trail",
+      "url": "https://www.alltrails.com/trail/us/alaska/angel-rocks-to-chena-hot-springs",
+      "distance": "8.3 mi one way",
+      "uses": [
+       "hike"
+      ],
+      "dogs": true
+     }
+    ],
+    "offroad": [
+     {
+      "name": "Dalton Highway",
+      "url": "https://www.blm.gov/visit/dalton-highway",
+      "distance": "the Dalton runs 414 miles from Livengood (84 miles north of Fairbanks) to Deadhorse. Arctic Circle BLM Wayside is at Dalton mile 115.5; Coldfoot at mile 174.8 — call it a 500-mile round trip from Fairbanks to Coldfoot and back",
+      "difficulty": "not graded. Mostly gravel, open to ordinary vehicles, but with heavy truck traffic, no shoulders, and long stretches with no fuel or cell coverage",
+      "season": "Open year-round — this is a working pipeline haul road, not a seasonal one. The stop arrives 23 Aug 2027, which is fine: the tundra is turning and the worst of the dust season is past, though early snow on Atigun is possible by then (Atigun is well north of Coldfoot and not on this detour).",
+      "note": "BLM publishes a free 24-page Dalton Highway Visitor Guide and runs the Arctic Interagency Visitor Center at Coldfoot — pick both up. Carry two full-size spares; windshield damage from passing trucks is routine. This is a two-day out-and-back at minimum if Coldfoot is the turnaround, and a long single day if the Arctic Circle sign is enough. · Arctic Circle and Coldfoot",
+      "rig": "truck"
+     },
+     {
+      "name": "Dalton Highway",
+      "url": "https://www.blm.gov/visit/dalton-highway",
+      "distance": "the Dalton runs 414 miles from Livengood (84 miles north of Fairbanks) to Deadhorse. Arctic Circle BLM Wayside is at Dalton mile 115.5; Coldfoot at mile 174.8 — call it a 500-mile round trip from Fairbanks to Coldfoot and back",
+      "difficulty": "not graded. Mostly gravel, open to ordinary vehicles, but with heavy truck traffic, no shoulders, and long stretches with no fuel or cell coverage",
+      "season": "Open year-round — this is a working pipeline haul road, not a seasonal one. The stop arrives 23 Aug 2027, which is fine: the tundra is turning and the worst of the dust season is past, though early snow on Atigun is possible by then (Atigun is well north of Coldfoot and not on this detour).",
+      "note": "BLM publishes a free 24-page Dalton Highway Visitor Guide and runs the Arctic Interagency Visitor Center at Coldfoot — pick both up. Carry two full-size spares; windshield damage from passing trucks is routine. This is a two-day out-and-back at minimum if Coldfoot is the turnaround, and a long single day if the Arctic Circle sign is enough. · Arctic Circle and Coldfoot",
+      "rig": "truck"
+     }
+    ],
+    "forum": "",
+    "camp": "River's Edge Resort RV Park",
+    "activities": [
+     {
+      "name": "Dalton Highway detour to the Arctic Circle / Coldfoot",
+      "when": "Truck-only, coach stays parked in Fairbanks — pick a stretch of clear/dry weather, no rush needed since this is deep summer with 24hr light",
+      "detail": "Drive the towed 4x4 up the Dalton Highway (~75% gravel): Arctic Circle Wayside sign at Mile 115 is a long day-trip (~250mi RT) or push on to Coldfoot (Mile 175, ~350mi RT) with an overnight there — Coldfoot Camp has rooms/fuel. Optional multi-day extension all the way to Deadhorse/Prudhoe Bay (Mile 414) to dip a toe in the Arctic Ocean, if you want the full bragging rights — budget 2 more nights for that. Fill up before leaving Fairbanks; last reliable fuel is the Yukon River Camp (Mile 56) and Coldfoot (Mile 175); carry a full-size spare, satellite communicator (near-zero cell coverage), and expect calcium-chloride dust that pits windshields.",
+      "entity": "Dalton Highway",
+      "links": [
+       {
+        "label": "Wikipedia — Dalton Highway",
+        "url": "https://en.wikipedia.org/wiki/Dalton_Highway"
+       },
+       {
+        "label": "Wikipedia — Arctic Circle",
+        "url": "https://en.wikipedia.org/wiki/Arctic_Circle"
+       },
+       {
+        "label": "Wikipedia — Coldfoot, Alaska",
+        "url": "https://en.wikipedia.org/wiki/Coldfoot%2C_Alaska"
+       }
+      ]
+     },
+     {
+      "name": "Chena Hot Springs day trip",
+      "when": "Mid-afternoon into evening, ~1hr each way",
+      "detail": "Outdoor rock-lined hot spring lake and year-round Aurora Ice Museum; real aurora not visible in near-solstice daylight (season runs ~Aug21-Apr21).",
+      "entity": "Chena Hot Springs, Alaska",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chena_Hot_Springs%2C_Alaska"
+       }
+      ]
+     },
+     {
+      "name": "Aurora viewing becomes increasingly plausible as nights darken; use cloud and aurora forecasts and seek a dark legal pullout.",
+      "entity": "Aurora",
+      "links": [
+       {
+        "label": "Wikipedia — Aurora",
+        "url": "https://en.wikipedia.org/wiki/Aurora"
+       }
+      ]
+     },
+     {
+      "name": "Chena Hot Springs, Angel Rocks, Museum of the North, and any Fairbanks sights missed earlier.",
+      "entity": "Chena Hot Springs, Alaska",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chena_Hot_Springs%2C_Alaska"
+       }
+      ]
+     },
+     {
+      "name": "Large Animal Research Station tours and local farmers markets are worthwhile if operating.",
+      "entity": "Robert G. White Large Animal Research Station — no article of its own; documented in the UAF article",
+      "links": [
+       {
+        "label": "Wikipedia — University of Alaska Fairbanks",
+        "url": "https://en.wikipedia.org/wiki/University_of_Alaska_Fairbanks"
+       }
+      ]
+     }
+    ],
+    "nearbyTowns": [
+     {
+      "name": "North Pole, AK",
+      "distance": "~15-20 min SE",
+      "note": "Real city (pop ~2,243), home of the Santa Claus House."
+     },
+     {
+      "name": "Coldfoot, AK",
+      "distance": "~250 mi N via the Dalton Highway (truck only)",
+      "note": "Truck-stop/lodge at Mile 175 of the Dalton, the only real services between Fairbanks and Deadhorse."
+     }
+    ],
+    "poi": [
+     {
+      "name": "Chena Hot Springs",
+      "lat": 65.05,
+      "lng": -146.05,
+      "type": "sight"
+     },
+     {
+      "name": "Arctic Circle Wayside (Dalton Hwy Mile 115)",
+      "lat": 66.5636,
+      "lng": -150.7986,
+      "type": "sight"
+     },
+     {
+      "name": "Coldfoot, AK (Dalton Hwy Mile 175)",
+      "lat": 67.2524,
+      "lng": -150.1783,
+      "type": "camp"
+     },
+     {
+      "name": "Yukon River Camp (Dalton Hwy Mile 56)",
+      "lat": 65.8667,
+      "lng": -149.7167,
+      "type": "sight"
+     }
+    ],
+    "weather": {
+     "flag": "green",
+     "reason": "No known seasonal-access conflict for this stop's scheduled dates."
+    },
+    "optional": true,
+    "tempF": {
+     "avgMax": 60,
+     "avgMin": 44
+    },
+    "campNotes": [
+     {
+      "t": "McCarthy to Fairbanks is the route’s longest scheduled Alaska move. Do not combine the rough McCarthy Road and the full highway leg in one push.",
+      "k": "road"
+     },
+     {
+      "t": "Return the camper to Chitina, inspect it, sleep, then depart with the coach the next morning.",
+      "k": "rig"
+     },
+     {
+      "t": "Add an intermediate night near Delta Junction if fatigue, rain, or road work makes 374 miles unreasonable.",
+      "k": "road"
+     },
+     {
+      "t": "Request a river-side or quiet interior site away from airport-facing exposure, restaurant traffic, dumpsters, and group areas.",
+      "k": "rig"
+     },
+     {
+      "t": "Schedule coach and camper inspections after McCarthy: tires, shocks, tie-downs, roof, plumbing mounts, cabinets, and underbody.",
+      "k": "rig"
+     },
+     {
+      "t": "If the early-July Dalton trip was canceled, this is the fallback window—not the preferred one.",
+      "k": "general"
+     },
+     {
+      "t": "Early September can bring snow, freezing rain, ice on Atigun Pass, reduced services, and rapidly shortening daylight.",
+      "k": "season"
+     },
+     {
+      "t": "Require a favorable multi-day forecast, open services, good tires, and flexible reservations. Turn around if conditions deteriorate.",
+      "k": "safety"
+     },
+     {
+      "t": "Do not let the desire to reach Deadhorse override a safe Alaska exit.",
+      "k": "safety"
+     }
+    ],
+    "campResearch": {
+     "verdict": "River's Edge Resort RV Park is confirmed real and well-suited to a 40ft coach — 167 sites with wide pull-throughs and full/basic hookups on the Chena River in Fairbanks — book it as the coach's base for the full 10 nights (Aug 28-Sep 7, 2027). The Dalton Highway/Arctic Circle run should be done in the 4x4 toad only, as a long single day trip or a 1-2 night overnight (using Coldfoot/Marion Creek as the turnaround area), while the coach and, ideally, the pets stay parked at River's Edge the whole time.",
+     "paid_options": [
+      {
+       "name": "River's Edge Resort RV Park",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Confirmed via official site: 167 sites, described as having 'wide pull-throughs' and 'full and basic hook-ups.' Located at 4200 Boat Street, Fairbanks, on the Chena River. One of Fairbanks' largest and most established private RV resorts, generally used by big Class A rigs and caravans, though the fetched page did not state an explicit max rig length or confirm 50-amp availability — call (907) 474-0286 to confirm both before booking for a 10-night stay with a towed vehicle.",
+       "price_note": "Not listed on the fetched page; Fairbanks full-hookup resort rates have historically run roughly $55-80/night in peak summer — confirm current 2027 rates directly",
+       "pros": "Confirmed real and currently operating; large, well-regarded resort; riverside setting; close to Fairbanks attractions and services; commonly used by large motorhomes",
+       "cons": "Exact max rig length, 50-amp availability, and pet policy not confirmed on the fetched page — verify by phone; popular in peak season, so book this 10-night stay well ahead of Aug 28-Sep 7, 2027",
+       "source_url": "https://riversedge.net/"
+      },
+      {
+       "name": "Tanana Valley Campground (Fairbanks)",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Long-standing Fairbanks-area campground near the Tanana Valley Fairgrounds, historically offering both tent and RV sites. Could not be re-verified this session for current rig-length limits or hookup specs — confirm directly before treating it as a real backup.",
+       "price_note": "Unconfirmed this session",
+       "pros": "Potential alternative in Fairbanks if River's Edge is unavailable for the full 10 nights",
+       "cons": "Not independently verified this session — treat as an unconfirmed lead only until you call and check current rig-length/hookup details",
+       "source_url": "not independently verified this session"
+      }
+     ],
+     "boondock_options": [
+      {
+       "name": "Fairbanks big-box store overnight parking (e.g., Walmart, Old Steese Hwy)",
+       "type": "Other",
+       "notes": "Commonly cited across Alaska RV-caravan guides as a free overnight option with store-manager permission, self-contained only, no services. Policies change by location and season — always ask in person/by phone before parking overnight, and don't rely on it as a multi-night base given the 10-night length of this stay (it's an emergency-only fallback, not a substitute for River's Edge).",
+       "source_url": "https://riversedge.net/",
+       "rig_fit": "unclear"
+      }
+     ],
+     "caveats": "Dalton Highway / Arctic Circle side trip (for the toad only — confirmed background): the Dalton Hwy is gravel/chip-seal, historically notorious for windshield rock chips and flats from oncoming North Slope haul-truck traffic; cell coverage is minimal to nonexistent for most of the route. Confirmed real waypoints: Coldfoot Camp (Milepost 175 — lodging at the Slate Creek Inn, Trucker's Cafe, fuel, and minor tire repair — a natural turnaround/overnight base for an Arctic Circle or Brooks Range run) and Marion Creek Campground (BLM, Milepost 180, 5 miles north of Coldfoot — 27 sites, 14 pull-through, $12/night first-come-first-served, vault toilets and potable water but no hookups/dump station, open mid-May to late September). Yukon River Camp (around mile 56) and the Hot Spot Cafe (around mile 60) are commonly cited fuel/food stops on the way north, but current operating status should be reconfirmed by phone before the trip, since small Dalton Hwy operations do change hands/hours. The historic fuel gap between the Yukon River area and Coldfoot is roughly 120 miles with no services in between, so top off the toad's tank and carry extra fuel. The Arctic Circle sign is around mile 115 — a there-and-back day trip from Fairbanks is very long (10+ hours of driving), so an overnight at Coldfoot or Marion Creek makes the trip far less rushed and matches the 10-night length of this Fairbanks stay. The 40ft coach must NOT attempt the Dalton Highway — it stays parked at River's Edge (or the chosen Fairbanks base) for the entire visit. Pets: leaving the dog and cat at the Fairbanks RV base during the multi-day Dalton run is the easiest option (established park, easier climate control and check-ins) rather than subjecting them to a long rough gravel round trip with minimal services or vet access beyond Fairbanks."
+    },
+    "scenicDrives": [
+     {
+      "name": "Dalton Highway (James Dalton Hwy) to the Arctic Circle",
+      "url": "https://dot.alaska.gov/dmio/scenic/byways-dalton.shtml",
+      "note": "a rough gravel haul road with no services, steep grades, and flying rock; NOT for a 40 ft Class A or for towing, so unhitch and take the 4x4 pickup with full-size spare(s).",
+      "rig": "truck"
+     }
+    ],
+    "tz": "America/Anchorage"
+   },
+   "parked": {
+    "when": "2026-12-06",
+    "why": "Merged into the single Fairbanks stay (4 nights incl. the Dalton/Coldfoot night). The second visit cost a ~300-mile backtrack from McCarthy.",
+    "whereNext": "Its Dalton Highway research is folded into fairbanks-1.",
+    "wasArrive": "2027-08-23",
+    "wasDepart": "2027-08-27",
+    "wasNights": 4,
+    "wasLeg": "leg3",
+    "wasTrip": "main"
+   },
+   "highlights": [
+    {
+     "stop_id": "fairbanks-2",
+     "stop_name": "Fairbanks, AK (Dalton Hwy / Arctic Circle base)",
+     "name": "Chena Hot Springs",
+     "type": "sight",
+     "summary": "Outdoor rock-lined hot spring lake and year-round Aurora Ice Museum; real aurora not visible in near-solstice daylight (season runs ~Aug21-Apr21).",
+     "link": "https://www.google.com/search?q=Chena%20Hot%20Springs%20Fairbanks%2C%20AK%20%28Dalton%20Hwy%20/%20Arctic%20Circle%20base%29",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "fairbanks-2",
+     "stop_name": "Fairbanks, AK (Dalton Hwy / Arctic Circle base)",
+     "name": "Arctic Circle Wayside (Dalton Hwy Mile 115)",
+     "type": "sight",
+     "summary": "Named point of interest near this stop — see the itinerary panel for related activities.",
+     "link": "https://www.google.com/search?q=Arctic%20Circle%20Wayside%20%28Dalton%20Hwy%20Mile%20115%29%20Fairbanks%2C%20AK%20%28Dalton%20Hwy%20/%20Arctic%20Circle%20base%29",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "fairbanks-2",
+     "stop_name": "Fairbanks, AK (Dalton Hwy / Arctic Circle base)",
+     "name": "Yukon River Camp (Dalton Hwy Mile 56)",
+     "type": "sight",
+     "summary": "Named point of interest near this stop — see the itinerary panel for related activities.",
+     "link": "https://www.google.com/search?q=Yukon%20River%20Camp%20%28Dalton%20Hwy%20Mile%2056%29%20Fairbanks%2C%20AK%20%28Dalton%20Hwy%20/%20Arctic%20Circle%20base%29",
+     "flag": "green",
+     "flag_reason": null
+    }
+   ],
+   "issues": [
+    {
+     "id": "dalton-highway",
+     "category": "rig",
+     "severity": "orange",
+     "stop_id": "fairbanks-1",
+     "stop_name": "Fairbanks / North Pole, AK",
+     "issue": "The Dalton Highway side trip means leaving the pets at the Fairbanks site for one night",
+     "analysis": "The coach must not attempt the Dalton Highway — it stays at the Fairbanks base. The Arctic Circle and Coldfoot run is two long gravel days with one night at Coldfoot, so Blanca and Gail stay at the Fairbanks RV site for that night.",
+     "solution": "Plan this explicitly as a multi-day toad-only trip with the pets staying at the Fairbanks base (easier climate control/check-ins there) rather than deciding on the fly — book Coldfoot or Marion Creek as the overnight rather than attempting a same-day round trip."
+    }
+   ],
+   "bookings": [
+    {
+     "id": "fairbanks-2",
+     "trip": "main",
+     "name": "Fairbanks, AK (Dalton Hwy / Arctic Circle base)",
+     "arrive": "2027-08-23",
+     "camp": "River's Edge Resort RV Park",
+     "system": "walk-up / private",
+     "leadMonths": null,
+     "opensISO": null,
+     "opensLocalTime": null,
+     "confidence": "unknown",
+     "critical": false,
+     "url": null,
+     "note": "River's Edge Resort RV Park — private, 167 sites with wide pull-throughs on the Chena River, no published window. Call (907) 474-0286 to confirm max rig length and 50-amp availability before booking a 10-night stay with a towed vehicle.",
+     "depart": "2027-08-27",
+     "nights": 4,
+     "what": "RV site, 4 nights — 40ft Class A + towed truck",
+     "phone": "(907) 474-0286",
+     "how": "call",
+     "howText": "Call to book — (907) 474-0286"
+    }
+   ]
+  },
+  {
+   "stop": {
+    "id": "leadville-co",
+    "name": "Salida / Buena Vista, CO (Leadville day trip)",
+    "leg": "colorado",
+    "lat": 38.5347,
+    "lng": -105.9989,
+    "nights": 6,
+    "arrive": "2028-05-15",
+    "depart": "2028-05-21",
+    "blurb": "Colorado's highest incorporated city (10,152ft) — a real mining-era historic district, mining museums, and the Mineral Belt Trail looping the town, with Turquoise Lake and Twin Lakes nearby.",
+    "note": "Confirm campground water and 40ft acceptance before moving the coach uphill — Turquoise Lake roads and campgrounds are seasonal and may still be closed or half-open in mid-May. If a storm threatens, leave the coach in Buena Vista and visit Leadville by truck instead.",
+    "alltrails": [
+     {
+      "name": "Mineral Belt Trail",
+      "url": "https://www.alltrails.com/en/trail/us/colorado/mineral-belt-trail",
+      "difficulty": "Moderately challenging (AllTrails) — the grade is gentle and the whole loop is ADA-accessible; the difficulty is the 10,000 ft air, not the path",
+      "time": "4 hr 7 min",
+      "distance": "11.6 mi loop",
+      "rating": "4.7 (1,069) — read from the AllTrails /en/ result title; the /en-gb/ mirror of the same page shows 1,090, so treat this as approximate",
+      "uses": [
+       "hike",
+       "bike"
+      ],
+      "cruise": true,
+      "cruiseWhy": "11.6 miles of asphalt on old railroad and mining grades, non-motorized, explicitly designed for bicycles, wheelchairs, strollers and skaters, with shelters after miles 3, 5, 7 and 10. No walk-your-bike sections, no surface hazards. Reviewers do warn that the elevation gain plus 10,200 ft of air makes it real work on an unassisted bike.",
+      "note": "The trail is the venue for the Leadville Loppet ski race, so it is under snow through the winter and the melt at 10,200 ft is late. Mid-May is the shoulder: the town-side miles are normally clear, the north and east arcs through the mining district can still hold drifts. Worth a look at the trail's own site before driving up. · The single best walk or ride at this stop and it was not on the card. It loops the whole of Leadville through the historic mining district with interpretive signs, so it is the day that explains the town. Class I and II e-bikes are permitted.",
+      "dogs": true
+     },
+     {
+      "name": "Leadville Fish Hatchery Nature Trail",
+      "url": "https://www.alltrails.com/trail/us/colorado/leadville-fish-hatchery-nature-trail",
+      "difficulty": "Easy",
+      "time": "28 min",
+      "distance": "1.2 mi loop",
+      "rating": "4.7 (405) — AllTrails title count 405; the star line shows 258 ratings",
+      "uses": [
+       "hike"
+      ],
+      "note": "AllTrails gives best months as June through September, so a 15 May arrival is a few weeks early — at roughly 9,600 ft on hatchery grounds the loop should be walkable but muddy, with snow possible in the shaded spruce-fir. Not a closure, a caveat. · A short interpretive wooded loop on the grounds of the second-oldest federal fish hatchery in the country, with a picnic area halfway and benches looking at the Sawatch. Half an hour, right by the road — the useful one for a bad-weather afternoon. The hatchery grounds are also the trailhead for Rock Creek, Highline and Kearney Park into the Mount Massive Wilderness.",
+      "dogs": true
+     },
+     {
+      "name": "Hagerman Tunnel Trail (via Colorado Midland Centennial Trail)",
+      "url": "https://www.alltrails.com/trail/us/colorado/douglass-city-and-hagerman-tunnel-via-windsor-lake-trailhead",
+      "difficulty": "Moderate",
+      "distance": "6.1 mi round trip",
+      "rating": "4.6 (1,287)",
+      "time": "2.5-3 hrs — historic railroad grade past Hagerman Lake to a collapsed tunnel",
+      "dogs": true
+     },
+     {
+      "name": "Turquoise Lake Trail",
+      "url": "https://www.alltrails.com/trail/us/colorado/turquoise-lake-trail--3",
+      "difficulty": "Easy",
+      "distance": "~11 mi full loop (shorter out-and-back segments possible)",
+      "rating": "4.5 (1,189)",
+      "time": "3.5-5 hrs for full loop; flat lakeside sections good for a dog",
+      "dogs": true
+     },
+     {
+      "name": "Boulders and Giddy Up Loop",
+      "url": "https://www.alltrails.com/trail/us/colorado/boulders-and-giddy-up-loop",
+      "difficulty": "Easy",
+      "time": "1 hr 43 min",
+      "distance": "5.0 mi loop",
+      "rating": "4.4 (122) — AllTrails title count 122; the star line shows 106 ratings",
+      "uses": [
+       "hike",
+       "bike"
+      ],
+      "dogs": true,
+      "note": "AllTrails gives best months as May through October — the 15 May arrival is the first day of that window, so expect soft ground rather than snow. The trails double as the Leadville nordic loops in winter, which is why they are cut gently. · The easy loop that actually works in mid-May: 40 ft of range on the Giddy Up section, 10,190-10,230 ft, five miles at an hour and three quarters. Shared with mountain bikers."
+     },
+     {
+      "name": "North Mount Elbert Trail",
+      "url": "https://www.alltrails.com/trail/us/colorado/north-mount-elbert-trail--3",
+      "difficulty": "Hard",
+      "distance": "9.4 mi round trip",
+      "rating": "4.8 (9,248)",
+      "time": "8-10 hrs (full day, 4,700 ft gain to Colorado's highest peak)",
+      "dogs": true
+     },
+     {
+      "name": "Mount Massive Trail (Southwest Slopes standard route)",
+      "url": "https://www.alltrails.com/trail/us/colorado/mount-massive-southwest-slopes-trail",
+      "difficulty": "Hard",
+      "distance": "13.75 mi round trip",
+      "rating": "4.7 (1,403)",
+      "time": "10-12 hrs (full day, 4,500 ft gain, Colorado's 2nd-highest peak)",
+      "dogs": true
+     }
+    ],
+    "offroad": [
+     {
+      "tag": "A 1.8-mile 4WD-only spur that shortens the South Elbert approach — summer access only, listed by the Forest Service as open to four-wheel drive vehicles in summer.",
+      "name": "FS Road 125.B, South Mount Elbert trailhead extension",
+      "url": "https://www.fs.usda.gov/r02/psicc/recreation/trails/south-mount-elbert-trail-1481",
+      "distance": "1.8 mi",
+      "difficulty": "Forest Service: four-wheel drive only, summer season; impassable to vehicles in winter",
+      "season": "Summer only",
+      "note": "The trail it serves, South Mount Elbert #1481, is 5.8 mi with 4,800 ft of gain from the lower trailhead. The road starts just beyond the lower parking lot; there is a ford about 1.5 mi up, and informal dispersed sites line the first mile if you would rather park and walk. Access is from Leadville: 15 mi south on US 24, west 3.75 mi on CO 82, then right on Lake CR 24 for 1.5 mi.",
+      "rig": "truck"
+     },
+     {
+      "tag": "High-clearance 4WD recommended, very rough. Five miles west from Leadville on Lake CR 4, then 5.5 miles on FS 105 to the summit, with views over Turquoise Lake and into the Mount Massive, Hunter-Fryingpan and Holy Cross wildernesses; continues past Ruedi Reservoir to Basalt. Snowbound in mid-May — a summer route.",
+      "name": "Hagerman Pass (FS 105), 11,925 ft",
+      "url": "https://www.fs.usda.gov/r02/psicc/recreation/hagerman-pass",
+      "distance": "5 mi west from Leadville on Lake CR 4, then 5.5 mi on FS 105 to the summit",
+      "difficulty": "Forest Service: road is \"very rough\"; \"high-clearance, four-wheel drive vehicles are recommended\"",
+      "note": "The Forest Service page publishes no open or close dates at all for this pass — the seasonal timing in the tag is not theirs and should be checked with the Leadville Ranger District. The 1880s railroad history is the reason the grade exists; west of the summit it continues through White River National Forest past Ruedi Reservoir to CO 82 at Basalt.",
+      "rig": "truck"
+     },
+     {
+      "tag": "High-clearance 4x4/OHV route past Turquoise Lake toward the old Hagerman Tunnel rail grade near Ivanhoe — clears earlier than Mosquito Pass but still snow-dependent at this elevation in late May",
+      "name": "Hagerman Pass Road (Road 105)",
+      "url": "https://www.fs.usda.gov/r02/psicc/recreation/hagerman-pass",
+      "distance": "5 mi west from Leadville on Lake CR 4, then 5.5 mi on FS 105 to the summit",
+      "difficulty": "Forest Service: road is \"very rough\"; \"high-clearance, four-wheel drive vehicles are recommended\"",
+      "note": "Same road as the Hagerman Pass entry above — one route, listed twice in this box. The Forest Service publishes no seasonal dates for it.",
+      "rig": "truck"
+     },
+     {
+      "tag": "Dirt, not maintained in winter, rough but not technical. The one route on this list with any chance of being driveable in the third week of May — go as far as the snow lets you.",
+      "name": "Halfmoon Road (FS 110) to Elbert Creek and the Mount Massive trailhead",
+      "url": "https://www.fs.usda.gov/r02/psicc/recreation/halfmoon-recreation-area",
+      "difficulty": "not rated by the Forest Service on this page",
+      "note": "The authority page confirms the road and what it reaches — FS 110 follows the southern border of the Mount Massive Wilderness and serves several campgrounds plus the Mount Massive and North Elbert trailheads — but publishes no surface, mileage or vehicle guidance. The Forest's own trail pages add that the road is not maintained in winter and that the last half mile to the trailhead needs high clearance and 4WD. Very busy in summer.",
+      "rig": "truck"
+     },
+     {
+      "tag": "A 9.5-mile interpretive auto tour route, moderate to difficult, steep and very rocky, high-clearance 4WD recommended. The Forest Service says it is 'usually only open for six to eight weeks after the snow melts in July' — so it is firmly shut on these dates. Brochure available from the South Park Ranger District in Fairplay.",
+      "name": "Mosquito Pass (FS 438)",
+      "url": "https://www.fs.usda.gov/r02/psicc/recreation/mosquito-pass-auto-tour",
+      "distance": "9.5 mi",
+      "difficulty": "Forest Service: \"moderate to difficult, steep and very rocky\"",
+      "season": "Forest Service: \"usually only open for six to eight weeks after the snow melts in July\"",
+      "note": "The Forest Service signs and numbers this as County Road 12, not 438 — worth knowing at the junction. The tour starts from Fairplay: north on CO 9 for about 4.2 mi, then left onto CR 12, and the interpretive stops begin almost immediately. The brochure is a download from this page as well as a paper copy at the South Park Ranger District.",
+      "rig": "truck"
+     },
+     {
+      "tag": "13,185-ft high-clearance 4x4-only pass linking Leadville to Alma (CO's highest through-road); typically only reliably open July-Sept — likely still snow-closed or marginal during a May 25-June 2 visit, so treat it as a later-summer item, not this trip",
+      "name": "Mosquito Pass Road",
+      "url": "https://www.fs.usda.gov/r02/psicc/recreation/mosquito-pass-auto-tour",
+      "distance": "9.5 mi",
+      "difficulty": "Forest Service: \"moderate to difficult, steep and very rocky\"",
+      "season": "Forest Service: \"usually only open for six to eight weeks after the snow melts in July\"",
+      "note": "Same road as the Mosquito Pass (FS 438) entry above — one route, listed twice in this box. Signed as County Road 12 from the Fairplay side.",
+      "rig": "truck"
+     }
+    ],
+    "scenicDrives": [
+     {
+      "name": "Independence Pass (CO-82, Twin Lakes to Aspen)",
+      "tag": "12,095-ft pass with big alpine views; CDOT typically reopens it the Thursday before Memorial Day, right around your arrival date — treat as weather-dependent until confirmed open",
+      "url": "https://www.codot.gov/projects/archived-project-sites/SH82/independence-pass/independence-pass-travel-information.html",
+      "rig": "truck"
+     },
+     {
+      "name": "Top of the Rockies National Scenic Byway",
+      "tag": "115-mile byway linking Leadville, Twin Lakes, Redcliff, Minturn and Aspen over Tennessee, Fremont and Independence Passes, crossing the Continental Divide three times",
+      "url": "https://www.codot.gov/travel/coloradobyways/south-central/top-rockies",
+      "rig": "truck"
+     }
+    ],
+    "forum": "Do not take the coach anywhere near CO 82. CDOT's own Independence Pass FAQ says 'absolutely no vehicles over 35 feet in length may use the Pass at any time' because of the narrow, winding and single-lane sections — a 40 ft coach is illegal on it in either direction, in any season. On these dates it is academic anyway: CDOT opens the pass around the Thursday before Memorial Day, so in the third week of May it will still be gated at Twin Lakes. Treat the whole stop as a truck day trip out of the Arkansas valley — 50 miles up US 24, 3,000 ft of gain, and a real chance of snow in town while it is spring at camp. Fill the fuel tank in Buena Vista rather than Leadville, and if you take the dog, remember you are asking it to go from 7,000 to 10,150 ft in an hour.",
+    "camp": "Salida area RV park (Arkansas River valley, ~7,080 ft)",
+    "activities": [
+     {
+      "name": "Mineral Belt Trail",
+      "detail": "11.6-mile paved loop around the historic mining district — walkable in sections, bikeable in full.",
+      "entity": "The 11.6-mile paved loop around Leadville, which has its own article under its full name, Mineral Belt National Recreation Trail.",
+      "links": [
+       {
+        "label": "Wikipedia — Mineral Belt National Recreation Trail",
+        "url": "https://en.wikipedia.org/wiki/Mineral_Belt_National_Recreation_Trail"
+       }
+      ]
+     },
+     {
+      "name": "Leadville National Historic District",
+      "detail": "Genuinely preserved 1880s mining-boom downtown — mining museums, historic hotel, real walkability.",
+      "entity": "Leadville, Colorado",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leadville%2C_Colorado"
+       }
+      ]
+     },
+     {
+      "name": "Turquoise Lake / Twin Lakes",
+      "detail": "High-alpine lakes just outside town — check seasonal road/campground status before committing the coach.",
+      "entity": "Sugar Loaf Dam",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sugar_Loaf_Dam"
+       }
+      ]
+     },
+     {
+      "name": "Leadville historic district",
+      "detail": "At about 10,150 ft this is the highest incorporated city in the United States and the whole Victorian core is a National Historic Landmark District — Harrison Avenue, the Tabor Opera House, the silver-boom banks and saloons. It is a walking town, which is the point: after a week at 7,000 ft you will feel the extra 3,000 ft on the first block.",
+      "entity": "The Leadville Historic District, a National Historic Landmark district covering the town core and 67 mines east of it.",
+      "links": [
+       {
+        "label": "Wikipedia — Leadville Historic District",
+        "url": "https://en.wikipedia.org/wiki/Leadville_Historic_District"
+       }
+      ]
+     },
+     {
+      "name": "Turquoise Lake loop drive",
+      "detail": "Follow the signs west out of Leadville. The road rings the reservoir at around 9,900 ft and strings together the entire Forest Service complex — Matchless, Baby Doe, Molly Brown, Tabor, Father Dyer, Belle of Colorado, Silver Dollar and May Queen campgrounds, the Sugar Loaf Dam, and a set of named viewpoints (Mosquito View, Shimmering Point, Valley View, Boustead Tunnel). Campgrounds are listed May through September and are weather dependent, so mid-May you may find gates shut but the road driveable.",
+      "entity": "Sugar Loaf Dam",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sugar_Loaf_Dam"
+       }
+      ]
+     },
+     {
+      "name": "Leadville National Fish Hatchery",
+      "detail": "2846 Highway 300, three miles south of town then west on CO 300. Office hours Mon–Fri 7:00–3:30, free, tours by appointment. Eleven trails leave from the grounds, from the 0.10-mile Evergreen Lake 2 trail up to the 2.10-mile Highline and the 1.94-mile Rock Creek trail; Rock Creek, Highline and Kearney Park all connect out into the Mount Massive Wilderness. It takes 36,000 visitors a year and is the easiest low-effort walk of the day at this altitude.",
+      "entity": "Leadville National Fish Hatchery",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leadville_National_Fish_Hatchery"
+       }
+      ]
+     },
+     {
+      "name": "Twin Lakes and the Interlaken ruins",
+      "detail": "Lakeview Campground at 9,500 ft looks straight down onto Twin Lakes Reservoir. On the south shore, the Interlaken Historic Resort was built as the Lakeside Resort in the 1870s by John A. Staley, then bought in 1883 by the millionaire James V. Dexter, who renamed it Interlaken, added 2,000 acres, an orchestra pavilion and billiard tables and ran it as a world-class resort. Interpretive exhibits on site, no water or toilets — and check current Forest Service alerts, the hotel and annex areas have been closed for tree hazards.",
+      "entity": "Two things. Twin Lakes, the glacier-carved pair south of Leadville, has an article. The Interlaken resort ruins on the south shore do not, and the Twin Lakes article does not mention them, so only Twin Lakes is linked.",
+      "links": [
+       {
+        "label": "Wikipedia — Twin Lakes, Lake County, Colorado",
+        "url": "https://en.wikipedia.org/wiki/Twin_Lakes%2C_Lake_County%2C_Colorado"
+       }
+      ]
+     },
+     {
+      "name": "Drive to the Mount Elbert trailheads (and look, not climb)",
+      "detail": "North Mount Elbert Trail #1484 is 4.3 miles with 4,400 ft of gain from Halfmoon Road near Elbert Creek Campground; South Mount Elbert Trail #1481 is 5.8 miles with 4,800 ft of gain from Lake County Road 24 above Twin Lakes, plus 1.8 miles on FS Road 125.B that only opens to 4WD in summer. Both are class-one walk-ups in August and full winter mountaineering in the third week of May. The realistic outing is to drive Halfmoon Road as far as it is clear and stand at the foot of the highest peak in the Rockies.",
+      "entity": "Mount Elbert",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Elbert"
+       }
+      ]
+     },
+     {
+      "name": "Halfmoon Road in the truck",
+      "detail": "Three miles south of Leadville on US 24, turn right on CO 300 at the fish hatchery sign, go about three quarters of a mile and turn left at the Halfmoon Campground sign. Dirt, not maintained in winter, and it gets you to Elbert Creek Campground at 10,000 ft (sites take 25–35 ft, so genuinely small) and the Mount Massive trailhead. This is the road that makes the Elbert and Massive trailheads reachable, and it is the reason you bring the pickup.",
+      "entity": "The Halfmoon Creek road southwest of Leadville that serves the Mount Elbert and Mount Massive trailheads. The road has no article; the Mount Elbert article documents the Halfmoon Creek trailheads it exists to reach.",
+      "links": [
+       {
+        "label": "Wikipedia — Mount Elbert",
+        "url": "https://en.wikipedia.org/wiki/Mount_Elbert"
+       }
+      ]
+     }
+    ],
+    "nearbyTowns": [
+     {
+      "name": "Twin Lakes",
+      "detail": "A tiny historic village at the foot of Independence Pass, about 15 miles south of Leadville on CO 82 — the Twin Lakes Historic District, the Interlaken trailhead and the best view of Mount Elbert from lake level. Turn around before the pass gate; the road beyond is closed and length-limited anyway."
+     },
+     {
+      "name": "Fairplay",
+      "detail": "Over Trout Creek Pass and up US 285 on the other side of the valley, in South Park. South Park City is a restored 1880s mining-town museum, and Fairplay is the eastern trailhead for the Mosquito Pass auto tour if you ever come back in July when it opens."
+     },
+     {
+      "name": "Buena Vista",
+      "detail": "The natural coffee-and-fuel stop halfway up US 24, 25 miles from camp. If the Leadville day gets weathered out, drop into Chalk Creek Canyon or the Midland trail from here instead of driving the whole way north."
+     }
+    ],
+    "poi": [
+     {
+      "name": "Leadville historic district (Harrison Ave, ~10,150 ft)",
+      "lat": 39.25056,
+      "lng": -106.29111,
+      "kind": "town",
+      "confidence": "verified",
+      "source": "Wikipedia/DBpedia — Leadville, Colorado"
+     },
+     {
+      "name": "Matchless Campground, Turquoise Lake (9,900 ft)",
+      "lat": 39.2581,
+      "lng": -106.35945,
+      "kind": "water",
+      "confidence": "verified",
+      "source": "fs.usda.gov/r02/psicc/recreation/matchless-campground"
+     },
+     {
+      "name": "Leadville National Fish Hatchery, 2846 Highway 300",
+      "lat": 39.225332,
+      "lng": -106.39224,
+      "kind": "historic",
+      "confidence": "verified",
+      "source": "fws.gov/fish-hatchery/leadville/visit-us"
+     },
+     {
+      "name": "Elbert Creek Campground / North Mount Elbert trailhead area, Halfmoon Rd (10,000 ft)",
+      "lat": 39.15212,
+      "lng": -106.41336,
+      "kind": "trailhead",
+      "confidence": "approximate",
+      "source": "fs.usda.gov/r02/psicc/recreation/elbert-creek-campground — note the Forest Service publishes a near-identical coordinate for its 'Mount Elbert' page, so this pin is the Halfmoon Road trailhead area rather than a surveyed campground point"
+     },
+     {
+      "name": "Lakeview Campground, Twin Lakes Reservoir (9,500 ft)",
+      "lat": 39.09895,
+      "lng": -106.36193,
+      "kind": "camp",
+      "confidence": "verified",
+      "source": "fs.usda.gov/r02/psicc/recreation/lakeview-campground"
+     },
+     {
+      "name": "Interlaken Historic Resort, south shore of Twin Lakes",
+      "lat": 39.07714,
+      "lng": -106.3466,
+      "kind": "historic",
+      "confidence": "verified",
+      "source": "fs.usda.gov/r02/psicc/recreation/interlaken-historic-resort"
+     },
+     {
+      "name": "Buena Vista town centre — halfway point on the US 24 drive north",
+      "lat": 38.8422,
+      "lng": -106.1311,
+      "kind": "town",
+      "confidence": "verified",
+      "source": "Wikipedia/DBpedia — Buena Vista, Colorado"
+     }
+    ],
+    "weather": {
+     "flag": "orange",
+     "reason": "10,152ft elevation — real overnight freeze risk even in mid-May, and some high-country roads/campgrounds may still be seasonally closed."
+    },
+    "tempF": {
+     "avgMax": 56,
+     "avgMin": 26
+    },
+    "campNotes": [
+     {
+      "t": "<b>Rig note.</b> The coach does not move for this stop — it stays on hookups in the Arkansas valley at about 7,080 ft and everything here is done in the pickup, which is the only safe way to do it. The hard limit to know is CO 82 over Independence Pass: 35 ft maximum, no exceptions, narrow with single-lane sections. If you ever do reposition the coach to Leadville itself, US 24 north of Leadville climbs to Fremont Pass and south-east crosses Tennessee Pass — long sustained grades where a 40 ft coach plus towed truck wants low gears and a cool head. Elbert Creek Campground tops out at 25–35 ft per site, so no Forest Service campground up here is an option for this rig.",
+      "k": "safety"
+     },
+     {
+      "t": "<b>Rebased off the mountain.</b> Leadville sits at about 10,150 ft, its snowy season runs to Jun 5, and the nearby Forest Service campgrounds — Father Dyer at 9,900 ft, Elbert Creek at 10,000 ft — open Memorial Day at the earliest, with Elbert Creek capping sites at 25-35 ft anyway. A mid-May arrival in a 40ft coach was not realistic. Salida at about 7,080 ft (or Buena Vista at 7,965 ft) is the sane base; Leadville is an hour up the valley in the truck.",
+      "k": "rig"
+     },
+     {
+      "t": "Route in and out on US-24 and US-285 only. <b>Independence Pass on SH-82 bans all vehicles over 35 ft year-round</b>, so the coach can never use it, and it does not typically reopen until the Thursday before Memorial Day in any case.",
+      "k": "rig"
+     },
+     {
+      "t": "Book Sugar Loafin' early — Memorial Day week fills fast and site spacing is tight for 40-ft rigs.",
+      "k": "rig"
+     },
+     {
+      "t": "Don't attempt Mosquito Pass with the truck until you've confirmed it's actually open for the season (July-Sept typical).",
+      "k": "season"
+     },
+     {
+      "t": "Watch the dog and cat for altitude effects the first couple of days at 10,000+ ft.",
+      "k": "general"
+     }
+    ],
+    "campResearch": {
+     "verdict": "Sugar Loafin' Campground is the top pick for an 8-night stay with a dog and cat: full hookups (30/50 amp), pull-through sites confirmed to fit rigs up to 42 ft, and it's a short drive to Turquoise Lake and downtown Leadville. It won't be fancy (tight site spacing, rough interior roads) but it's the most reliable full-hookup option at this altitude for a 40-ft coach towing a truck.",
+     "paid_options": [
+      {
+       "name": "Sugar Loafin' Campground",
+       "type": "Private RV Park",
+       "rig_note": "Longest rig reported on Campendium was 42 ft in a pull-through — should fit a 40-ft Class A plus towed truck if you request a pull-through site",
+       "price_note": "~$45/night (Good Sam/AAA/AARP discounts accepted)",
+       "pros": "Full 30/50-amp hookups, dump station, laundry, store, near Turquoise Lake; pets welcome",
+       "cons": "Sites close together, uneven pads, rough/potholed interior roads per reviewers",
+       "source_url": "https://maps.campendium.com/us/leadville-co/camping-rv/sugar-loafin-campground-leadville"
+      },
+      {
+       "name": "Lakeview Campground (San Isabel NF, Twin Lakes)",
+       "type": "National Forest Campground",
+       "rig_note": "One reviewer fit a 45-ft Class C, but reviewers explicitly warn most sites are not big-rig friendly — reserve a specific large/pull-through site in advance via Recreation.gov if attempting this with a 40-ft coach",
+       "price_note": "Standard USFS nightly fee (check Recreation.gov)",
+       "pros": "Right on Twin Lakes Reservoir, stunning views, vault toilets, reservable",
+       "cons": "No hookups, access road has potholes/speed bumps",
+       "source_url": "https://www.recreation.gov/camping/campgrounds/232067"
+      }
+     ],
+     "boondock_options": [
+      {
+       "name": "Halfmoon Creek South Dispersed Camping (San Isabel NF)",
+       "type": "Free Dispersed / Forest Road Camping",
+       "notes": "Forest Road 110 is maintained gravel; the wide upper field area can fit larger rigs, but reviewers say not to take a big rig past that point onto narrower creek-access spurs. Free, near Mt. Elbert/Mt. Massive trailheads, but weekend ATV/Jeep traffic is loud",
+       "source_url": "https://maps.campendium.com/us/leadville-co/camping-rv/halfmoon-creek-south-dispersed-camping",
+       "rig_fit": "unclear"
+      }
+     ],
+     "caveats": "This is a high-altitude stop (9,600-10,200+ ft) for the full May 25-June 2 window — watch pets for altitude lethargy/appetite loss and keep them hydrated. Snow is realistic at this elevation even in late May; Mosquito Pass will almost certainly still be closed, and Independence Pass typically reopens right around your May 25 arrival date, so treat any pass drive as weather-dependent until you check CDOT/COtrip conditions on site. USFS dispersed and Lakeview Campground have very limited or no big-rig-friendly sites, so if you want a guaranteed hookup spot for 8 nights, book Sugar Loafin' well ahead — Memorial Day week is peak season in this corridor.",
+     "audit_2026_07": {
+      "verdict": "KEPT",
+      "previous_camp": "Sugar Loafin' Campground",
+      "finding": "AUDIT: clearly correct as-is. The Turquoise Lake ring (Baby Doe, Matchless, May Queen) is spectacular but sits at 9,900ft with gates that commonly don't open until late May — these are May 15-21 dates. None have hookups, Matchless has been running with no potable water, and neither publishes a max length, which is itself a booking risk at 40ft."
+     }
+    },
+    "reviewFlags": [
+     {
+      "claim": "rigWarning: \"US 24 north of Leadville climbs to Fremont Pass and south-east crosses Tennessee Pass.\"",
+      "problem": "Both passes are on the wrong road and the wrong side of town. Tennessee Pass (10,424 ft) is on US 24 about 9 miles NORTH of Leadville toward Minturn. Fremont Pass (11,318 ft) is on CO 91, north-EAST of Leadville toward Copper Mountain — it is not on US 24 at all. US 24 south-east of Leadville toward Buena Vista crosses no named pass; it descends the Arkansas valley. A driver planning a 40 ft coach + toad reposition o"
+     },
+     {
+      "claim": "rigWarning: \"The coach does not move for this stop — it stays on hookups in the Arkansas valley at about 7,080 ft.\"",
+      "problem": "The coach does move. The preceding stop (buena-vista-co, 7–15 May, 8 nights) is booked at Snowy Peaks RV Park in Buena Vista at ~7,960 ft; this stop's camp record is \"Salida area RV park (Arkansas River valley, ~7,080 ft)\" at 38.5347/-105.9989. So the plan repositions the coach 25 miles back SOUTH to Salida on 15 May — in the wrong direction for a Leadville day trip, adding ~50 miles to every round trip (35 mi each w"
+     }
+    ],
+    "tz": "America/Denver"
+   },
+   "parked": {
+    "when": "2026-12-06",
+    "why": "Merged: Leadville is a day trip from the Buena Vista stay, and Salida/Buena Vista went from 21 nights to 8 to make room for the re-homed stops.",
+    "whereNext": "Leadville day trip from buena-vista-co.",
+    "wasArrive": "2028-05-15",
+    "wasDepart": "2028-05-21",
+    "wasNights": 6,
+    "wasLeg": "colorado",
+    "wasTrip": "east"
+   },
+   "highlights": [
+    {
+     "stop_id": "leadville-co",
+     "stop_name": "Leadville, CO",
+     "name": "Mineral Belt Trail",
+     "type": "sight",
+     "summary": "11.6-mile paved loop around the historic mining district — walkable in sections, bikeable in full.",
+     "link": "https://www.google.com/search?q=Mineral%20Belt%20Trail",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "leadville-co",
+     "stop_name": "Leadville, CO",
+     "name": "Leadville National Historic District",
+     "type": "sight",
+     "summary": "Genuinely preserved 1880s mining-boom downtown — mining museums, historic hotel, real walkability.",
+     "link": "https://www.google.com/search?q=Leadville%20National%20Historic%20District",
+     "flag": "green",
+     "flag_reason": null
+    }
+   ],
+   "issues": [],
+   "bookings": [
+    {
+     "id": "leadville-co",
+     "trip": "east",
+     "name": "Leadville, CO",
+     "arrive": "2028-05-15",
+     "camp": "Sugar Loafin' Campground",
+     "system": "walk-up / private",
+     "leadMonths": null,
+     "opensISO": null,
+     "opensLocalTime": null,
+     "confidence": "unknown",
+     "critical": true,
+     "url": null,
+     "note": "Sugar Loafin' Campground — private, no published window; book early because Memorial Day week fills fast and site spacing is tight for 40ft rigs (longest reported was 42ft in a pull-through). Lakeview Campground (San Isabel NF) is reservable on Recreation.gov but reviewers warn most sites are not big-rig friendly.",
+     "depart": "2028-05-21",
+     "nights": 6,
+     "what": "RV site, 6 nights — 40ft Class A + towed truck",
+     "phone": null,
+     "how": "call",
+     "howText": "Private park — call to book; no online window published."
+    }
+   ]
+  },
+  {
+   "stop": {
+    "id": "salida-buenavista",
+    "name": "Salida, CO",
+    "leg": "leg1",
+    "lat": 38.5347,
+    "lng": -105.9994,
+    "nights": 8,
+    "arrive": "2027-04-03",
+    "depart": "2027-04-11",
+    "blurb": "Colorado's largest National Historic District; SteamPlant/Riverwalk area and Creative Arts District. Class III-IV run at Browns Canyon National Monument; mellower Class I-II float between Buena Vista and Fisherman's Bridge.",
+    "note": null,
+    "alltrails": [
+     {
+      "name": "Waterdog Lakes",
+      "url": "https://www.alltrails.com/trail/us/colorado/waterdog-lakes",
+      "label": "Waterdog Lakes",
+      "difficulty": "Moderate",
+      "distance": "3.3 mi",
+      "rating": "4.7 (1435)",
+      "time": "2–2.5 hr"
+     },
+     {
+      "name": "Arkansas River Trail From Hecla Junction",
+      "url": "https://www.alltrails.com/trail/us/colorado/arkansas-river-trail-from-hecla-junction",
+      "label": "Arkansas River Trail From Hecla Junction",
+      "difficulty": "Easy",
+      "distance": "2.2 mi",
+      "rating": "4.7 (562)",
+      "time": "0.5–1 hr",
+      "dogs": true
+     },
+     {
+      "name": "Front Side Tenderfoot Little Rattler and Spiral Trail",
+      "url": "https://www.alltrails.com/trail/us/colorado/front-side-tenderfoot-little-rattler-and-spiral-trail",
+      "label": "Front Side Tenderfoot Little Rattler and Spiral Trail",
+      "difficulty": "Moderate",
+      "distance": "4.4 mi",
+      "rating": "4.6 (682)",
+      "time": "2–2.5 hr"
+     },
+     {
+      "name": "Old Monarch Pass Loop",
+      "url": "https://www.alltrails.com/trail/us/colorado/old-monarch-pass-loop",
+      "label": "Old Monarch Pass Loop",
+      "difficulty": "Easy",
+      "distance": "3.1 mi",
+      "rating": "4.6 (599)",
+      "time": "1.5–2 hr"
+     },
+     {
+      "name": "Salida River Trail",
+      "url": "https://www.alltrails.com/trail/us/colorado/salida-river-trail",
+      "label": "Salida River Trail",
+      "difficulty": "Easy",
+      "distance": "3.8 mi",
+      "rating": "4.4 (991)",
+      "time": "1–1.5 hr"
+     },
+     {
+      "name": "Midland Railroad Grade (Historic)",
+      "url": "https://www.alltrails.com/trail/us/colorado/midland-railroad-grade-historic",
+      "difficulty": "Moderately challenging",
+      "time": "3 h 15 min",
+      "distance": "8.8 mi point-to-point",
+      "rating": "72 reviews",
+      "uses": [
+       "hike",
+       "bike"
+      ],
+      "dogs": true,
+      "cruise": "candidate",
+      "cruiseWhy": "A former rail grade, which is the shape that has produced every confirmed cruise on this trip. Dogs on leash per the listing. Surface not verified — check before committing to it as the dog-carrier ride here."
+     }
+    ],
+    "offroad": [
+     {
+      "name": "Mount Antero",
+      "url": "https://www.trailsoffroad.com/US/colorado/trails/390-mount-antero",
+      "label": "Mount Antero",
+      "distance": "7.07 mi",
+      "rating": "4.9 (78)",
+      "rig": "truck"
+     },
+     {
+      "name": "Tincup Pass",
+      "url": "https://www.trailsoffroad.com/US/colorado/trails/480-tincup-pass",
+      "label": "Tincup Pass",
+      "distance": "12.69 mi",
+      "rating": "4.7 (165)",
+      "note": "Trails Offroad — snowed in Apr/May, opens ~July",
+      "rig": "truck"
+     },
+     {
+      "name": "Hancock Pass",
+      "url": "https://www.trailsoffroad.com/US/colorado/trails/1082-hancock-pass",
+      "label": "Hancock Pass",
+      "distance": "3.77 mi",
+      "rating": "4.8 (80)",
+      "rig": "truck"
+     },
+     {
+      "name": "Bald Mountain Gulch",
+      "url": "https://www.trailsoffroad.com/US/colorado/trails/619-bald-mountain-gulch",
+      "label": "Bald Mountain Gulch",
+      "distance": "8.64 mi",
+      "rating": "4.6 (62)",
+      "rig": "truck"
+     },
+     {
+      "name": "Weston Pass",
+      "url": "https://www.trailsoffroad.com/US/colorado/trails/491-weston-pass",
+      "label": "Weston Pass",
+      "distance": "20.64 mi",
+      "rating": "4.4 (61)",
+      "rig": "truck"
+     }
+    ],
+    "forum": "Browns Canyon National Monument (BLM, near Nathrop) recommended for free dispersed camping/day-use with river access — rough access road, zero facilities.",
+    "camp": "Snowy Peaks RV Park and Rentals",
+    "activities": [
+     {
+      "name": "Salida historic downtown + Arkansas Riverwalk",
+      "when": "Early evening for cooler temps, galleries open",
+      "detail": "Colorado's largest National Historic District; SteamPlant/Riverwalk area and Creative Arts District.",
+      "entity": "Salida, Colorado",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salida%2C_Colorado"
+       },
+       {
+        "label": "AllTrails — Salida River Trail",
+        "url": "https://www.alltrails.com/trail/us/colorado/salida-river-trail"
+       }
+      ],
+      "difficulty": "Easy",
+      "distance": "3.8 mi",
+      "uses": [
+       "hike"
+      ],
+      "rating": "4.4 (991)"
+     },
+     {
+      "name": "Arkansas River whitewater rafting (Browns Canyon)",
+      "when": "Late May-June biggest water, July-Aug gentler",
+      "detail": "Class III-IV run at Browns Canyon National Monument; mellower Class I-II float between Buena Vista and Fisherman's Bridge.",
+      "entity": "Browns Canyon National Monument",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Browns_Canyon_National_Monument"
+       },
+       {
+        "label": "BLM",
+        "url": "https://www.blm.gov/national-conservation-lands/colorado/browns-canyon"
+       }
+      ]
+     },
+     {
+      "name": "Collegiate Peaks 14er hike (Princeton or Yale)",
+      "when": "Start pre-dawn 5:30-6:30am for afternoon storms; snow can linger into June",
+      "detail": "Non-technical 14er hikes via rough trailhead roads; 8-10hr round trip.",
+      "entity": "Mount Princeton",
+      "links": [
+       {
+        "label": "Wikipedia — Mt Princeton",
+        "url": "https://en.wikipedia.org/wiki/Mount_Princeton"
+       },
+       {
+        "label": "Mount Yale",
+        "url": "https://en.wikipedia.org/wiki/Mount_Yale"
+       }
+      ]
+     },
+     {
+      "name": "Cottonwood Hot Springs + Monarch Crest",
+      "when": "Hot springs great year-round evening soak; Monarch Crest June-Sept",
+      "detail": "Hot springs ~5mi up Cottonwood Pass Road; Monarch Crest famous Continental Divide ridge hike/bike.",
+      "entity": "Monarch Pass",
+      "links": [
+       {
+        "label": "Wikipedia — Monarch Pass",
+        "url": "https://en.wikipedia.org/wiki/Monarch_Pass"
+       },
+       {
+        "label": "AllTrails — Old Monarch Pass Loop",
+        "url": "https://www.alltrails.com/trail/us/colorado/old-monarch-pass-loop"
+       }
+      ],
+      "difficulty": "Easy",
+      "distance": "3.1 mi",
+      "uses": [
+       "hike"
+      ],
+      "rating": "4.6 (599)"
+     },
+     {
+      "name": "Buena Vista.",
+      "entity": "Buena Vista, Colorado",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Buena_Vista%2C_Colorado"
+       }
+      ]
+     },
+     {
+      "name": "St. Elmo ghost town only if the access road is open and dry.",
+      "entity": "Saint Elmo, Colorado",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saint_Elmo%2C_Colorado"
+       }
+      ]
+     },
+     {
+      "name": "Royal Gorge as an optional day trip.",
+      "entity": "Royal Gorge",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Royal_Gorge"
+       }
+      ]
+     }
+    ],
+    "nearbyTowns": [
+     {
+      "name": "Poncha Springs, CO",
+      "distance": "~5 mi / ~10 min",
+      "note": "Crossroads town, gateway to Monarch Pass."
+     },
+     {
+      "name": "Nathrop, CO",
+      "distance": "~8 mi south of Buena Vista / ~15 min",
+      "note": "Access to Mount Princeton and Cottonwood Hot Springs, road to St. Elmo ghost town."
+     },
+     {
+      "name": "Crestone, CO",
+      "distance": "~57 mi / ~1hr 15min",
+      "note": "Remote Sangre de Cristo village known for spiritual retreat centers."
+     }
+    ],
+    "poi": [
+     {
+      "name": "Salida Historic Downtown District",
+      "lat": 38.5352,
+      "lng": -106.002,
+      "type": "town"
+     },
+     {
+      "name": "Browns Canyon National Monument",
+      "lat": 38.66,
+      "lng": -106.1,
+      "type": "trail"
+     },
+     {
+      "name": "Mount Princeton",
+      "lat": 38.7491,
+      "lng": -106.2407,
+      "type": "trail"
+     },
+     {
+      "name": "Monarch Pass",
+      "lat": 38.511,
+      "lng": -106.331,
+      "type": "sight"
+     },
+     {
+      "name": "Cottonwood Hot Springs Inn & Spa",
+      "lat": 38.777,
+      "lng": -106.176,
+      "type": "camp"
+     }
+    ],
+    "weather": {
+     "flag": "green",
+     "reason": "No known seasonal-access conflict for this stop's scheduled dates."
+    },
+    "campResearch": {
+     "verdict": "Snowy Peaks RV Park (Buena Vista) is the best full-hookup base for this 8-night stay — confirmed rated to 75ft with multiple 50A pull-throughs, pet-friendly, year-round.",
+     "paid_options": [
+      {
+       "name": "Snowy Peaks RV Park and Rentals",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Confirmed: accommodates rigs up to 75ft; full hookups at all site types; Luxury/Premium/Standard pull-through sites with 50A and 30A.",
+       "price_note": "Not published online — recent reviews cite ~$56-70/night; ask about a long-stay discount by phone",
+       "pros": "Largest confirmed length rating in the area, full hookups, wifi, laundry, mail/package receiving for long-term guests, leashed pets allowed",
+       "cons": "No rate transparency online; some reviewers note narrow sites/highway noise",
+       "source_url": "https://snowypeaksrvpark.com/"
+      },
+      {
+       "name": "Mt. Princeton RV Park & Cabins (Buena Vista)",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Max rig length 60ft; full hookups, both pull-through and back-in, 30/50A.",
+       "price_note": "$75/night (both site types), off-peak (excludes Jul/Aug)",
+       "pros": "Pet-friendly (up to 2 pets/site), reported excellent 5G coverage, ADA accessible, near Mt. Princeton Hot Springs",
+       "cons": "No published long-term rate — contact directly",
+       "source_url": "https://www.mtprincetonrvpark.com/ways-to-stay/rates/"
+      },
+      {
+       "name": "Salida RV Resort",
+       "type": "Private RV Resort/Park",
+       "rig_note": "States it accommodates all rig types up to Class A Motorcoaches; full hookups year-round, both pull-through and back-in, markets Premium Mountain View Pull-Through sites for Class A motorhomes.",
+       "price_note": "Not published — extended-stay/monthly options advertised, contact (719) 882-1569",
+       "pros": "Built for long-stay guests, 1,600+ ft of Arkansas River frontage, fitness center, propane on-site",
+       "cons": "No specific pet policy found — confirm directly",
+       "source_url": "https://www.salidarvresort.com/sites"
+      },
+      {
+       "name": "Chalk Creek Campground & RV Park (Nathrop)",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Confirmed via recent reviews: accommodates RVs up to 60ft; Upper Campground has full-hookup sites (30/50A) — book the Upper loop, not the electric-only Lower loop.",
+       "price_note": "Not confirmed; open March through January",
+       "pros": "Creekside shaded sites, close to Mt. Princeton Hot Springs, St. Elmo, Arkansas River rafting",
+       "cons": "Highway noise reported, especially weekends",
+       "source_url": "https://thedyrt.com/camping/colorado/chalk-creek-campground"
+      }
+     ],
+     "boondock_options": [
+      {
+       "name": "Mushroom Gulch Dispersed Area (Pike-San Isabel NF, off US-285)",
+       "type": "National Forest dispersed",
+       "notes": "Accessed via Forest Road 307 from US-285. Described as \"ideal for large RVs\" by a boondocking-focused source — the only dispersed area found plausibly suitable for a 40ft coach + toad. Road bumpy/rutted in places; cell signal next-to-nil. No fee/permit for casual dispersed camping (14-day limit typical). CAVEAT: the Forest Service is rolling out a \"designated dispersed camping\" program on the Salida Ranger District starting 2026 that could restrict casual dispersed camping by 2027 — call the district office (719-539-3591) before relying on it.",
+       "source_url": "https://www.boondockersbible.com/learn/dispersed-camping-near-buena-vista-co/",
+       "rig_fit": "yes"
+      }
+     ],
+     "caveats": "April 9 is early shoulder season (~7,900ft elevation) — most private parks should be open (Snowy Peaks, Salida RV Resort year-round; Chalk Creek March-January), but late snow/mud is possible and some seasonal amenities may not be in full swing. No park published a weekly/monthly rate online for the 8-night stay — get a phone quote before booking. Riverside RV Park (Salida) has no sewer/dump (only twice-weekly honey-wagon service) — ruled out for an 8-night full-hookup stay regardless of any length limit.",
+     "audit_2026_07": {
+      "verdict": "KEPT",
+      "previous_camp": "Snowy Peaks RV Park and Rentals",
+      "finding": "AUDIT: checked and correctly kept. The Arkansas Headwaters (AHRA) riverside sites are dry camping with no water and no dump — not viable for 8 nights in early April — and Salida East is dusty, shadeless and right on US-50. O'Haver Lake (San Isabel NF, 9,200ft, 45ft max) is genuinely beautiful but almost certainly still snowed shut in early April. Hecla Junction is disqualified outright: campers document a 40ft motorhome turning back at the loop's steep concrete drainage culverts."
+     }
+    },
+    "tempF": {
+     "avgMax": 57,
+     "avgMin": 27
+    },
+    "scenicDrives": [
+     {
+      "name": "Collegiate Peaks Scenic Byway.",
+      "url": "https://www.codot.gov/travel/coloradobyways/south-central/collegiate-peaks",
+      "rig": "truck"
+     },
+     {
+      "name": "Cottonwood Pass is seasonal and should be assumed closed this early.",
+      "url": "https://www.alltrails.com/trail/us/colorado/cottonwood-pass-scenic-drive-buena-vista-to-altmont",
+      "rig": "truck"
+     },
+     {
+      "name": "US-50 through Bighorn Sheep Canyon",
+      "url": "https://royalgorgeregion.com/bighorn-sheep-canyon/",
+      "note": "The Arkansas River canyon on US-50 between Salida and Parkdale (12 mi west of Canon City). Over 400 bighorn sheep use the cliffs; the pullouts along the river are the viewing. No designated-byway page exists for this stretch, so the Royal Gorge Region tourism board page is the best available source. Truck day-trip, as with every drive.",
+      "season": "US-50 is a year-round primary route; no seasonal gate. Arrive 3 Apr 2027 — open, but early-April ice and rockfall are normal in the canyon.",
+      "rig": "truck"
+     }
+    ],
+    "campNotes": [
+     {
+      "t": "Request the site farthest from the highway and main entrance.",
+      "k": "rig"
+     },
+     {
+      "t": "Use this stop for laundry, coach inspection, fluid checks, tire inspection and minor repairs.",
+      "k": "rig"
+     }
+    ],
+    "tz": "America/Denver"
+   },
+   "parked": {
+    "when": "2026-12-06",
+    "why": "Duplicate of the East Extension Salida / Buena Vista stays (May 2028), which now carry the visit.",
+    "whereNext": "Already covered by salida-co and buena-vista-co in May 2028.",
+    "wasArrive": "2027-04-03",
+    "wasDepart": "2027-04-11",
+    "wasNights": 8,
+    "wasLeg": "leg1",
+    "wasTrip": "main"
+   },
+   "highlights": [
+    {
+     "stop_id": "salida-buenavista",
+     "stop_name": "Salida, CO",
+     "name": "Browns Canyon National Monument",
+     "type": "trail",
+     "summary": "Named point of interest near this stop — see the itinerary panel for related activities.",
+     "link": "https://www.google.com/search?q=site%3Aalltrails.com%20Browns%20Canyon%20National%20Monument",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "salida-buenavista",
+     "stop_name": "Salida, CO",
+     "name": "Mount Princeton",
+     "type": "trail",
+     "summary": "Named point of interest near this stop — see the itinerary panel for related activities.",
+     "link": "https://www.google.com/search?q=site%3Aalltrails.com%20Mount%20Princeton",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "salida-buenavista",
+     "stop_name": "Salida, CO",
+     "name": "Monarch Pass",
+     "type": "sight",
+     "summary": "Named point of interest near this stop — see the itinerary panel for related activities.",
+     "link": "https://www.google.com/search?q=Monarch%20Pass%20Salida%2C%20CO",
+     "flag": "green",
+     "flag_reason": null
+    }
+   ],
+   "issues": [],
+   "bookings": [
+    {
+     "id": "salida-buenavista",
+     "trip": "main",
+     "name": "Salida, CO",
+     "arrive": "2027-04-03",
+     "camp": "Snowy Peaks RV Park and Rentals",
+     "system": "walk-up / private",
+     "leadMonths": null,
+     "opensISO": null,
+     "opensLocalTime": null,
+     "confidence": "unknown",
+     "critical": false,
+     "url": null,
+     "note": "Snowy Peaks RV Park — private, open March through January, no published booking window. Book the Upper full-hookup loop, not the electric-only Lower loop.",
+     "depart": "2027-04-11",
+     "nights": 8,
+     "what": "RV site, 8 nights — 40ft Class A + towed truck",
+     "phone": null,
+     "how": "call",
+     "howText": "Private park — call to book; no online window published."
+    }
+   ]
+  },
+  {
+   "stop": {
+    "id": "scottsbluff-ne",
+    "name": "Scottsbluff, NE",
+    "leg": "plains",
+    "lat": 41.8666,
+    "lng": -103.6672,
+    "nights": 6,
+    "arrive": "2028-05-28",
+    "depart": "2028-06-03",
+    "blurb": "Oregon Trail country — Scotts Bluff National Monument and Chimney Rock anchor a genuinely scenic, quiet stretch of the Nebraska Panhandle that most cross-country routes skip entirely.",
+    "note": "",
+    "alltrails": [
+     {
+      "name": "Saddle Rock Trail",
+      "url": "https://www.alltrails.com/trail/us/nebraska/saddle-rock-trail",
+      "difficulty": "Strenuous (NPS), with 435 ft of elevation change; AllTrails-derived cards have shown this as Hard",
+      "time": "1.5-2 hr round trip",
+      "distance": "1.6 mi one way (3.2 mi round trip)",
+      "rating": "4.7 (994)",
+      "uses": [
+       "hike"
+      ],
+      "dogs": true,
+      "note": "435 ft (NPS; an older NPS hiking-trails brochure gives 426 ft) gain · Open year-round; no seasonal conflict with a 28 May arrival. · Asphalt the whole way from the Visitor Center to the summit, through a foot tunnel. Two trailheads — one east of the Visitor Center, one off the North Overlook Trail at the top — so it can be walked one way using the Summit Shuttle, which is the version that suits a 53-year-old with a dog on a hot day. The first third across the prairie to Scott's Spring is near-level; the switchbacks and drop-offs are all in the upper section."
+     },
+     {
+      "name": "North Overlook Trail",
+      "url": "https://www.alltrails.com/trail/us/nebraska/north-overlook-trail",
+      "difficulty": "Moderate (NPS) — note the card has carried this as Easy; the paved surface is easy, the NPS grade is not",
+      "time": "30-45 min",
+      "distance": "0.5 mi if all the loops are made (NPS)",
+      "rating": "4.5 (299) — title count 299; the star line shows 220 ratings",
+      "uses": [
+       "hike"
+      ],
+      "dogs": true,
+      "note": "Open year-round; no seasonal conflict with a 28 May arrival. · Asphalt loop from the north end of the summit car park at the end of the scenic park road, taking in the North Platte valley, the towns of Scottsbluff and Gering, the badlands breaks along the south rim, and Chimney Rock away to the east. Connects to the top of the Saddle Rock Trail, which is what makes the one-way shuttle walk work."
+     },
+     {
+      "tag": "Only Scotts Bluff monument trail open to bicycles",
+      "name": "Prairie View Trail",
+      "url": "https://www.alltrails.com/trail/us/nebraska/prairie-view-trail",
+      "difficulty": "Easy",
+      "distance": "1.2 mi paved, one way",
+      "rating": "4.5 (18)",
+      "uses": [
+       "hike",
+       "bike"
+      ],
+      "dogs": true
+     },
+     {
+      "name": "Monument Valley Pathway",
+      "url": "https://www.alltrails.com/trail/us/nebraska/monument-valley-pathway",
+      "difficulty": "Moderately challenging — the grade is flat, the length is the difficulty",
+      "time": "6 hr 55 min",
+      "distance": "21.2 mi out-and-back",
+      "rating": "4.4 (21) — title count 21; the star line shows 18 ratings. Thinly reviewed because it is a commuter pathway, not a destination trail",
+      "uses": [
+       "hike",
+       "bike"
+      ],
+      "cruise": true,
+      "cruiseWhy": "A paved municipal pathway linking Gering and Scottsbluff along the North Platte, listed by AllTrails for road biking and running. NPS separately states that Prairie View — the only bike-legal trail inside the monument, already on this card — connects to it, so the monument and the towns join into one ride. No walk-your-bike sections and no surface hazards reported.",
+      "note": "AllTrails gives best months as April through November — a 28 May arrival is well inside. · The one entry at this stop that is not a short walk on a small butte: 21 miles of paved path along the valley. Ride a piece of it rather than the whole thing. Also the answer to what to do with the bike at a stop whose flagship trail is a strenuous asphalt climb.",
+      "dogs": true
+     },
+     {
+      "tag": "Official Scotts Bluff National Monument trail tracing wagon-wheel-rutted ground",
+      "name": "Oregon Trail Pathway",
+      "url": "https://www.alltrails.com/trail/us/nebraska/oregon-trail--2",
+      "note": "AllTrails route includes this trail",
+      "dogs": true
+     },
+     {
+      "name": "Cedar Ridge Trail (Wildcat Hills State Recreation Area)",
+      "url": "https://www.alltrails.com/trail/us/nebraska/cedar-ridge-trail",
+      "difficulty": "Moderately challenging",
+      "time": "32 min",
+      "distance": "1.1 mi out-and-back",
+      "rating": "4.5 (29) — title count 29 on the .com page, 27 on the en-gb mirror; the star line shows 20 ratings",
+      "uses": [
+       "hike",
+       "bike"
+      ],
+      "note": "AllTrails has it open year-round. A day-use fee applies unless you hold an annual Nebraska state park pass — payable at the self-serve kiosk off Highway 71 or in the Visitor Center. Check whether the trip's park-pass position already covers this before paying twice. · Ten miles south of Gering on Highway 71: 1,100 acres of pine-clad canyon and rock butte, with a nature centre and roughly three and a half miles of trail. Gives the stop a second destination instead of six days on one butte. Cedar Ridge is the best-reviewed of the park's trails; Northlook Nature Trail is longer-reviewed at 35 but scores only 3.7, and Bobcat Trail is 0.5 mi at 4.8 from 16.",
+      "dogs": true
+     }
+    ],
+    "offroad": [
+     {
+      "tag": "easy gravel, 2WD when dry",
+      "name": "Robidoux Pass / Carter Canyon gravel loop",
+      "url": "https://visitscottsbluff.com/directory/listing/robidoux-pass-national-historic-landmark-and-trading-post/",
+      "distance": "23 mi as a loop — out on Carter Canyon Road, back on Robidoux Road",
+      "note": "No land-management agency publishes this route: the pass is a National Historic Landmark on private and county ground, and the reconstructed 1851 Robidoux trading post in Carter Canyon is run by the Friends of Robidoux Trading Post, not a park service. That means no road-condition page, no seasonal gate and nobody to phone about surface after rain. Access is two miles south of Gering on Hwy 71 then eight miles west. Pioneer graves and wagon ruts are visible along the route; self-guided, no facilities. The Nebraska State Historical Society publishes the history of the pass but nothing about the road, and its page would not load for verification, so it is not linked here.",
+      "rig": "truck"
+     }
+    ],
+    "scenicDrives": [
+     {
+      "name": "Scotts Bluff Summit Road",
+      "tag": "Paved monument road climbing from the visitor center to the summit overlooks — the drive itself is a highlight, with pull-offs for North Platte Valley views",
+      "url": "https://www.nps.gov/thingstodo/drive-summit-road.htm",
+      "rig": "truck"
+     },
+     {
+      "name": "Western Trails Scenic and Historic Byway (US-26/NE-92)",
+      "tag": "144-mile byway from the Wyoming border to Ogallala, passing Chimney Rock, Scotts Bluff National Monument, and Bridgeport along the historic Oregon/California/Mormon Trail corridor",
+      "url": "https://visitnebraska.com/western-trails-scenic-historic-byway",
+      "rig": "truck"
+     },
+     {
+      "name": "Wildcat Hills Scenic Drive (NE-71, south of Gering)",
+      "tag": "Runs through pine-canyon bluff country at Wildcat Hills State Recreation Area, a short detour south of Scottsbluff/Gering",
+      "url": "https://visitnebraska.com/gering/wildcat-hills-state-recreation-area-nature-center",
+      "rig": "truck"
+     }
+    ],
+    "forum": "Lake Minatare closes 15 October–15 January every year as a migratory bird refuge, so a late-May arrival is well inside the season. You need a Nebraska park entry permit on the vehicle — buy it at the gate, and get the annual if you are staying six nights. The Lake View and Butte View loops carry about 100 paved electric sites between them; Butte View holds back roughly 25% first-come during peak season, so if you miss the reservation window there is still a shot. Groceries, propane and hardware all mean a 10-mile truck run back into Scottsbluff or Gering — there is nothing at the lake.",
+    "camp": "Lake Minatare State Recreation Area (10 mi northeast)",
+    "activities": [
+     {
+      "name": "Scotts Bluff National Monument",
+      "detail": "Summit road (or a real hiking trail) to a bluff-top view over the North Platte Valley — an easy, worthwhile stop most people drive past.",
+      "entity": "Scotts Bluff National Monument",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scotts_Bluff_National_Monument"
+       }
+      ]
+     },
+     {
+      "name": "Chimney Rock National Historic Site",
+      "detail": "The single most-recognized Oregon Trail landmark — visible for miles, small visitor center.",
+      "entity": "Chimney Rock National Historic Site",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chimney_Rock_National_Historic_Site"
+       }
+      ]
+     },
+     {
+      "name": "Saddle Rock Trail to the summit of Scotts Bluff",
+      "detail": "1.6 miles one way with 435 ft of climb on a paved path from the visitor centre to the top of the bluff. If legs say no, take the truck up the Summit Road instead — it climbs through three tunnels hand-cut by the CCC in the 1930s. Summit elevation 4,659 ft.",
+      "entity": "Scotts Bluff National Monument",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scotts_Bluff_National_Monument"
+       }
+      ]
+     },
+     {
+      "name": "Climb the Lake Minatare lighthouse",
+      "detail": "Right at camp: a 55 ft stone tower built 1937–39 by the Veterans Conservation Corps as a combination shelter house, and one of only a handful of inland lighthouses in the country. Open to the public, with views over the 2,180-acre lake and the North Platte valley.",
+      "entity": "The 55-foot WPA-era mock lighthouse on Lake Minatare northeast of Scottsbluff, which has its own article.",
+      "links": [
+       {
+        "label": "Wikipedia — Lake Minatare Lighthouse",
+        "url": "https://en.wikipedia.org/wiki/Lake_Minatare_Lighthouse"
+       }
+      ]
+     }
+    ],
+    "nearbyTowns": [
+     {
+      "name": "Gering, NE",
+      "detail": "Immediately south of Scottsbluff at the foot of the bluff. The monument entrance road leaves from here, and the Robidoux Pass gravel loop starts two miles south on Highway 71."
+     },
+     {
+      "name": "Bayard, NE",
+      "detail": "Small town nearest Chimney Rock, about 20 miles southeast — worth pairing with a run out to Courthouse and Jail Rocks near Bridgeport."
+     }
+    ],
+    "poi": [
+     {
+      "name": "Scotts Bluff National Monument — Visitor Center",
+      "lat": 41.83476,
+      "lng": -103.70724,
+      "kind": "park",
+      "confidence": "verified",
+      "source": "USGS GNIS via TopoZone, cross-checked against Wikipedia (41.83472, -103.70722)"
+     },
+     {
+      "name": "Lake Minatare State Recreation Area (camp)",
+      "lat": 41.94163,
+      "lng": -103.50883,
+      "kind": "camp",
+      "confidence": "verified",
+      "source": "OpenStreetMap via Mapcarta"
+     },
+     {
+      "name": "Chimney Rock National Historic Site",
+      "lat": 41.7038,
+      "lng": -103.3482,
+      "kind": "historic",
+      "confidence": "verified",
+      "source": "OpenStreetMap via Mapcarta"
+     },
+     {
+      "name": "Courthouse and Jail Rocks",
+      "lat": 41.59694,
+      "lng": -103.11583,
+      "kind": "viewpoint",
+      "confidence": "verified",
+      "source": "Wikipedia coordinate (41°35′49″N 103°06′57″W)"
+     },
+     {
+      "name": "Wildcat Hills State Recreation Area & Nature Center",
+      "lat": 41.70222,
+      "lng": -103.66722,
+      "kind": "park",
+      "confidence": "approximate",
+      "source": "Wikipedia coordinate for the Wildcat Hills range; the SRA/nature centre sits on Hwy 71 in this area"
+     },
+     {
+      "name": "Agate Fossil Beds National Monument",
+      "lat": 42.4217,
+      "lng": -103.75389,
+      "kind": "park",
+      "confidence": "approximate",
+      "source": "OpenStreetMap via Mapcarta — monument centroid, not the visitor centre door"
+     },
+     {
+      "name": "Carhenge",
+      "lat": 42.142284,
+      "lng": -102.85796,
+      "kind": "historic",
+      "confidence": "verified",
+      "source": "OpenStreetMap via Mapcarta"
+     },
+     {
+      "name": "Scottsbluff town centre",
+      "lat": 41.8623,
+      "lng": -103.6627,
+      "kind": "town",
+      "confidence": "verified",
+      "source": "OpenStreetMap via Mapcarta"
+     }
+    ],
+    "weather": {
+     "flag": "green",
+     "reason": "Late May on the High Plains — warm days, cool nights, watch for afternoon thunderstorms."
+    },
+    "tempF": {
+     "avgMax": 75,
+     "avgMin": 48
+    },
+    "campNotes": [
+     {
+      "t": "<b>Rig note.</b> Do NOT attempt the Summit Road at Scotts Bluff National Monument with the coach. It bans vehicles over 25 ft long or 11 ft 7 in high, and all trailers are prohibited outright. Leave the coach at camp and drive the pickup up; oversized parking is available at the visitor centre for anyone who arrives towing.",
+      "k": "rig"
+     },
+     {
+      "t": "Request a pull-through at Robidoux and confirm 50-amp/adapter needs ahead of arrival.",
+      "k": "rig"
+     },
+     {
+      "t": "Hike Saddle Rock or the monument trails in the morning — little shade and rising early-June heat on the bluff.",
+      "k": "general"
+     },
+     {
+      "t": "No verified boondocking near the monument — plan on Robidoux or Riverside for the full stay.",
+      "k": "general"
+     }
+    ],
+    "campResearch": {
+     "verdict": "Switched to Lake Minatare State Recreation Area, 10 miles northeast: the Panhandle's largest lake, 101 Electric Plus sites with shower houses, and the 1930s inland lighthouse. Nebraska's reservation data shows sites to 63ft. Scotts Bluff National Monument and the Robidoux Pass wagon ruts stay as truck day trips. Robidoux RV Park in Gering is the clear top pick — a city-run park with full hookups on concrete pads sitting right at the base of Scotts Bluff National Monument, well-rated by reviewers, and confirmed to fit rigs in the 40+ ft range. It's a better-maintained alternative to Scottsbluff's Riverside Campground for a 6-night stay.",
+     "paid_options": [
+      {
+       "name": "Robidoux RV Park",
+       "type": "Municipal RV Park (City of Gering)",
+       "rig_note": "42 concrete pads, listed max length 65 ft with a 41-ft rig reported on Campendium; pull-through sites available but reviewers note tight lanes for maneuvering the biggest rigs",
+       "price_note": "~$46-50/night full hookup; 50-amp standard, 30-amp needs an adapter",
+       "pros": "Level concrete pads, full hookups, scenic monument views, strong cell coverage, clean/affordable laundry",
+       "cons": "Limited shade in some sections, showers noted as dated by some reviewers, 50-amp-only service",
+       "source_url": "https://www.gering.org/locations/robidoux-rv-park"
+      },
+      {
+       "name": "Riverside Campground (City of Scottsbluff)",
+       "type": "Municipal Park Campground",
+       "rig_note": "Reported max around 38 ft, full hookups (30/50 amp) with pull-through sites — workable for a 40-ft coach but tighter/rougher than Robidoux",
+       "price_note": "~$35/night",
+       "pros": "Riverside setting with bike/walking trails, close to the monument, friendly camp hosts",
+       "cons": "Mixed reviews — potholed dirt interior roads, dated bathrooms, sites close together, occasional train noise",
+       "source_url": "https://maps.campendium.com/us/scottsbluff-ne/camping-rv/riverside-campground-scottsbluff"
+      }
+     ],
+     "boondock_options": [],
+     "caveats": "This is flat High Plains terrain, so there's no real off-road/4x4 relevance for the towed truck here (offroad list is intentionally empty). Early June is prime travel season in this corridor — book Robidoux ahead for a 6-night block. No verified free/boondocking option near the monument turned up in this research, so budget for a paid RV park. Pets are allowed on leash on all monument trails per NPS, but the Saddle Rock summit trail has real dropoffs, so keep dogs leashed and off the edges; also expect little shade and rising early-June heat on any monument hike, so plan for morning outings and carry water for both people and pets."
+    },
+    "tz": "America/Denver"
+   },
+   "parked": {
+    "when": "2026-12-06",
+    "why": "Off the new route: the extension now reaches the Black Hills from Yellowstone via Cody rather than from Colorado.",
+    "whereNext": "Could return if the Plains leg is re-routed through Nebraska.",
+    "wasArrive": "2028-05-28",
+    "wasDepart": "2028-06-03",
+    "wasNights": 6,
+    "wasLeg": "plains",
+    "wasTrip": "east"
+   },
+   "highlights": [
+    {
+     "stop_id": "scottsbluff-ne",
+     "stop_name": "Scottsbluff, NE",
+     "name": "Scotts Bluff National Monument",
+     "type": "sight",
+     "summary": "Summit road (or a real hiking trail) to a bluff-top view over the North Platte Valley — an easy, worthwhile stop most people drive past.",
+     "link": "https://www.google.com/search?q=Scotts%20Bluff%20National%20Monument",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "scottsbluff-ne",
+     "stop_name": "Scottsbluff, NE",
+     "name": "Chimney Rock National Historic Site",
+     "type": "sight",
+     "summary": "The single most-recognized Oregon Trail landmark — visible for miles, small visitor center.",
+     "link": "https://www.google.com/search?q=Chimney%20Rock%20National%20Historic%20Site",
+     "flag": "green",
+     "flag_reason": null
+    }
+   ],
+   "issues": [],
+   "bookings": [
+    {
+     "id": "scottsbluff-ne",
+     "trip": "east",
+     "name": "Scottsbluff, NE",
+     "arrive": "2028-05-28",
+     "camp": "Lake Minatare State Recreation Area (10 mi northeast)",
+     "system": null,
+     "leadMonths": null,
+     "opensISO": null,
+     "opensLocalTime": null,
+     "confidence": "unknown",
+     "critical": false,
+     "url": null,
+     "note": "Lake Minatare State Recreation Area (Nebraska Game & Parks) — Nebraska's reservation data shows sites to 63ft. No booking system or window stated in the research.",
+     "depart": "2028-06-03",
+     "nights": 6,
+     "what": "RV site, 6 nights — 40ft Class A + towed truck",
+     "phone": null,
+     "how": "call",
+     "howText": "Private park — call to book; no online window published."
+    }
+   ]
+  },
+  {
+   "stop": {
+    "id": "west-yellowstone",
+    "name": "West Yellowstone, MT",
+    "leg": "leg2",
+    "lat": 44.6621,
+    "lng": -111.1042,
+    "nights": 3,
+    "arrive": "2027-05-12",
+    "depart": "2027-05-15",
+    "blurb": "Sanctuary for non-releasable rescued grizzly bears and wolves in naturalistic habitats. Short one-way loop past Firehole Falls; pets aren't allowed on park trails/boardwalks.",
+    "note": "Moved ahead of Yellowstone rather than after it, and it is doing a job: it is the buffer that waits out Fishing Bridge's opening. Not three wasted days — the West Entrance road to Madison, Old Faithful, Norris and Canyon opens on the third Friday in April, so the pickup is in the park every day while the coach sits on full hookups in town.",
+    "alltrails": [
+     {
+      "name": "Upper Geyser Basin",
+      "url": "https://www.alltrails.com/trail/us/wyoming/upper-geyser-basin",
+      "label": "Upper Geyser Basin",
+      "difficulty": "Easy",
+      "distance": "3.2 mi",
+      "rating": "4.8 (4456)",
+      "time": "1–1.5 hr",
+      "dogs": false
+     },
+     {
+      "name": "West Thumb Geyser Basin",
+      "url": "https://www.alltrails.com/trail/us/wyoming/west-thumb-geyser-basin",
+      "label": "West Thumb Geyser Basin",
+      "difficulty": "Easy",
+      "distance": "1 mi",
+      "rating": "4.7 (3693)",
+      "time": "0.5–1 hr",
+      "dogs": false
+     },
+     {
+      "name": "Fairy Falls",
+      "url": "https://www.alltrails.com/trail/us/wyoming/fairy-falls--4",
+      "label": "Fairy Falls",
+      "difficulty": "Easy",
+      "distance": "4.9 mi",
+      "rating": "4.6 (5079)",
+      "time": "1.5–2 hr",
+      "dogs": false
+     },
+     {
+      "name": "Midway Geyser Basin Trail",
+      "url": "https://www.alltrails.com/trail/us/wyoming/midway-geyser-basin-trail",
+      "label": "Midway Geyser Basin Trail",
+      "difficulty": "Easy",
+      "distance": "0.7 mi",
+      "rating": "4.6 (3108)",
+      "time": "0.5–1 hr",
+      "dogs": false
+     },
+     {
+      "name": "Mammoth Terraces",
+      "url": "https://www.alltrails.com/trail/us/wyoming/mammoth-terraces",
+      "label": "Mammoth Terraces",
+      "difficulty": "Easy",
+      "distance": "2.2 mi",
+      "rating": "4.5 (5428)",
+      "time": "1–1.5 hr",
+      "dogs": false
+     }
+    ],
+    "offroad": [
+     {
+      "name": "Two Top Loop Snowmobile Trail",
+      "url": "https://www.visitmt.com/listings/general/national-forest-trail/two-top-loop-snowmobile-trail",
+      "distance": "about 30 miles groomed, ~2,000 ft of climb, straddling the Continental Divide",
+      "difficulty": "not published as a wheeled-vehicle grade — it is graded as a groomed snowmobile route",
+      "season": "CONFLICTS WITH THE STOP DATES. Two Top is a groomed winter route: open 1 Dec to 31 Mar per the Custer Gallatin NF, with some listings running the season to 15 Apr. The stop arrives 12 May 2027 — the grooming season has been over for a month at minimum. No summer wheeled-vehicle opening date could be sourced for the Two Top road at ~8,700 ft, and mid-May at that elevation near the Divide is normally still snow.",
+      "note": "This is the famous 'snow ghosts' ride out of West Yellowstone, and it is a genuinely good reason to be here — in February, not in May. Filed as a route rather than deleted so the card says what is being missed. If a May 4x4 day out of West Yellowstone is wanted, it needs a different, lower road picked by name.",
+      "rig": "truck"
+     }
+    ],
+    "forum": "Busiest of the five entrance towns in summer — book well ahead.",
+    "camp": "Yellowstone Grizzly RV Park & Cabins",
+    "activities": [
+     {
+      "name": "Grizzly & Wolf Discovery Center",
+      "when": "Opens 8:30/9am, check posted feeding times",
+      "detail": "Sanctuary for non-releasable rescued grizzly bears and wolves in naturalistic habitats.",
+      "entity": "Grizzly & Wolf Discovery Center",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grizzly_%26_Wolf_Discovery_Center"
+       }
+      ]
+     },
+     {
+      "name": "Yellowstone West Entrance & Firehole Canyon Drive",
+      "when": "Enter near park opening to beat the gate line",
+      "detail": "Short one-way loop past Firehole Falls; pets aren't allowed on park trails/boardwalks.",
+      "entity": "Yellowstone National Park; Firehole River",
+      "links": [
+       {
+        "label": "Wikipedia — Yellowstone NP",
+        "url": "https://en.wikipedia.org/wiki/Yellowstone_National_Park"
+       },
+       {
+        "label": "Wikipedia — Firehole River",
+        "url": "https://en.wikipedia.org/wiki/Firehole_River"
+       }
+      ]
+     },
+     {
+      "name": "Earthquake Lake (Quake Lake) & Hebgen Lake drive",
+      "when": "Late morning",
+      "detail": "Visitor center explains the 1959 M7.2 earthquake and landslide; drowned ghost trees still stand in the lake.",
+      "entity": "Quake Lake",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Quake_Lake"
+       }
+      ]
+     },
+     {
+      "name": "Walk West Yellowstone and visit the Grizzly & Wolf Discovery Center.",
+      "entity": "West Yellowstone, Montana; Grizzly & Wolf Discovery Center",
+      "links": [
+       {
+        "label": "Wikipedia — West Yellowstone",
+        "url": "https://en.wikipedia.org/wiki/West_Yellowstone%2C_Montana"
+       },
+       {
+        "label": "Wikipedia — Grizzly & Wolf Discovery Center",
+        "url": "https://en.wikipedia.org/wiki/Grizzly_%26_Wolf_Discovery_Center"
+       }
+      ]
+     },
+     {
+      "name": "Drive to Hebgen Lake and the Earthquake Lake visitor area if seasonal facilities are open.",
+      "entity": "Hebgen Lake; Quake Lake",
+      "links": [
+       {
+        "label": "Wikipedia — Hebgen Lake",
+        "url": "https://en.wikipedia.org/wiki/Hebgen_Lake"
+       },
+       {
+        "label": "Wikipedia — Quake Lake (Earthquake Lake)",
+        "url": "https://en.wikipedia.org/wiki/Quake_Lake"
+       }
+      ]
+     }
+    ],
+    "nearbyTowns": [
+     {
+      "name": "Island Park, ID",
+      "distance": "~25-30 min / 18 mi",
+      "note": "Cabins/lodges along the Henry's Fork, fly-fishing, access to Mesa Falls."
+     },
+     {
+      "name": "Big Sky, MT",
+      "distance": "~50 min / 48 mi",
+      "note": "Mountain resort town, summer scenic gondola."
+     },
+     {
+      "name": "Ennis, MT",
+      "distance": "~1hr / 55mi",
+      "note": "Working ranch/fly-fishing town on the Madison River."
+     }
+    ],
+    "poi": [
+     {
+      "name": "Grizzly & Wolf Discovery Center",
+      "lat": 44.6653,
+      "lng": -111.1027,
+      "type": "sight"
+     },
+     {
+      "name": "Earthquake Lake Visitor Center",
+      "lat": 44.8266,
+      "lng": -111.4457,
+      "type": "sight"
+     },
+     {
+      "name": "Hebgen Lake",
+      "lat": 44.8667,
+      "lng": -111.348,
+      "type": "sight"
+     },
+     {
+      "name": "West Yellowstone",
+      "lat": 44.6621,
+      "lng": -111.1041,
+      "type": "saved"
+     },
+     {
+      "name": "Boiling River Hot Springs",
+      "lat": 44.985,
+      "lng": -110.6893,
+      "type": "saved"
+     },
+     {
+      "name": "Old Faithful",
+      "lat": 44.4605,
+      "lng": -110.8281,
+      "type": "saved"
+     },
+     {
+      "name": "Grand Prismatic Spring",
+      "lat": 44.525,
+      "lng": -110.8382,
+      "type": "saved"
+     },
+     {
+      "name": "Mammoth Hot Springs",
+      "lat": 44.9706,
+      "lng": -110.7034,
+      "type": "saved"
+     }
+    ],
+    "weather": {
+     "flag": "green",
+     "reason": "No known seasonal-access conflict for this stop's scheduled dates."
+    },
+    "tempF": {
+     "avgMax": 56,
+     "avgMin": 30
+    },
+    "campNotes": [
+     {
+      "t": "Request an interior site away from the entrance, playground, dumpsters, and the busiest late-arrival lanes.",
+      "k": "rig"
+     },
+     {
+      "t": "This stop supplies laundry, groceries, fuel, and a break from in-park logistics.",
+      "k": "general"
+     }
+    ],
+    "campResearch": {
+     "verdict": "Yellowstone Grizzly RV Park & Cabins is a solid, verified fit for a 40ft coach + toad — rated for rigs up to 70 ft with a track record of comfortably hosting 42-44 ft combinations, and only 3 blocks from the West Entrance. Keep Yellowstone Park/West Gate KOA Holiday as a strong backup for length (77ft pull-through), but confirm its 2026-listed May 19 season opening doesn't push past your May 16 arrival — if it hasn't shifted earlier for 2027 it won't be open yet for check-in day.",
+     "paid_options": [
+      {
+       "name": "Yellowstone Grizzly RV Park & Cabins",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Max rig length reported as 70 ft (Campendium), with reviewer-confirmed rigs up to 42-44 ft parking easily in pull-through sites with 'wide spaces.' Full hookups, 30/50A electric. (A separate small dry-camping area exists for rigs under 25 ft — not relevant to your coach.)",
+       "price_note": "~$150/night reported Oct 2024 (Campendium); May shoulder season may run lower than peak summer — confirm current 2027 rate",
+       "pros": "3 blocks from Yellowstone's West Entrance, strong 'big rig friendly' reputation from multiple reviewers, full hookups, pet-friendly (leashed, clean-up required, non-refundable pet fee noted at $25/stay for cabins — confirm if the same applies to RV sites), on-site store/laundry/showers/WiFi",
+       "cons": "On the pricier end for West Yellowstone; verify pet fee/limit terms for RV sites; book early — even shoulder season fills up given the park's popularity and proximity to the entrance",
+       "source_url": "https://grizzlyrv.com/"
+      },
+      {
+       "name": "Yellowstone Park / West Gate KOA Holiday",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Max pull-through length 77 ft — plenty of room for the 40ft coach + toad. Choose a pull-through configuration specifically (50/30/20A full hookup); back-in sites are capped at 26-30 ft and won't work for the combined rig. Located 6 miles west of the West Entrance on US-20.",
+       "price_note": "Not published; call 1-406-646-7606 for current RV site rates",
+       "pros": "Generous max length removes any rig-fit worry, full KOA amenities (heated pool, KampK9 dog park/Paw Pen enclosures, WiFi, laundry), reliable KOA booking system, 10% discount for KOA Rewards members",
+       "cons": "IMPORTANT: koa.com currently lists the 2026 season as May 19-October 1 — 3 days AFTER your planned May 16 arrival. Call ahead to confirm whether the 2027 season opens earlier; as listed this campground would not yet be open for check-in. Also 6 miles from the West Entrance vs. in-town options.",
+       "source_url": "https://koa.com/campgrounds/yellowstone-park/"
+      },
+      {
+       "name": "Wagon Wheel RV Park (West Yellowstone)",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Max rig length only 40 ft on pull-through sites — right at or below the coach's own length alone, with no realistic room for the towed 4x4 combined. Would need to inquire whether the toad could be parked off-site. Full hookups (30/50A) on the pull-through sites that do exist.",
+       "price_note": "$84/night pull-through, $74/night back-in (full hookup); season listed 2026 as May 15-Oct 15",
+       "pros": "In-town, walkable to West Yellowstone dining/shops, long-operating family park (since 1954), pet-friendly",
+       "cons": "40ft max length is too tight for the coach plus toad — likely not workable without a separate toad-parking arrangement; confirm directly. Note: the separately-named 'Rustic Wagon RV Campground & Cabins' (same street) appears permanently CLOSED per recent Yelp listings — don't confuse the two.",
+       "source_url": "https://westyellowstonervs.com/"
+      }
+     ],
+     "boondock_options": [
+      {
+       "name": "Gallatin National Forest dispersed sites along US-191 north of West Yellowstone",
+       "type": "National Forest/BLM Campground",
+       "notes": "Free dispersed camping exists in Gallatin National Forest north of town along the Gallatin River corridor, but pull-outs and pads are generally sized for smaller rigs/trailers, not a 40ft motorhome towing a truck; mid-May can still have muddy or snow-affected forest roads at higher elevations. Typical 16-day stay limit applies.",
+       "source_url": "https://www.fs.usda.gov/main/custergallatin/",
+       "rig_fit": "unclear"
+      }
+     ],
+     "caveats": "Madison Arm Resort (a commonly recommended West Yellowstone option) was checked and ruled out — its full-hookup RV sites cap at only 36 ft, too short for the 40ft coach alone. West Yellowstone's private RV parks are generally reservation-hungry even in mid-May shoulder season due to the town's small size and Yellowstone's West Entrance traffic — book as early as possible. Confirm each park's actual 2027 season-opening date directly by phone before finalizing. Pet policies vary by park (leash rules, per-pet fees, breed restrictions in rare cases) — confirm cat policy specifically, as some parks write pet policies with dogs in mind only."
+    },
+    "scenicDrives": [
+     {
+      "name": "Gallatin Canyon (US-191)",
+      "url": "https://visityellowstonecountry.com/montanas-yellowstone-country-most-beautiful-drives",
+      "note": "a paved river-canyon highway between West Yellowstone and Bozeman; a scenic truck drive along the Gallatin River (narrow and curvy with few pull-offs).",
+      "rig": "truck"
+     }
+    ],
+    "tz": "America/Denver",
+    "dogsException": "Every trail on this card is a geyser-basin boardwalk or a hiking trail — none of them is walkable with the dog. The 100 ft strip beside the roads and parking areas is all that is open."
+   },
+   "parked": {
+    "when": "2026-12-06",
+    "why": "It was only ever a buffer while Fishing Bridge opened in mid-May. In early June 2028 Yellowstone is fully open, so it is not needed.",
+    "whereNext": "Re-add as 2-3 nights before Yellowstone if Fishing Bridge cannot be booked.",
+    "wasArrive": "2027-05-12",
+    "wasDepart": "2027-05-15",
+    "wasNights": 3,
+    "wasLeg": "leg2",
+    "wasTrip": "main"
+   },
+   "highlights": [
+    {
+     "stop_id": "west-yellowstone",
+     "stop_name": "West Yellowstone, MT",
+     "name": "Grizzly & Wolf Discovery Center",
+     "type": "sight",
+     "summary": "Sanctuary for non-releasable rescued grizzly bears and wolves in naturalistic habitats.",
+     "link": "https://www.google.com/search?q=Grizzly%20%26%20Wolf%20Discovery%20Center%20West%20Yellowstone%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "west-yellowstone",
+     "stop_name": "West Yellowstone, MT",
+     "name": "Earthquake Lake Visitor Center",
+     "type": "sight",
+     "summary": "Named point of interest near this stop — see the itinerary panel for related activities.",
+     "link": "https://www.google.com/search?q=Earthquake%20Lake%20Visitor%20Center%20West%20Yellowstone%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "west-yellowstone",
+     "stop_name": "West Yellowstone, MT",
+     "name": "Hebgen Lake",
+     "type": "sight",
+     "summary": "Visitor center explains the 1959 M7.2 earthquake and landslide; drowned ghost trees still stand in the lake.",
+     "link": "https://www.google.com/search?q=Hebgen%20Lake%20West%20Yellowstone%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "west-yellowstone",
+     "stop_name": "West Yellowstone, MT",
+     "name": "West Yellowstone",
+     "type": "saved",
+     "summary": "The busiest of Yellowstone's five gateway towns, right at the West Entrance — good for groceries, propane, and gear before heading into the park.",
+     "link": "https://www.google.com/search?q=West%20Yellowstone%20West%20Yellowstone%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "west-yellowstone",
+     "stop_name": "West Yellowstone, MT",
+     "name": "Boiling River Hot Springs",
+     "type": "saved",
+     "summary": "A spot in Yellowstone (near Mammoth) where a hot spring mixes with the Gardner River, creating a natural soaking pool — access has been intermittently closed by the NPS in recent years, worth checking current status.",
+     "link": "https://www.google.com/search?q=Boiling%20River%20Hot%20Springs%20West%20Yellowstone%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "west-yellowstone",
+     "stop_name": "West Yellowstone, MT",
+     "name": "Old Faithful",
+     "type": "saved",
+     "summary": "Yellowstone's most famous geyser, erupting fairly predictably every 60–110 minutes to heights of roughly 100–180ft.",
+     "link": "https://www.google.com/search?q=Old%20Faithful%20West%20Yellowstone%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "west-yellowstone",
+     "stop_name": "West Yellowstone, MT",
+     "name": "Grand Prismatic Spring",
+     "type": "saved",
+     "summary": "The largest hot spring in the US and third-largest in the world, famous for its rainbow coloring — best viewed from the Fairy Falls overlook trail.",
+     "link": "https://www.google.com/search?q=Grand%20Prismatic%20Spring%20West%20Yellowstone%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "west-yellowstone",
+     "stop_name": "West Yellowstone, MT",
+     "name": "Mammoth Hot Springs",
+     "type": "saved",
+     "summary": "A set of terraced travertine hot spring formations in northern Yellowstone, plus the historic Fort Yellowstone buildings.",
+     "link": "https://www.google.com/search?q=Mammoth%20Hot%20Springs%20West%20Yellowstone%2C%20MT",
+     "flag": "green",
+     "flag_reason": null
+    }
+   ],
+   "issues": [],
+   "bookings": [
+    {
+     "id": "west-yellowstone",
+     "trip": "main",
+     "name": "West Yellowstone, MT",
+     "arrive": "2027-05-12",
+     "camp": "Yellowstone Grizzly RV Park & Cabins",
+     "system": "walk-up / private",
+     "leadMonths": null,
+     "opensISO": null,
+     "opensLocalTime": null,
+     "confidence": "medium",
+     "critical": true,
+     "url": "https://grizzlyrv.com/",
+     "note": "Call Yellowstone Grizzly RV Park on 406-646-4466 NOW rather than waiting for a window — they publish no booking rule, and their own advice is to book shoulder season two to three months ahead and peak four to six, which means the 2027 calendar may already be open. Confirm the 2027 opening date too: they only say 'typically mid-April through mid-October'. No maximum length published. This stop is now the buffer that waits out Fishing Bridge's opening, so it may need to stretch — ask about extending on arrival.",
+     "depart": "2027-05-15",
+     "nights": 3,
+     "what": "RV site, 3 nights — 40ft Class A + towed truck",
+     "phone": "406-646-4466",
+     "how": "call",
+     "howText": "Call to book — 406-646-4466"
+    }
+   ]
+  },
+  {
+   "stop": {
+    "id": "wind-river",
+    "name": "Boulder, WY (Wind River Range)",
+    "leg": "leg1",
+    "lat": 42.7502,
+    "lng": -109.7365,
+    "nights": 7,
+    "arrive": "2027-04-24",
+    "depart": "2027-05-01",
+    "blurb": "Arriving April 30 — this early, the marquee high-alpine trailheads (Elkhart Park, Big Sandy, Scab Creek, all 8,000-9,000ft+) are typically still snowed in until June/July, so the classic Cirque of the Towers / Photographer's Point hikes this stop was picked for are unlikely to be in reach on this visit. What's reliably open this early: Fremont Lake and Boulder Lake scenic drives, wildlife viewing along the Green River/Boulder valley, and the town of Pinedale.",
+    "note": "Scouting / lower-elevation stop, by design. The marquee alpine trails here (Cirque of the Towers, Big Sandy) need late June/July and are still deep in snowpack at this late-April date — and the trip cannot sit here that long without missing the Alaska window. The real Wind River visit is on the East trip instead (Pinedale, late May 2028). Keep this stop for the lower Sinks Canyon trails, the valley scenery, and scouting.",
+    "alltrails": [
+     {
+      "name": "CCC Ponds Trail",
+      "url": "https://www.blm.gov/visit/ccc-pondspinedale-pathway",
+      "label": "BLM Wyoming — CCC Ponds / Pinedale Pathway",
+      "difficulty": "Easy — Trailforks grades it green; Pacer rates the walking route easy at about 6.6 ft of gain",
+      "time": "about 20 min on foot (8 min riding)",
+      "distance": "0.8 mi loop",
+      "rating": "no AllTrails listing — official source only. Tripadvisor shows 4.5 from 17 for the CCC Ponds Recreation Area as a whole; no trail database publishes a review count",
+      "uses": [
+       "hike",
+       "bike"
+      ],
+      "dogs": true,
+      "note": "about 7 ft gain · The valley floor at about 7,430 ft, four miles from Pinedale, fed by Fremont Lake runoff. Part of the area is groomed for cross-country skiing in winter, which is the clearest signal that it is snow-covered rather than closed; by a 24 Apr arrival it is the first thing in the district to be walkable, and it may be wet. This is the answer to the stop's own recorded low-elevation gap. · A short dirt singletrack loop around ponds the Civilian Conservation Corps built in the 1930s, at the foot of the Winds — riparian, birdy, and the one place at this stop you can walk the dog without waiting for June. Restrooms at the parking area."
+     },
+     {
+      "name": "Big Sandy Lake via Big Sandy Trail",
+      "url": "https://www.alltrails.com/trail/us/wyoming/big-sandy-lake-via-big-sandy-trail",
+      "rating": "437 reviews",
+      "uses": [
+       "hike"
+      ],
+      "note": "Big Sandy Road is 60 miles of rough forest road from Pinedale; snow can block it into July."
+     },
+     {
+      "name": "Elkhart Park Trailhead Loop: Cook and Seneca Lakes",
+      "url": "https://www.alltrails.com/trail/us/wyoming/elkhart-park-trailhead-loop-cook-and-seneca-lakes",
+      "rating": "40 reviews",
+      "uses": [
+       "hike"
+      ]
+     },
+     {
+      "name": "Pinedale Pathway (CCC Ponds to town)",
+      "url": "https://www.blm.gov/visit/ccc-pondspinedale-pathway",
+      "label": "BLM Wyoming — CCC Ponds / Pinedale Pathway",
+      "difficulty": "Easy — paved and near-level",
+      "distance": "about 6 mi round trip (about 1.5 mi each way to the Riverside Drive trailhead)",
+      "rating": "no AllTrails listing — official source only; no trail database publishes a review count",
+      "uses": [
+       "hike",
+       "bike"
+      ],
+      "dogs": true,
+      "cruise": true,
+      "cruiseWhy": "Paved bike path from the CCC Ponds car park down into Pinedale, BLM-managed and explicitly listed for biking, no walk-your-bike sections and no surface hazards reported. The one gravel-or-better cruise available at this stop in April.",
+      "note": "3.5 miles of the CCC Ponds area and part of the Pathway are groomed for cross-country skiing in winter. Late April is the melt, so expect the paved sections clear and the shaded ones wet. Open, not gated. · Attached to the CCC Ponds parking area, so the two make one outing: the dirt loop round the ponds and the paved path into Pinedale for coffee. Sources disagree slightly on the length — BLM's partner listing says the loop back into town is about 6 miles round trip, Singletracks measures 1.5 miles to the Riverside Drive trailhead — so both figures are carried rather than averaged."
+     },
+     {
+      "name": "Photographers Point via Pole Creek Trail",
+      "url": "https://www.alltrails.com/trail/us/wyoming/photographers-point-via-pole-creek-trail",
+      "difficulty": "Moderately challenging",
+      "time": "3 h 54 min",
+      "distance": "9.5 mi out-and-back",
+      "rating": "483 reviews",
+      "uses": [
+       "hike"
+      ],
+      "note": "1,145 ft gain · Best July-September. Trailhead road not maintained past White Pine Ski Area until mid-to-late June."
+     },
+     {
+      "name": "Cirque of Towers, Bears Ears Trail, and Hailey Pass",
+      "url": "https://www.alltrails.com/trail/us/wyoming/cirque-of-towers-big-sandy",
+      "difficulty": "Hard",
+      "time": "21.5-23.5 hr",
+      "distance": "43.8 mi",
+      "rating": "65 reviews",
+      "uses": [
+       "hike"
+      ],
+      "note": "8,208 ft gain · A multi-day backpack, not a day hike. Listed because the stop names the Cirque, but it is not a candidate on this trip at all — with or without snow."
+     }
+    ],
+    "offroad": [
+     {
+      "name": "Big Sandy Road (CR 118) to Big Sandy Trailhead",
+      "url": "https://www.fs.usda.gov/r04/bridger-teton/recreation/big-sandy-campground",
+      "distance": "roughly 60 miles from Pinedale — US-191 south ~12 mi, WY-353 ~15.5 mi, then Big Sandy–Elkhorn Road / CR 118 gravel to the trailhead",
+      "difficulty": "graded gravel, not technical — the obstacle is snow and mud, not terrain",
+      "season": "CONFLICTS WITH THE STOP DATES. Bridger-Teton opens Big Sandy Campground and trailhead access only once the snowpack lets the gravel road through — usually somewhere between June and July, closing early September. The stop arrives 24 Apr 2027, six to ten weeks before the road is normally driveable. Plan on the gate or the drifts stopping the truck well short of the trailhead.",
+      "note": "Renamed from a verb phrase to the road it actually is. The Big Sandy Opening is the standard gateway to the Bridger Wilderness, which is why it is on the card, but late April is the wrong end of the year for it. Exact opening date varies every year with snow load — the Pinedale Ranger District is the only source that will know.",
+      "rig": "truck"
+     }
+    ],
+    "forum": "",
+    "camp": "Highline Trail RV Park",
+    "activities": [
+     {
+      "name": "Fremont Lake scenic drive and picnic",
+      "when": "Anytime, especially evenings for alpenglow on the peaks",
+      "detail": "Wyoming's second-largest natural lake, glacially carved, with boat ramps and a lakeside road just outside Pinedale.",
+      "entity": "Fremont Lake (Wyoming)",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fremont_Lake"
+       }
+      ]
+     },
+     {
+      "name": "Boulder Lake day trip",
+      "when": "Anytime in season; easy dirt-road access",
+      "detail": "A large glacial lake just north of Boulder with boating, fishing, and views of the Wind River Range escarpment — a relaxed lower-elevation alternative to high alpine hikes.",
+      "entity": "Boulder, WY (Boulder Lake)",
+      "links": [
+       {
+        "label": "Wikipedia — Boulder, WY",
+        "url": "https://en.wikipedia.org/wiki/Boulder%2C_Wyoming"
+       }
+      ]
+     },
+     {
+      "name": "Wildlife viewing for moose, pronghorn, and elk along the Green River / Boulder area",
+      "when": "Dawn and dusk",
+      "detail": "The Boulder/Pinedale valley bottom is prime moose habitat, and pronghorn antelope herds are common along the sagebrush flats near the highway.",
+      "entity": "Moose, pronghorn, elk",
+      "links": [
+       {
+        "label": "Wikipedia — Moose",
+        "url": "https://en.wikipedia.org/wiki/Moose"
+       },
+       {
+        "label": "Wikipedia — Pronghorn",
+        "url": "https://en.wikipedia.org/wiki/Pronghorn"
+       },
+       {
+        "label": "Wikipedia — Elk",
+        "url": "https://en.wikipedia.org/wiki/Elk"
+       }
+      ]
+     },
+     {
+      "name": "Museum of the Mountain Man (Pinedale)",
+      "when": "Daytime; open seasonally May–September",
+      "detail": "Excellent small museum on fur-trade history and the Rocky Mountain Rendezvous era, with strong exhibits on mountain man life and Native history in the region.",
+      "entity": "Museum of the Mountain Man",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Museum_of_the_Mountain_Man"
+       },
+       {
+        "label": "Museum site",
+        "url": "https://www.museumofthemountainman.com/"
+       }
+      ]
+     },
+     {
+      "name": "Day hike toward Photographer's Point / Seneca Lake (Pole Creek/Elkhart Park trailhead)",
+      "when": "July–September (snow lingers into July at elevation); start early, afternoon thunderstorms common",
+      "detail": "A classic ~9–10 mile round trip from Elkhart Park near Pinedale to a famous overlook of the Wind River Range's granite peaks including Fremont Peak and the Divide.",
+      "entity": "Photographers Point",
+      "links": [
+       {
+        "label": "AllTrails",
+        "url": "https://www.alltrails.com/trail/us/wyoming/photographers-point-via-pole-creek-trail"
+       }
+      ],
+      "difficulty": "Moderately challenging",
+      "distance": "9.5 mi out-and-back",
+      "time": "3 h 54 min",
+      "uses": [
+       "hike"
+      ],
+      "rating": "483"
+     },
+     {
+      "name": "Scab Creek Trail into the Bridger Wilderness",
+      "when": "Summer through early fall; BLM trailhead, good day-hike or backpack access with less crowding than Elkhart Park",
+      "detail": "A quieter southern approach into the Wind Rivers via Scab Creek Recreation Area, leading toward alpine lakes (Rainbow, Raid, Middle Fork) and connecting to the Highline Trail system.",
+      "entity": "Bridger Wilderness",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bridger_Wilderness"
+       }
+      ]
+     },
+     {
+      "name": "Drive/hike toward Big Sandy Trailhead — gateway to Cirque of the Towers",
+      "when": "Rough forest road, best for the towed 4x4 truck; snow can block access into July",
+      "detail": "The primary access point for one of America's premier alpine cirques (Cirque of the Towers) and the Fremont Trail; the trailhead itself is a scenic destination even for a shorter day hike to Big Sandy Lake.",
+      "entity": "Cirque of the Towers",
+      "links": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cirque_of_the_Towers"
+       }
+      ]
+     },
+     {
+      "name": "CCC Ponds and the New Fork River corridor for lower-elevation wildlife walks.",
+      "entity": "New Fork River",
+      "links": [
+       {
+        "label": "Wikipedia — New Fork River",
+        "url": "https://en.wikipedia.org/wiki/New_Fork_River"
+       }
+      ]
+     },
+     {
+      "name": "Green River Lakes is spectacular, but its long gravel approach is seasonal and may remain snowbound or soft in early May.",
+      "entity": "Green River Lakes",
+      "links": []
+     }
+    ],
+    "nearbyTowns": [
+     {
+      "name": "Boulder, WY",
+      "distance": "At the RV park itself",
+      "note": "Tiny unincorporated community right at the base of the Wind Rivers with a small store and gas."
+     },
+     {
+      "name": "Pinedale, WY",
+      "distance": "~12 miles north",
+      "note": "Main regional hub with groceries, outfitters, the Museum of the Mountain Man, and Fremont Lake access."
+     },
+     {
+      "name": "Big Sandy (community/lodge area)",
+      "distance": "~30 miles southeast via gravel roads",
+      "note": "Remote outpost near the Big Sandy Trailhead, with a historic lodge serving Wind River backcountry travelers."
+     },
+     {
+      "name": "Rock Springs, WY",
+      "distance": "~75 miles south",
+      "note": "Largest nearby town, useful for bigger supply runs, fuel, and services off I-80."
+     }
+    ],
+    "poi": [
+     {
+      "name": "Highline Trail RV Park",
+      "lat": 42.7502,
+      "lng": -109.7365,
+      "type": "camp"
+     },
+     {
+      "name": "Elkhart Park / Photographer's Point Trailhead",
+      "lat": 43.008,
+      "lng": -109.753,
+      "type": "trail"
+     },
+     {
+      "name": "Scab Creek Recreation Area Trailhead",
+      "lat": 42.85,
+      "lng": -109.51,
+      "type": "trail"
+     },
+     {
+      "name": "Big Sandy Trailhead",
+      "lat": 42.683,
+      "lng": -109.283,
+      "type": "trail"
+     },
+     {
+      "name": "Museum of the Mountain Man, Pinedale",
+      "lat": 42.8628,
+      "lng": -109.8577,
+      "type": "sight"
+     },
+     {
+      "name": "Pinedale, WY",
+      "lat": 42.8666,
+      "lng": -109.8623,
+      "type": "town"
+     },
+     {
+      "name": "Half Moon Lake",
+      "lat": 42.9253,
+      "lng": -109.7264,
+      "type": "saved"
+     },
+     {
+      "name": "Fremont Lake",
+      "lat": 42.9517,
+      "lng": -109.8008,
+      "type": "saved"
+     },
+     {
+      "name": "Cirque of the Towers",
+      "lat": 42.7833,
+      "lng": -109.2318,
+      "type": "saved"
+     },
+     {
+      "name": "Green River Lakes",
+      "lat": 43.2734,
+      "lng": -109.8224,
+      "type": "saved"
+     },
+     {
+      "name": "Squaretop Mountain",
+      "lat": 43.2241,
+      "lng": -109.7902,
+      "type": "saved"
+     },
+     {
+      "name": "Wind River Canyon",
+      "lat": 43.5794,
+      "lng": -108.2129,
+      "type": "saved"
+     }
+    ],
+    "weather": {
+     "flag": "red",
+     "reason": "Arrives Apr 24 — Wind River Range trailheads sit above 8,000-9,000ft; Cirque of the Towers/Big Sandy and other high alpine trails are typically still deep in snowpack until June/July. Lower valley activities are fine, but the marquee hikes here are the ones most likely blocked."
+    },
+    "campResearch": {
+     "verdict": "Book Highline Trail RV Park in Boulder, WY — the only verified option confirmed open year-round with full hookups big enough for a 40ft coach with a toad. Every other private park in the valley (Wind River View, Yellowstone Trail RV Park) doesn't open until May 1, and public Forest Service/BLM campgrounds stay closed until Memorial Day, so this is really the only realistic choice for an April 30 arrival.",
+     "paid_options": [
+      {
+       "name": "Highline Trail RV Park",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Pull-through sites up to 43'x110', back-in ~35'x85'; full hookups (water, sewer, 30/50A); advertised big-rig friendly. Listed as \"Open all year\" with a positive December stay reported — strongest evidence it operates through the shoulder season, though no April-specific review was found.",
+       "price_note": "~$60-70/night ($300/week, $760/month)",
+       "pros": "Verified open year-round (unlike every other private park in the valley), full hookups, laundry, showers, wifi, pets allowed on leash, right on Hwy 191 between Pinedale and Boulder",
+       "cons": "No on-site trail access; April conditions (mud, plowing, freeze status) not confirmed by any review — call ahead (307-871-0865) to confirm hookups are fully live",
+       "source_url": "https://www.highlinetrailrvpark.com/"
+      },
+      {
+       "name": "Wind River View Campground",
+       "type": "Private RV Resort/Park",
+       "rig_note": "Full hookup sites (30/50A, water, sewer), pull-through/big-rig access, pet-friendly.",
+       "price_note": "$48/night full hookup, $245/week, $650/month",
+       "pros": "Big-rig friendly, pet-friendly, good reviews",
+       "cons": "CONFIRMED season is May 1–Sept 30 — will NOT be open for an April 30 arrival",
+       "source_url": "https://windriverviewcampground.com/rates/"
+      },
+      {
+       "name": "Warren Bridge Campground (BLM)",
+       "type": "National Forest/BLM Campground",
+       "rig_note": "16 pull-through developed sites at 7,600ft, 20mi north of Pinedale; no hookups, but drinking water and a dump station on-site.",
+       "price_note": "$10/night camping + $5 dump fee",
+       "pros": "Scenic Green River location, real dump station",
+       "cons": "CONFIRMED: this and its sister site historically don't open until around Memorial Day weekend, well after April 30. No hookups even once open — not suited to a 7-night full-hookup stay anyway",
+       "source_url": "https://www.blm.gov/visit/warren-bridge-campground"
+      }
+     ],
+     "boondock_options": [
+      {
+       "name": "Green River / Warren Bridge River Access Area (BLM dispersed)",
+       "type": "BLM dispersed",
+       "notes": "Free, ~12 marked dispersed sites along the Green River ~20mi north of Pinedale, described as accommodating \"most RVs.\" However, this sits at the same ~7,600ft elevation as the adjacent fee campground, which BLM only opens \"for summer\" (historically Memorial Day) — strongly suggesting sites are still snow-covered or too soft for a 40ft coach on April 30. BLM Pinedale also runs seasonal big-game winter-range motorized closures on surrounding land that typically run into spring. Call the Pinedale BLM office (307-367-5300) to confirm access before relying on it.",
+       "source_url": "https://rvshare.com/blm/wyoming/green-river-warren-bridge-river-access-area",
+       "rig_fit": "no"
+      }
+     ],
+     "caveats": "BIGGEST RISK IN THE PLAN: nearly every other campground option in the Pinedale/Boulder valley opens May 1 or later (several not until Memorial Day, ~May 25) — after or right at this stop's April 30 arrival, and for the Forest Service sites, after the entire 7-night stay ends. Highline Trail RV Park is the one option with credible evidence it operates through the shoulder season, making it the only defensible pick — still call ahead to confirm hookups aren't affected by freeze/thaw. The BLM dispersed option along the Green River is real and free but very likely snow-covered/muddy on April 30 — only scout in the toad before committing the whole rig, don't plan on it as primary. No pet restrictions found beyond standard leash rules.",
+     "audit_2026_07": {
+      "verdict": "KEPT",
+      "previous_camp": "Highline Trail RV Park",
+      "finding": "AUDIT: season blocks everything. All Bridger-Teton campgrounds open June 1; these are late-April dates. Highline Trail RV Park remains the only option with credible shoulder-season opening."
+     }
+    },
+    "tempF": {
+     "avgMax": 53,
+     "avgMin": 29
+    },
+    "campNotes": [
+     {
+      "t": "This is a functional base for Pinedale and the Wind River foothills. Request an interior site away from the entrance and highway.",
+      "k": "rig"
+     },
+     {
+      "t": "Nights may freeze. Protect exposed water equipment and do not leave hoses connected in a hard freeze.",
+      "k": "rig"
+     }
+    ],
+    "scenicDrives": [
+     {
+      "name": "Sinks Canyon driving tour / Loop Road (FR-300 out of Lander)",
+      "url": "https://windriver.org/experience/driving-tours/",
+      "note": "paved through Sinks Canyon, then the Loop Road climbs unpaved/gravel over the range to South Pass: narrow, steep, and snow-closed roughly Oct–Jun, so it's truck-only above the state park.",
+      "rig": "truck"
+     }
+    ],
+    "tz": "America/Denver"
+   },
+   "parked": {
+    "when": "2026-12-06",
+    "why": "Duplicate of the Pinedale / Wind River stay in late May 2028, which gets a far better season.",
+    "whereNext": "Already covered by wind-river-ext in May 2028.",
+    "wasArrive": "2027-04-24",
+    "wasDepart": "2027-05-01",
+    "wasNights": 7,
+    "wasLeg": "leg1",
+    "wasTrip": "main"
+   },
+   "highlights": [
+    {
+     "stop_id": "wind-river",
+     "stop_name": "Boulder, WY (Wind River Range)",
+     "name": "Elkhart Park / Photographer's Point Trailhead",
+     "type": "trail",
+     "summary": "Named point of interest near this stop — see the itinerary panel for related activities.",
+     "link": "https://www.google.com/search?q=site%3Aalltrails.com%20Elkhart%20Park%20/%20Photographer%27s%20Point%20Trailhead",
+     "flag": "red",
+     "flag_reason": "High trailhead (~9,000ft) — typically still snowed in this early."
+    },
+    {
+     "stop_id": "wind-river",
+     "stop_name": "Boulder, WY (Wind River Range)",
+     "name": "Scab Creek Recreation Area Trailhead",
+     "type": "trail",
+     "summary": "Named point of interest near this stop — see the itinerary panel for related activities.",
+     "link": "https://www.google.com/search?q=site%3Aalltrails.com%20Scab%20Creek%20Recreation%20Area%20Trailhead",
+     "flag": "red",
+     "flag_reason": "High trailhead — typically still snowed in this early."
+    },
+    {
+     "stop_id": "wind-river",
+     "stop_name": "Boulder, WY (Wind River Range)",
+     "name": "Big Sandy Trailhead",
+     "type": "trail",
+     "summary": "The primary access point for one of America's premier alpine cirques (Cirque of the Towers) and the Fremont Trail; the trailhead itself is a scenic destination even for a shorter day hike to Big Sandy Lake.",
+     "link": "https://www.google.com/search?q=site%3Aalltrails.com%20Big%20Sandy%20Trailhead",
+     "flag": "red",
+     "flag_reason": "High alpine trailhead — typically still snowed in until June/July."
+    },
+    {
+     "stop_id": "wind-river",
+     "stop_name": "Boulder, WY (Wind River Range)",
+     "name": "Museum of the Mountain Man, Pinedale",
+     "type": "sight",
+     "summary": "Named point of interest near this stop — see the itinerary panel for related activities.",
+     "link": "https://www.google.com/search?q=Museum%20of%20the%20Mountain%20Man%2C%20Pinedale%20Boulder%2C%20WY%20%28Wind%20River%20Range%29",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "wind-river",
+     "stop_name": "Boulder, WY (Wind River Range)",
+     "name": "Half Moon Lake",
+     "type": "saved",
+     "summary": "A quiet alpine lake near Pinedale, WY, at the edge of the Wind River Range, with fishing and easy shoreline trails.",
+     "link": "https://www.google.com/search?q=Half%20Moon%20Lake%20Boulder%2C%20WY%20%28Wind%20River%20Range%29",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "wind-river",
+     "stop_name": "Boulder, WY (Wind River Range)",
+     "name": "Fremont Lake",
+     "type": "saved",
+     "summary": "Wyoming's second-largest natural lake, near Pinedale — glacially carved, with boating and lakeside camping.",
+     "link": "https://www.google.com/search?q=Fremont%20Lake%20Boulder%2C%20WY%20%28Wind%20River%20Range%29",
+     "flag": "green",
+     "flag_reason": null
+    },
+    {
+     "stop_id": "wind-river",
+     "stop_name": "Boulder, WY (Wind River Range)",
+     "name": "Cirque of the Towers",
+     "type": "saved",
+     "summary": "A dramatic granite amphitheater deep in the Wind River Range (Pingora Peak, Lonesome Lake) — reached via the Big Sandy Trailhead, roughly 18.5mi round trip to Lonesome Lake alone, genuinely strenuous and high-elevation.",
+     "link": "https://www.google.com/search?q=Cirque%20of%20the%20Towers%20Boulder%2C%20WY%20%28Wind%20River%20Range%29",
+     "flag": "red",
+     "flag_reason": "High alpine approach (10,000ft+) — typically still snowed in until June/July."
+    },
+    {
+     "stop_id": "wind-river",
+     "stop_name": "Boulder, WY (Wind River Range)",
+     "name": "Green River Lakes",
+     "type": "saved",
+     "summary": "The put-in for the upper Green River in the Wind River Range, with Squaretop Mountain as the classic backdrop.",
+     "link": "https://www.google.com/search?q=Green%20River%20Lakes%20Boulder%2C%20WY%20%28Wind%20River%20Range%29",
+     "flag": "red",
+     "flag_reason": "High Wind River Range trailhead — typically still snowed in until June/July."
+    },
+    {
+     "stop_id": "wind-river",
+     "stop_name": "Boulder, WY (Wind River Range)",
+     "name": "Squaretop Mountain",
+     "type": "saved",
+     "summary": "One of the most photographed peaks in the Wind River Range, visible from the Green River Lakes trailhead.",
+     "link": "https://www.google.com/search?q=Squaretop%20Mountain%20Boulder%2C%20WY%20%28Wind%20River%20Range%29",
+     "flag": "red",
+     "flag_reason": "Same high-elevation approach as Green River Lakes — typically still snowed in."
+    },
+    {
+     "stop_id": "wind-river",
+     "stop_name": "Boulder, WY (Wind River Range)",
+     "name": "Wind River Canyon",
+     "type": "saved",
+     "summary": "A dramatic ~2,300ft-deep canyon south of Thermopolis, WY, with the highway and a rail line threading alongside the Wind River.",
+     "link": "https://www.google.com/search?q=Wind%20River%20Canyon%20Boulder%2C%20WY%20%28Wind%20River%20Range%29",
+     "flag": "green",
+     "flag_reason": null
+    }
+   ],
+   "issues": [
+    {
+     "id": "wind-river-snow",
+     "category": "weather",
+     "severity": "red",
+     "stop_id": "wind-river",
+     "stop_name": "Boulder, WY (Wind River Range)",
+     "issue": "The marquee hikes here are the ones most likely still snowed in",
+     "analysis": "Wind River Range trailheads sit above 8,000–9,000ft; Cirque of the Towers, Big Sandy, and other high alpine trails are typically still deep in snowpack until June/July, well after your Apr 30 arrival. Campground availability compounds this — nearly every option in the valley opens May 1 or later, several not until Memorial Day.",
+     "solution": "RESOLVED by splitting the range across both trips: keep this stop as a scouting / lower-elevation visit (Sinks Canyon, valley scenery) booked at Highline Trail RV Park, and do the real Wind River visit on the East trip at Pinedale, May 21-28, 2028, when the campgrounds are open and the mid-elevation trails are walkable. Pushing the whole trip a week was considered and rejected: it would fix the campground timing but not the snowpack, while pushing Dawson City to late September and the Cassiar into October."
+    }
+   ],
+   "bookings": [
+    {
+     "id": "wind-river",
+     "trip": "main",
+     "name": "Boulder, WY (Wind River Range)",
+     "arrive": "2027-04-24",
+     "camp": "Highline Trail RV Park",
+     "system": "walk-up / private",
+     "leadMonths": null,
+     "opensISO": null,
+     "opensLocalTime": null,
+     "confidence": "unknown",
+     "critical": false,
+     "url": null,
+     "note": "Highline Trail RV Park, Boulder WY — private, listed 'open all year', no published booking window. Every other Pinedale-valley park opens May 1 and public campgrounds stay closed until Memorial Day, so this is effectively the only option for late April.",
+     "depart": "2027-05-01",
+     "nights": 7,
+     "what": "RV site, 7 nights — 40ft Class A + towed truck",
+     "phone": null,
+     "how": "call",
+     "howText": "Private park — call to book; no online window published."
+    }
+   ]
+  }
+ ]
+}

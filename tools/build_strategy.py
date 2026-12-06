@@ -46,8 +46,8 @@ D = dt.date.fromisoformat
 
 # key, icon, label, window start, window end, ANCHOR stop id, why this is a target
 MAIN = [
- ('parks-canada','◉','Parks Canada window','2027-05-25','2027-06-09','banff',
-  'Waterton, Banff and Jasper — the reservations that sell out in minutes'),
+ ('parks-canada','◉','Parks Canada (Jasper & Banff)','2027-09-20','2027-10-03','banff',
+  'Jasper and Banff on the return since the Dec 2026 re-plan — booked on the winter launch mornings, and they sell out in minutes'),
  ('alaska','☀','Alaska season','2027-06-01','2027-09-15','denali',
   'The one hard seasonal ceiling on the whole trip'),
  ('gold','🍂','Boreal & tundra gold','2027-08-20','2027-09-20','dawson-city',

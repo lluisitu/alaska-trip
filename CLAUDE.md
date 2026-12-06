@@ -8,8 +8,15 @@ not break, and which mistakes have already been made here so they are not made t
 Austin, TX → Alaska → back, in a **2005 40 ft Class A motorhome towing a 4x4 pickup**, with a dog
 and a cat aboard. LLuis is the driver and the only person who has to live with these decisions.
 
-- **Main loop** — 99 stops, 405 nights. Departs **22 Mar 2027**, ends **30 Apr 2028**.
-- **Complete East Extension** — 57 stops, continues from Pagosa Springs, Apr 2028 → Mar 2029.
+- **Main loop** — 88 stops, 334 nights. Departs **1 Jun 2027**, ends **30 Apr 2028**.
+- **Complete East Extension** — 66 stops, continues from Pagosa Springs, Apr 2028 → Mar 2029.
+- **Dec 2026 re-plan:** departure moved from 22 Mar to 1 Jun 2027. The spring Colorado/Wyoming/
+  Idaho/Yellowstone stops moved into May–June 2028 at the start of the extension; Alaska became one
+  loop with a single Fairbanks stay; Jasper and Banff moved to the late-September return. Stops that
+  fit nowhere are kept whole in `tools/parked_db.json` and shown under All Stops by `build_parked.py`.
+  `tools/replan_2026_12.py` is the one-off that did it (it refuses to run twice).
+- **Pacing rule (LLuis, Dec 2026):** no one-night stops except travel overnights; a real stay is
+  2–3 nights minimum. Transit nights carry `transit: true` and no campground.
 
 Published to **https://lluisitu.github.io/alaska-trip/** (`/desktop/` and `/mobile/`). The README
 still describes a Netlify deploy; that is stale — GitHub Pages serves it from `main`.
@@ -39,7 +46,7 @@ cd tools
 python3 apply_overrides.py          # bakes road changes into real dates, then empties overrides.json
 for p in 1 2; do for s in build_strategy build_frozen build_light build_phonecraft build_drone \
   build_passes build_legs build_costs build_petlog build_staynotes build_rigfit build_campfacts \
-  build_swaps build_bookings build_parks build_askbox build_links build_shots; do python3 $s.py; done; done
+  build_swaps build_bookings build_parks build_askbox build_links build_shots build_parked; do python3 $s.py; done; done
 python3 build_routes.py && python3 build_mobile.py && python3 build_vendor.py
 python3 build_calls.py --write                # regenerates tools/CALLS.md from the db
 cd .. && node tools/test_alaska_ext_v3.js     # must print "Page errors: 0"
@@ -121,7 +128,7 @@ date. The hard ones:
 | Bar Harbor, ME | arrive 16 Oct 2028 | Maine Forest Service puts Zone 2 at 14–20 Oct |
 | Asheville, NC | arrive 23 Dec 2028 | Christmas Day inside the stay |
 
-Denali (late Jul, past mosquito peak) and Banff (Parks Canada booking window) are soft — they can
+Denali (mid-Aug since Dec 2026, past mosquito peak) and Banff (late Sep, Parks Canada booking window) are soft — they can
 shift several days. A change that crosses a hard anchor should fail loudly, not be absorbed quietly.
 
 ## Research rules — these are not style preferences

@@ -802,5 +802,117 @@
 "yellowstone>custer-sd": {
 "sig": "44.5654,-110.3757|43.7669,-103.5992",
 "geom": "yd_oG`wt`TjvS_jr@_lG_t\\luHwiWo|@yojAeqJgxhAbjKcvwAaIclQ_|GgoRbhAobuAuzEcne@cuJ_cXv~ButVkqT{dH}lQxhDqoBqoE|xD{kGqrDio@ixAmyTk}OwiNeeDafZpuBsoO~eN_xMhpaAkoZdke@sfj@`lPat{@wwC{in@fhGulSadM}xu@m~GedJv|AsurB|aZ_zx@fjw@iauA~kG}v]zlPceU_gAezz@swEsjN"
+},
+"whitehorse-3>skagway": {
+"sig": "60.7212,-135.0568|59.462,-135.3058",
+"geom": "{qrqJngiwXz`EwtAd_@~gBz{DisC`aHgrO|u@sgM`zBayBlqDpqCpcOitBdgLuyEfgD}_Hl|f@ocNvmH_c[|aEi@f`E|mArqJ~{P`uC|w@tjKfdVb}JePzgE|hCreCvfEaAd}KryC`z@p_BzxGlwC|gBr{F|bU~mJnfLdgQfjHriNrvQ"
+},
+"skagway>watson-lake-2": {
+"sig": "59.462,-135.3058|60.0637,-128.7093",
+"geom": "au|iJh}yxXi_l@igh@c}F_eUsrK{|LoaCmbRahQgzB{v[m}i@y{J}nAyrHfi[sdFkwI__Mqop@ob@mxWk`EbSs|AgpHjjC{jRywDqpH~hBm_JcvVackAeo@qwTo}GwlRtu@saZpdv@s`rAv_Qcey@llCccf@f`H}aMjtWawjAggB}a[h}GwycAyuH}k\\qtMajL{_Lq~p@exAarr@heDgea@wiY_fkA~}HqszApdJyka@`iKkjaAyqEqimA"
+},
+"bend>silver-falls-sp": {
+"sig": "44.0582,-121.3153|44.8679,-122.6505",
+"geom": "ub|kGtkmcVwoFsnAwbJfyE}x@daDwmI`tJy`ClgHkxJjhMrIxaBkqM`pKceAzsE{hHlyIvcAtgIqj@xsIpg@|jIejA|LhMx|Gw}A|fHmtInyEo~C{y@cwG`d@_l@qdBknJawGagJvrEpT`|LkuC|hMclD|yFl|AziD|iCdaBb`@|vBg{IbqLqd@tvDvKnqd@qaEnrNmT~nD`p@r~H}jBh_OihB`eGchHyNaf@sgO~nBitB`f@_gCy}CqhBlc@oB"
+},
+"silver-falls-sp>newport": {
+"sig": "44.8679,-122.6505|44.6368,-124.0535",
+"geom": "kgzpGldrkVcVpFrlBfc@xb@p~@_f@thCqnBrrBYnzCp[pg@lJrhBjDnxPh]~\\`AxtAlxBKjKbdBg@`xIwP~{AwZzEri@hrEeUriCj~@tArkB``BndKx`DtyK|IxhG~{@rkPhDg@jqH}]b|@sf@zwHxNxqNlg@vh@tSdwFxkAhlGhIbfGsOtdA_mAlmB}bEhiByrCdrFpbCbmMobA|nAdk@r|Fsk@pq@kVt{Bcx@jn@ig@fyApEjsJ_QdeBh]lnAudArvAjB~dBc}@tvBjG`qAkyAzwDyCj|Agv@hm@_uApI}]dz@nVbtDnmAfcA|e@pcB`lAj_@xb@naC|z@xtAz[hlCoi@psApIlaAgl@vzH"
+},
+"fort-bragg>point-reyes": {
+"sig": "39.4457,-123.8053|38.0437,-122.789",
+"geom": "sfwoFrusrVv~C`PbnAktN~fGo`I~tB}vNuIgcOyzGggHqaAigUhlFy}ExaKkgBf{HizOhd\\cuBn{RquMp{Foa@~tEsaJpp[miHfrPiqWdmNe`@rdYoh[dv_@}rB|nK_uO~cHfjAvmHvxJriFbtAhxGtnHsuAtsB|tAnuCb~CokB"
+},
+"point-reyes>marina": {
+"sig": "38.0437,-122.789|36.6777,-121.802",
+"geom": "elegFzemlVk[q~EtuBy|@lvCsiEo~@eiBuBigJzkFqcLfa@odHxiD{lE|iDsc^tuCm}BhhLcpBjaCxjAxbCsfK~qLgnL|eG{vJrbYspQh`JwyNhaVyhExaA{nFzzIqmIdrFysAzcMstTtbPy~NttQ}lHb~Mcy@dyEb{@`rD|iCqEvpFhs@v}AdwEqKtaEfpF~dCxwMz}AraCvyIzwFrzBgV"
+},
+"sequoia-kings-canyon>ventura-channel-islands": {
+"sig": "36.4864,-118.8331|34.282,-119.3119",
+"geom": "q|t}EblhtUl_EhcKtsHliJfkBi[kyA`yKtuMfoKdBfvFlnUhFxrUciN|hbAvpAb{^bhFh{\\}vA|iEu_E`hk@_zFjxt@ibOlxJ}qJpvDpaC`cGafOdkN{rAvxKqkLxsFe{@jpHwlKzfQioFhxFhnR}t@twMrnBll`@psDjgOn}O~iZtpBtpMqlCnwJ"
+},
+"ventura-channel-islands>bishop-eastern-sierra": {
+"sig": "34.282,-119.3119|37.3762,-118.4149",
+"geom": "mufpEbbfwUz`@o|XiyUgdk@mw@}_o@sbG}oSvjDav]_gPiwd@~wBm{SweD{rEe|a@bqJojhAxs@a}t@ong@ucQpl@o{n@swTsga@|u@warAfs\\m`|@~}Dyen@hh`@{vi@rc@gx}@dib@"
+},
+"bishop-eastern-sierra>death-valley": {
+"sig": "37.3762,-118.4149|36.4622,-116.8656",
+"geom": "s`ccFn|vqUj|AiFWyrBbuDaBvzRalH`dJ}~IfgVi}It{^rp@n|IowAtr^}rXljQktFje@}nKbqHsiPbdGomGlwK_aHjoGa`BpgFwoHfl@iiHxoAm~ColGgoGy`ConF|iDcxCtt@ieEayA{~@hpBaiB_f@m|BjeAyuAasA_|Znd@azCgeB{eCgzIg|AiaEszDwjOo{C_|EqaCehG}gIfd@azHmpFkaKfhOmdZ~lQirD"
+},
+"superior-globe>holbrook-petrified-forest": {
+"sig": "33.2795,-111.1608|34.9188,-110.1545",
+"geom": "szbjEdaneT}tA}zLodMy}U`YamDqbJomVb_D{dGav@mzEqn[ovIycQavUs`Iqg@ewAe|De`Os}G}iArsAyt@g~Fss_@ks\\ai@efEevI_bGgdQk|XilSwmGmjCicHcpUroEaoKppGejYcmAahz@loNupGun@"
+},
+"holbrook-petrified-forest>camp-verde": {
+"sig": "34.9188,-110.1545|34.5622,-111.8535",
+"geom": "sactExpi_T~sAp}Ew`@raH}uGnvNoyB~~f@ckGbr\\edCd|BwKj|He{Hri`@k|Dpdo@}vFprTnR|_D{rGx{TlCz}Ks`BjbSr~IbxQrcN|jAxvTiPlsEswEtgKk{ArkDi`EbxDfw@l~Bk{AhfN`oWbsAjmBteCtZp_NtwVpuDtfBlrAif@jTizC"
+},
+"grand-canyon>page-lake-powell": {
+"sig": "36.0544,-112.1401|36.998,-111.4963",
+"geom": "az`{EljmkTxzA_fBumAupBvc@i}BhqAenB|bCaPfpBotFlCqiD|zCs`DujGijKvCcuEctDawGtyAsY~oCgrDduAxJbnKspF`AcnDocB}aEhA_iFv|BajQbjGsdIdlBmsFxYgmIkx@iq@{iX}tC{jj@fPoxNvjJkzH~vHqj^lwNcmPtdMg`Fw[ma@ilC{nDlN{RknA}`Tc}K_x@{yC_kPajDgcHesDueAbOoc@f{BqlJdH"
+},
+"page-lake-powell>zion": {
+"sig": "36.998,-111.4963|37.2011,-113.1936",
+"geom": "udy`F`sogTpnBj~DkXv}CuhPbrR_kAdsDm|Bjk]va@jeEqfA~jJqgBvkDjV|zBwuFoZipB|n@a\\nvA~xD|wJ~kUdt_@l[d`\\dxApqMq|BbjOh_RHhQlqBdfGdxIp`ChxGxgClkOqCfpNogDpyQmvUvtQwtGn{OcdH|zD{pCb}F_nBviOmoHpmEvq@~hAqbIcxDtcBczAd|@wsH"
+},
+"torrey>goblin-valley-sp": {
+"sig": "38.2988,-111.4197|38.5725,-110.7119",
+"geom": "_hwhFbt`gT|G{wC{eCsiA{j@a`D|y@}xHbo@c|@`K}eBpjAaoA|m@_aCsDuuCdg@ko@_ScyBbp@_e@oc@czC_f@_Vx_@wpA_Rwl@fa@q[mSajBbm@w`@fYuvDha@eq@ck@e~B}s@qm@yuHi{BwDq{AufEalShEguD~c@ej@o_Ag~Cf[g}Egj@ekG`Ee_Cim@exAvZitD{Yaf@yiCun@gwEgH_fe@udWqUxtGe_AdnEgv@v_AdpCfiAds@dgArx@lGbmDhzD~{@}OlNd`@"
+},
+"goblin-valley-sp>moab": {
+"sig": "38.5725,-110.7119|38.5733,-109.5498",
+"geom": "auljFllvbTmNe`@i{@lPymDyzDsx@mGes@egAepCgiAfv@w_Ad_AenEpUytGi|HkyEsvMqyN}qAku@kuDyi@a_Gc}HkbEwtCsxB_H_wDhfBwSqSetDo`KgjDemMoeAavInS_jAhrAgwAqCyqFdxAyxHzwCkiF~aAqlDpb@g}JkcCaaWplKwWhlCcw@rdKs|Gt~HamCrjDe}Dr}Dq_A|hGweDxjBs}Bb~@scCcFajA~}@{}AmEytBvvCgnDlt@_O"
+},
+"itasca-mn>voyageurs-kabetogama": {
+"sig": "47.2405,-95.2081|48.4391,-93.0215",
+"geom": "eti_HdzbdQefl@b{AuiJ~jCr`Belr@lpBmyLuzIytF{lIonWudL{iN_|Xuou@owHwsHysBszI{`y@{pyA_cNsoNibMe}AauJwsRc{BioIsn@aoeBmuBm@ihA{iD"
+},
+"voyageurs-kabetogama>duluth-mn": {
+"sig": "48.4391,-93.0215|46.7867,-92.1005",
+"geom": "iwsfHhgwvPhhAziDluBl@tkG}pOxtNlVrte@ak[`z]za@xrIebMvtDcxMfoRinE`qLxZjkBkhMdvDmsCvqGkjA|pKdzBffAmg@}IgnG~aDhrBdkSkuAfeFwyGtk\\jeB~ql@maDdwRs~ZnpCggTftHqlT"
+},
+"indiana-dunes-in>cuyahoga-valley": {
+"sig": "41.6533,-87.0524|41.2399,-81.3867",
+"geom": "_lf}FbthrOpzDkMgtLcpm@byBs}Xi`O{gi@byFgdo@iuFwfsEz_Cyb\\vxSma_@n}FytzAaQachCbpb@kiaBfuIucr@jmDgscAi|KodmAdcFixn@r}R}rw@|cAgbm@fMdrE"
+},
+"cuyahoga-valley>stratford-on": {
+"sig": "41.2399,-81.3867|43.3701,-80.9808",
+"geom": "qsuzFzyvoNgMerEc`Bh`AlXj~j@szRjow@sdFr~n@r`BvtYjcGbqT|fAvug@exFddeAcyG|re@esUdu~@maSt|AutJvnFivOqaF}zYcbUe~Fu[mwXwgVgsUsSe~R_cVe`@{|BhgEubAl_GacRo{AocFdaBaecAclHmon@g{Uac_Aw~OswWs}\\gp`Amae@wou@o_RuuP}pEuhc@cm^`|Jkz@wcEc}SrqI_dXghV"
+},
+"boone-nc>congaree": {
+"sig": "36.2168,-81.6746|34.1018,-80.9109",
+"geom": "kr`|EvaoqNpoIgcEfaGvmD~kLqwMvf`@exNrcYou[hkJ{eBzaScfSlqz@uyJzaE}dh@hwNum@fzGcrHxj[viLxyGyfBpf\\tdLr{_AebHpdh@~l@bg[ehGtdBeaBi~Bc~D"
+},
+"congaree>asheville-nc-v3": {
+"sig": "34.1018,-80.9109|35.5951,-82.5515",
+"geom": "gocoEn|ylNlhDz|EbFbzJlvE~oS_oQziR}mT`dr@k|s@jolAcePffCwbNn`H{go@v~Hur[twK{pa@rp]tMraW}gEdkKmyV~mUwbYnwPgmCnWgaFm}I"
+},
+"chattanooga-tn>mammoth-cave": {
+"sig": "35.0456,-85.3097|37.115,-86.0654",
+"geom": "_{{tEr`ugOsuGbxA{~MkdGwkM_cR}vJ_qE_pG|fCus@vrXynAdhD}zCzWcfC||MonNzwJ_rf@x|@sxTkmCkaj@dyHqkMwYk{RctGgzFsjKsha@wkLihJ|sG}vFniTauNltQve@l}FkgBl`CkaFcuBymGftIewCk_Ag~FfhDqqWkfDqoE~jVukM`uTjaA|~Cq}BhkKycKn~V_cG{hIimBbeA"
+},
+"mammoth-cave>st-louis-gateway-arch": {
+"sig": "37.115,-86.0654|38.629,-90.1749",
+"geom": "w_paFvshlOduDyHzmDftH|zHbgp@psDndDsvD~rL|aBv}F{iInbNybi@zr_@}iIqo@q|_@|q_@owt@na_@{xA`oFkjXxDdEzrVsbDdaJ{d@twNcmGxxBoU~zKaaK|~BkjX_d@~c@dat@erBfyDszAhm\\qhFrhPcUnqa@iqDd_\\ySh|rBsuKbpDakCniHsXzwMkvCpzIed@v_o@g}FdxYivKpjPk`CloRmvCnlEudEdkc@e~BprCkmCrrS{`AtjV"
+},
+"st-louis-gateway-arch>hot-springs-ar-v3": {
+"sig": "38.629,-90.1749|34.5037,-93.0552",
+"geom": "evwjFbhkePvd_@lue@zhs@xzDzbGxkJ|kZlmCtoJpdLp`cAyoh@le^ufGrge@v}]toZk_A|`Il|FbpRqiFpcR`zJrdLaeKrriAxjZmB~oVfdUbpYbaD`wUdye@cgDt}u@`dQ||Tp_SflExmTvt`@ncS`}ChpMbdXzoXvcD`zRlj|@xijAl~f@~lk@`rK~dAry_@zefAclA`lh@paIfig@"
+},
+"mena-ar>transit-abilene": {
+"sig": "34.5859,-94.2405|32.4487,-99.7331",
+"geom": "u`brEnje~P|dF`jLlrTp`Slqk@mfSnge@~aF|oJ{kA`jHhvMv`ErbBbcCyBxXgrErbs@zm@rqCxhCvvOwx@jnEp_UbuZp_d@rqA`wMbaSzs_@t`DfhOmp@h}cAjeCfj`@zoDzkEwwBbo|Afx[bbc@|pBtdM|j`@b}bAh{Exv_@|S|}kAtxF`rv@svEnda@tmDvjRfE`_PvsFrjUdeUne`@p\\flJ|xIxe[njFlso@voRthh@|`@`iiAuhNrjdB"
+},
+"transit-abilene>big-bend": {
+"sig": "32.4487,-99.7331|29.1809,-102.9572",
+"geom": "ks`eEpbv_RkiHhugB~mP|loAiOlqd@|a\\lazBh`Wvrz@nc_@|zr@|d~Aw~Ynjr@jRh~LzlXl}Idgt@byYhcn@|kNroK_}Antl@fvm@xxJv}e@mq@jro@ziz@pi_@h}GnvW{aCb~]ifSvpRl~AlsZcpIfaXpmDzdJ|gJlx[}po@"
+},
+"big-bend>transit-junction": {
+"sig": "29.1809,-102.9572|30.4893,-99.772",
+"geom": "wkbqDvyksRscC|hB`_ApqHcgPpl[wkHzfF{dJ}gJieXemDeyTxtCeuD|yDykRa`BswRthPyuRbb@}fOf~DcrS_pHqwJxPcQmcCetFgcAwpUgz`@a{RgeSa_d@jqAi`UinH}tWoiAb^oa`@xoDqr^wyEk_d@bYase@xuKux\\~xJ}cMxaI{lZ_nE{xR`uLwrfAcjE}n`@fmP{`~@~eJgb|@d}Usfw@w`OcpiAxgBweMtfCio@"
+},
+"transit-junction>austin-home-v3": {
+"sig": "30.4893,-99.772|30.2672,-97.7431",
+"geom": "_}ayD~u}_RreDkhGnlDg~BbyDs}Hfr@eqEjkNcwIr~Cm}Ekn@swfBx~B}bLab@snH|bJyrKnn@wiKyA_qKqzAqnCg|@muXwaEkfY~gBcvAdqJecBba@{nGgaBcdI`uBm{HezAadPv}AgqH}]kkQapE_bKuc@wyTi|F{eJhx@gxC"
 }
 }

@@ -8,8 +8,10 @@ not break, and which mistakes have already been made here so they are not made t
 Austin, TX → Alaska → back, in a **2005 40 ft Class A motorhome towing a 4x4 pickup**, with a dog
 and a cat aboard. LLuis is the driver and the only person who has to live with these decisions.
 
-- **Main loop** — 88 stops, 334 nights. Departs **1 Jun 2027**, ends **30 Apr 2028**.
-- **Complete East Extension** — 66 stops, continues from Pagosa Springs, Apr 2028 → Mar 2029.
+- **Main loop** — 95 stops, 334 nights. Departs **1 Jun 2027**, ends **30 Apr 2028**.
+- **Complete East Extension** — 74 stops, continues from Pagosa Springs, Apr 2028 → 8 Mar 2029.
+- **Parks re-plan (Dec 2026):** every lower-48 national park near the route plus Big Bend, Channel Islands and
+  Glacier Bay is now reached (`tools/replan_2026_12b.py`); Lassen is deliberately not (winter road closure).
 - **Dec 2026 re-plan:** departure moved from 22 Mar to 1 Jun 2027. The spring Colorado/Wyoming/
   Idaho/Yellowstone stops moved into May–June 2028 at the start of the extension; Alaska became one
   loop with a single Fairbanks stay; Jasper and Banff moved to the late-September return. Stops that

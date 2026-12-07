@@ -10,11 +10,11 @@ guessed, which is the safe state. Making the call turns a blank into an answer.
 
 ## 2027-07-01 — Chitina, AK  `chitina`
 
-- **907-823-2242** — Elias National Park & Preserve (907-822-5234; Chitina Ranger Station 907-823-2242); BLM Glennallen Field Office (Liberty Falls, 907-822-3217)
+- **907-822-5234** — Elias National Park & Preserve (907-822-5234; Chitina Ranger Station 907-823-2242); BLM Glennallen Field Office (Liberty Falls, 907-822-3217)
   <sub>authority</sub>
 - **907-822-3217** — Elias National Park & Preserve (907-822-5234; Chitina Ranger Station 907-823-2242); BLM Glennallen Field Office (Liberty Falls, 907-822-3217)
   <sub>authority</sub>
-- **907-822-5234** — Elias National Park & Preserve (907-822-5234; Chitina Ranger Station 907-823-2242); BLM Glennallen Field Office (Liberty Falls, 907-822-3217)
+- **907-823-2242** — Elias National Park & Preserve (907-822-5234; Chitina Ranger Station 907-823-2242); BLM Glennallen Field Office (Liberty Falls, 907-822-3217)
   <sub>authority</sub>
 - **907-822-3217** — BLM Glennallen Field Office (907-822-3217) holds the map and trail details per NPS.
   <sub>trails.0</sub>
@@ -129,12 +129,12 @@ guessed, which is the safe state. Making the call turns a blank into an answer.
 - **(509) 395-3402** — Recorded with its blanks left blank — Gifford Pinchot publishes no length, surface or vehicle requirement for it, and the Mt Adams Ranger District, (509) 395-3402, is the only source that will know.
   <sub>offroad.1</sub>
 
-## 2027-11-15 — Bend, OR  `bend`
+## 2027-11-14 — Bend, OR  `bend`
 
 - **541-388-6581** — Assume no vehicle access and check Deschutes County road closures (541-388-6581) before planning a day around it.
   <sub>trails.1</sub>
 
-## 2027-11-21 — Newport, OR  `newport`
+## 2027-11-20 — Newport, OR  `newport`
 
 - **736-024-0015** — https://oregon.public.law/rules/oar_736-024-0015
   <sub>offroad.2</sub>
@@ -143,31 +143,31 @@ guessed, which is the safe state. Making the call turns a blank into an answer.
 - **736-024-0015** — Oregon Parks & Recreation Dept — OAR 736-024-0015 (rule text via oregon.public.law)
   <sub>offroad.2</sub>
 
-## 2027-11-27 — Bandon, OR  `bandon`
+## 2027-11-24 — Bandon, OR  `bandon`
 
 - **736-024-0040** — https://oregon.public.law/rules/oar_736-024-0040
   <sub>offroad.2</sub>
 - **736-024-0040** — Oregon Parks & Recreation Dept — OAR 736-024-0040 (rule text via oregon.public.law)
   <sub>offroad.2</sub>
 
-## 2027-12-10 — Fort Bragg, CA  `fort-bragg`
+## 2027-12-05 — Fort Bragg, CA  `fort-bragg`
 
 - **707-964-9112** — Do not assume the dog can come on this one; the park office is 707-964-9112.
   <sub>trails.3</sub>
 - **707-964-5674** — JDSF office 707-964-5674; the forest starts on the eastern edge of Fort Bragg.
   <sub>offroad.0</sub>
 
-## 2027-12-16 — Marina, CA (Monterey)  `marina`
+## 2027-12-13 — Marina, CA (Monterey)  `marina`
 
 - **831-385-5434** — Re-check before the 16–19 Dec 2027 stay — Monterey Ranger District 831-385-5434.
   <sub>offroad.1</sub>
 
-## 2028-01-08 — Borrego Springs / Anza-Borrego Desert SP, CA  `borrego-springs`
+## 2028-01-13 — Borrego Springs / Anza-Borrego Desert SP, CA  `borrego-springs`
 
 - **760-767-4205** — Worth a call to the visitor centre (760-767-4205) to confirm the length before planning round it.
   <sub>trails.6</sub>
 
-## 2028-01-22 — Kofa NWR (Palm Canyon Road), AZ  `kofa-nwr`
+## 2028-01-25 — Kofa NWR (Palm Canyon Road), AZ  `kofa-nwr`
 
 - **(928) 928-6873** — The stop's 22-27 Jan 2028 dates are prime desert season; the hazard here is a washed-out road after rain, and FWS asks you to phone (928) 928-6873 for current conditions.
   <sub>offroad.0</sub>
@@ -179,22 +179,22 @@ guessed, which is the safe state. Making the call turns a blank into an answer.
 - **(520) 749-8700** — Santa Catalina Ranger District, (520) 749-8700, if a late-February reopening is worth asking about.
   <sub>offroad.2</sub>
 
-## 2028-02-14 — Catalina State Park (Oro Valley), AZ  `catalina-state-park`
+## 2028-02-11 — Catalina State Park (Oro Valley), AZ  `catalina-state-park`
 
 - **520-351-3351** — But it is snow-liable in February and the Forest Service says so plainly - "Following snowstorms, the road may be closed temporarily; snow tires, chains, or 4WD may be required." That is a storm-by-storm risk, not a dated closure, so it does not conflict with the 14-18 Feb stay; call the Pima County Sheriff's 24-hour Road Condition Hotline, 520-351-3351, on the morning you go.
   <sub>scenicDrives_patch.0</sub>
 
-## 2028-02-18 — Chiricahua NM / Willcox, AZ  `chiricahua-willcox`
+## 2028-02-15 — Chiricahua NM / Willcox, AZ  `chiricahua-willcox`
 
 - **(520) 364-3468** — Douglas Ranger District, (520) 364-3468, for current conditions.
   <sub>offroad.0</sub>
 
-## 2028-02-23 — Bisbee / Tombstone, AZ  `bisbee-tombstone`
+## 2028-02-20 — Bisbee / Tombstone, AZ  `bisbee-tombstone`
 
 - **(520) 378-0311** — Ranger station (520) 378-0311 to check whether it has opened early.
   <sub>offroad.1</sub>
 
-## 2028-03-28 — Torrey, UT (Capitol Reef)  `torrey`
+## 2028-03-26 — Torrey, UT (Capitol Reef)  `torrey`
 
 - **435-425-3791** — There is no seasonal closure to check, only conditions, so this must be phoned in the day before: Capitol Reef visitor center 435-425-3791 (press #1, then #4).
   <sub>offroad.0</sub>
@@ -257,29 +257,29 @@ guessed, which is the safe state. Making the call turns a blank into an answer.
 - **605-433-5361** — Phone 605-433-5361 for status.
   <sub>offroad.1</sub>
 
-## 2028-07-21 — Porcupine Mountains, MI  `porcupine-mountains-mi`
+## 2028-07-24 — Porcupine Mountains, MI  `porcupine-mountains-mi`
 
 - **906-885-5275** — Park office 906-885-5275.
   <sub>offroad.3</sub>
 
-## 2028-07-26 — Marquette, MI  `marquette-mi`
+## 2028-07-29 — Marquette, MI  `marquette-mi`
 
 - **906-486-4491** — The Road Commission publishes an All Season Roads list by township and a status line on 906-486-4491 opt.
   <sub>offroad.1</sub>
 
-## 2028-09-09 — Prince Edward County, ON  `pec-on`
+## 2028-09-13 — Prince Edward County, ON  `pec-on`
 
 - **(613) 393-3319** — Sandbanks Provincial Park (613) 393-3319 is the only way to get a current answer.
   <sub>offroad.0</sub>
 
-## 2028-09-18 — Perth/Merrickville, ON  `perth-on`
+## 2028-09-20 — Perth/Merrickville, ON  `perth-on`
 
-- **613-259-2398** — Manager of Public Works 613-259-2398 ext.
-  <sub>offroad.0</sub>
 - **613-264-7329** — 239; road emergency 613-264-7329.
   <sub>offroad.0</sub>
+- **613-259-2398** — Manager of Public Works 613-259-2398 ext.
+  <sub>offroad.0</sub>
 
-## 2028-09-23 — Lake Placid, NY  `lake-placid-ny`
+## 2028-09-24 — Lake Placid, NY  `lake-placid-ny`
 
 - **518-863-4545** — DEC Region 5 Northville 518-863-4545.
   <sub>offroad.2</sub>
@@ -299,14 +299,14 @@ guessed, which is the safe state. Making the call turns a blank into an answer.
 - **717-352-2211** — not published — DCNR does not post gate dates on the maps page, and the district office (717-352-2211) is the number that would settle it
   <sub>offroad.5</sub>
 
-## 2029-02-03 — Mountain View, AR  `mountain-view-ar`
+## 2029-02-05 — Mountain View, AR  `mountain-view-ar`
 
 - **870-757-2211** — Blanchard Springs Caverns, 870-757-2211 (the number Recreation.gov publishes for the facility).
   <sub>trails.3</sub>
 - **870-757-2211** — The closure statement, and the 870-757-2211 number.
   <sub>trails.3</sub>
 
-## 2029-02-08 — Eureka Springs, AR  `eureka-springs-ar-v3`
+## 2029-02-10 — Eureka Springs, AR  `eureka-springs-ar-v3`
 
 - **479-559-2593** — Not enough to call anything closed for these dates, and too pointed to ignore — worth confirming with the park (Withrow Springs superintendent, 479-559-2593) before driving out.
   <sub>trails.3</sub>
@@ -317,18 +317,18 @@ guessed, which is the safe state. Making the call turns a blank into an answer.
 - **479-253-7921** — Phone Eureka Springs Parks and Recreation / Lake Leatherwood at 479-253-7921 (or leatherwood@eurekaparks.com) and ask two things: are leashed dogs allowed on the Lake Leatherwood trail network, and is there a leash-length rule.
   <sub>dogs_unpublished.action</sub>
 
-## 2029-02-14 — Bentonville/Rogers, AR  `bentonville-ar`
+## 2029-02-15 — Bentonville/Rogers, AR  `bentonville-ar`
 
 - **479-657-2335** — Phone Crystal Bridges Guest Services on 479-657-2335 and ask whether leashed dogs are allowed on the Art Trail and the wider museum trail network, and whether the rule differs on the paved North Forest / Orchard sections.
   <sub>dogs_unpublished.action</sub>
 
 ## no date — fairbanks-2  `fairbanks-2`
 
+- **907-451-2695** — Alaska State Parks, Northern Area Office, Chena River SRA (907-451-2695); BLM Eastern Interior Field Office, White Mountains NRA (907-474-2200); ADF&G Creamer's Field Migratory Waterfowl Refuge (Farmhouse Visitor Center 907-459-7307)
+  <sub>authority</sub>
 - **907-459-7307** — Alaska State Parks, Northern Area Office, Chena River SRA (907-451-2695); BLM Eastern Interior Field Office, White Mountains NRA (907-474-2200); ADF&G Creamer's Field Migratory Waterfowl Refuge (Farmhouse Visitor Center 907-459-7307)
   <sub>authority</sub>
 - **907-474-2200** — Alaska State Parks, Northern Area Office, Chena River SRA (907-451-2695); BLM Eastern Interior Field Office, White Mountains NRA (907-474-2200); ADF&G Creamer's Field Migratory Waterfowl Refuge (Farmhouse Visitor Center 907-459-7307)
-  <sub>authority</sub>
-- **907-451-2695** — Alaska State Parks, Northern Area Office, Chena River SRA (907-451-2695); BLM Eastern Interior Field Office, White Mountains NRA (907-474-2200); ADF&G Creamer's Field Migratory Waterfowl Refuge (Farmhouse Visitor Center 907-459-7307)
   <sub>authority</sub>
 - **907-451-2695** — Northern Area Office 907-451-2695.
   <sub>trails.2</sub>

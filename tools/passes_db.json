@@ -1794,6 +1794,267 @@
     }
    ],
    "verdict": "US-71 south is a straightforward four-lane-and-two-lane run in the coach; keep Talimena as a pickup day drive out of Mena."
+  },
+  {
+   "from": "bishop-eastern-sierra",
+   "to": "death-valley",
+   "route": "US-395 south from Bishop to Lone Pine, then: US-395 to CA-136, then CA-190 east over Towne Pass into Death Valley",
+   "passes": [
+    {
+     "name": "Towne Pass (CA-190)",
+     "elev_ft": null,
+     "max_grade_pct": null,
+     "direction_note": "The eastbound crossing from the Owens Valley into Death Valley. NPS documents that the tightest curve on the CA-190 section has a radius of 350 feet with an official 55 mph limit but drivers advised to slow to 30 mph, and that between 2009 and 2014 six collisions occurred in a 0.6-mile section (mileposts 69.2-69.8), five with injuries - a rate Caltrans described as over four times higher than the statewide average for similar facilities. Elevation and grade percentage were not confirmed from an NPS or Caltrans page, so both are null despite commonly quoted figures.",
+     "rv_restriction": "No posted length limit found",
+     "seasonal": "Open year round; 28 December is a good time to do this, since the real hazard here is summer heat and brake/engine overheating on the long descent to Stovepipe Wells",
+     "severity": "severe",
+     "sources": [
+      "https://www.nps.gov/deva/learn/news/towne-pass-curve-correction.htm"
+     ]
+    }
+   ],
+   "verdict": "Doable in late December but this is a serious descent - go down in low gear, keep off the service brakes, and pull over to let the drivetrain cool rather than pushing straight through to Stovepipe Wells."
+  },
+  {
+   "from": "bend",
+   "to": "silver-falls-sp",
+   "route": "(To Silver Falls rather than Newport: leave at Stayton for the park.) US-20 west over Santiam Pass to Albany, then US-20/US-101 to Newport",
+   "passes": [
+    {
+     "name": "Santiam Pass (US-20)",
+     "elev_ft": null,
+     "max_grade_pct": null,
+     "direction_note": "The main Cascade crossing between Bend and the Willamette Valley. No ODOT-published elevation or grade figure was verified during this research, so both are null - do not rely on the commonly quoted number without checking TripCheck.",
+     "rv_restriction": "No posted length limit found",
+     "seasonal": "Kept open in winter as a designated snow zone with chain requirements; a 21 November crossing is inside the chain season",
+     "severity": "hard",
+     "sources": [
+      "https://wsdot.wa.gov/travel/roads-bridges/mountain-pass-closure-and-opening-dates"
+     ]
+    }
+   ],
+   "verdict": "Fine in the coach in clear weather, but late November over the Oregon Cascades is a weather-window decision, not a calendar decision."
+  },
+  {
+   "from": "chattanooga-tn",
+   "to": "mammoth-cave",
+   "route": "(To Mammoth Cave: at Nashville take I-65 north instead.) I-24 west over Monteagle Mountain to Nashville, I-40 west to Little Rock, then US-70 west to Hot Springs",
+   "passes": [
+    {
+     "name": "Monteagle Mountain (I-24)",
+     "elev_ft": 2000,
+     "max_grade_pct": 6,
+     "direction_note": "Rises to an elevation of around 2,000 ft. Eastbound the descent is a 6% grade over about 4.1 miles dropping 1,161 ft with two runaway truck ramps, which are on the LEFT due to the terrain. Westbound - your direction - you climb that 6% face and then descend the western side, which drops 778 ft over four miles at a 5% grade",
+     "rv_restriction": "Truck speed limit 45 mph against a 55 mph general limit. A truck inspection and brake-adjustment station sits at the top of the eastbound downgrade",
+     "seasonal": "Not verified; winter ice on the plateau is a recognised hazard",
+     "severity": "hard",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Monteagle_Mountain"
+     ]
+    }
+   ],
+   "verdict": "Doable and the direction is in your favour - westbound you climb the 6% side and descend the gentler 5% side - but hold 45 mph on the descent, use the engine brake, and remember the escape ramps here are on the left, not the right."
+  },
+  {
+   "from": "boone-nc",
+   "to": "congaree",
+   "route": "(To Congaree: US-321 south to I-77 and Columbia; the Parkway warning still applies leaving Boone.) US-221/US-321 to I-40 west, or NC-105/NC-181 to US-70. The Blue Ridge Parkway between Blowing Rock and Asheville must NOT be used in the coach",
+   "passes": [
+    {
+     "name": "Blue Ridge Parkway, North Carolina section",
+     "elev_ft": null,
+     "max_grade_pct": null,
+     "direction_note": "25 of the Parkway's 26 tunnels are in North Carolina, and the stretch you would be tempted by - Blowing Rock to Asheville, including the Linn Cove Viaduct - runs straight into them",
+     "rv_restriction": "Lowest edgeline clearances are Big Witch at 11 ft 7 in and Lickstone Ridge at 11 ft 8 in; 'many, but not all' tunnels have a minimum vertical clearance of 14 ft 0 in at the edgeline striping. Crossing the centre line to use the higher crown clearance is illegal",
+     "seasonal": "NPS closes Parkway sections for ice and snow; a late-December crossing will very likely find gates closed",
+     "severity": "severe",
+     "sources": [
+      "https://www.nps.gov/blri/planyourvisit/tunnel-heights.htm"
+     ]
+    }
+   ],
+   "verdict": "Run the coach down US-321/I-40 and drive the Parkway in the pickup - with 11 ft 7 in edgeline clearances and a December closure risk, the Parkway is not an option for the coach in either dimension or season."
+  },
+  {
+   "from": "page-lake-powell",
+   "to": "zion",
+   "route": "(From Page: US-89 to Kanab joins this line.) AZ-64/US-89 north to Kanab, then UT-9 west - the Zion-Mount Carmel Tunnel is on this line",
+   "passes": [
+    {
+     "name": "Zion-Mount Carmel Tunnel (UT-9 / SR-9) - HARD SIZE RESTRICTION",
+     "elev_ft": null,
+     "max_grade_pct": null,
+     "direction_note": "UDOT posts the following limits for SR-9 through the tunnel: height 11 ft 4 in (3.45 m), width 7 ft 10 in (2.39 m), single vehicle length 35 ft 9 in (10.9 m), weight 50,000 lb, and combined vehicle/trailer length 50 ft (15.24 m) with the trailer not exceeding 26 ft from hitch to rear axle. Semi-trucks, hazardous materials, pedestrians and bicycles are prohibited entirely. A 40 ft coach exceeds the single-vehicle length limit on its own and is far over the 7 ft 10 in width and 11 ft 4 in height figures. The UDOT page also states that from 7 June 2026 permits are no longer available and oversized vehicles must use alternate routes around the park.",
+     "rv_restriction": "The rig cannot use the tunnel under any circumstances - approach Zion from the west via I-15 and UT-9 from La Verkin to Virgin instead",
+     "seasonal": "Open year round subject to escort/permit rules, which the source says end 7 June 2026",
+     "severity": "severe",
+     "sources": [
+      "https://zionarea.udot.utah.gov/road-restrictions-2/"
+     ]
+    }
+   ],
+   "verdict": "Reconsider the route - go Kanab to Hurricane via US-89/UT-59/AZ-389 or round via I-15 and approach Virgin from the west, because the coach physically cannot pass the Zion tunnel and there is no permit route after June 2026."
+  },
+  {
+   "from": "great-sand-dunes",
+   "to": "salida-co",
+   "route": "CO-150 / US-160 / CO-17 / US-285 north up the San Luis Valley",
+   "passes": [
+    {
+     "name": "Poncha Pass",
+     "elev_ft": 9010,
+     "max_grade_pct": null,
+     "direction_note": "Northbound this is a steady climb out of the San Luis Valley followed by a descent into Salida; US-285 crosses it connecting Alamosa with Salida. Grade percentage not found on an official source, so left null.",
+     "rv_restriction": "No posted length or weight restriction found",
+     "seasonal": "Open year round; no seasonal closure found in the sources checked. Early April arrival means snow is possible.",
+     "severity": "moderate",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Poncha_Pass"
+     ]
+    }
+   ],
+   "verdict": "Fine in the coach - Poncha is one of the gentler Colorado crossings, but plan it as a fair-weather day given the 3 April date."
+  },
+  {
+   "from": "buena-vista-co",
+   "to": "estes-rmnp",
+   "route": "(Leaving from Buena Vista.) US-285 north over South Park, then US-285/C-470 to Boulder and US-36 to Estes Park",
+   "passes": [
+    {
+     "name": "Trout Creek Pass",
+     "elev_ft": 9346,
+     "max_grade_pct": null,
+     "direction_note": "Climb east out of the Arkansas Valley near Buena Vista onto South Park. Carried by both US-24 and US-285. Note the summit sign is reported to be about 140 ft off the surveyed elevation.",
+     "rv_restriction": "No posted length limit found",
+     "seasonal": "Open year round; winter storms in April are routine at this elevation.",
+     "severity": "moderate",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Trout_Creek_Pass"
+     ]
+    },
+    {
+     "name": "Kenosha Pass",
+     "elev_ft": 9984,
+     "max_grade_pct": null,
+     "direction_note": "Eastbound descent off South Park down the North Fork South Platte valley on US-285. The long downhill toward Bailey/Conifer is the part to manage in a heavy coach - use the engine brake and low gear rather than the service brakes.",
+     "rv_restriction": "No posted length limit found",
+     "seasonal": "Open year round",
+     "severity": "hard",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Kenosha_Pass"
+     ]
+    }
+   ],
+   "verdict": "Doable but it is a genuine two-summit day with a long eastbound descent off Kenosha - drive it early, dry, and slow; do not be tempted onto I-70 over the Eisenhower Tunnel as an alternative without checking chain law first."
+  },
+  {
+   "from": "wind-river-ext",
+   "to": "twin-falls",
+   "route": "US-191 north to Hoback Junction, US-26/US-89 through the Snake River Canyon and Alpine, then US-26 to Idaho Falls and I-15/I-84",
+   "passes": [
+    {
+     "name": "Teton Pass (WY-22) - AVOID",
+     "elev_ft": null,
+     "max_grade_pct": null,
+     "direction_note": "The obvious-looking shortcut from Jackson west into Idaho. WYHP describes it as rising approximately 2,400 ft with steep grades, sharp curves and avalanche exposure. The exact summit elevation and grade percentage were not confirmed on a WYDOT/WYHP page, so both are null. This is the single worst place on the itinerary to take a 60 ft combination.",
+     "rv_restriction": "60,000 lb maximum gross vehicle weight at all times; no trailers of any kind allowed on the pass between 15 November and 1 April. WYDOT has also reduced the maximum posted truck speed on WYO 22 Teton Pass from 55 mph to 45 mph.",
+     "seasonal": "Open year round but chains may be required; trailer ban 15 Nov - 1 Apr",
+     "severity": "severe",
+     "sources": [
+      "https://whp.wyo.gov/commercial-carrier/mountain-road-information",
+      "https://www.dot.state.wy.us/news/wydot-has-revised-restrictions-on-teton-pass"
+     ]
+    },
+    {
+     "name": "Togwotee Pass (US-26/287) - reference only",
+     "elev_ft": 9655,
+     "max_grade_pct": null,
+     "direction_note": "Not on this leg but the other high crossing in the region; WYHP notes annual snowfall often exceeds 25 feet. Relevant if the Wind River stop is reached from or left toward Dubois.",
+     "rv_restriction": "No posted length limit found",
+     "seasonal": "Open year round with heavy snow",
+     "severity": "moderate",
+     "sources": [
+      "https://whp.wyo.gov/commercial-carrier/mountain-road-information"
+     ]
+    }
+   ],
+   "verdict": "The leg is fine provided you route the long way round via the Snake River Canyon and Alpine - do not put this rig over Teton Pass in either direction."
+  },
+  {
+   "from": "valdez",
+   "to": "palmer",
+   "route": "(Driven in REVERSE since the Dec 2026 re-plan — Valdez to Palmer; read the direction notes the other way round.) Glenn Highway (AK-1) east over Tahneta Pass and Eureka Summit to Glennallen, then Richardson Highway (AK-4) south over Thompson Pass and through Keystone Canyon",
+   "passes": [
+    {
+     "name": "Eureka Summit",
+     "elev_ft": 3322,
+     "max_grade_pct": null,
+     "direction_note": "3,322 ft on the Glenn Highway - the highest point on that road. Long, exposed, treeless approaches on both sides. Grade percentage not published by Alaska DOT, so null.",
+     "rv_restriction": "No posted length limit found",
+     "seasonal": "Open year round",
+     "severity": "moderate",
+     "sources": [
+      "https://themilepost.com/articles/the-10-highest-highway-passes-in-alaska/"
+     ]
+    },
+    {
+     "name": "Tahneta Pass",
+     "elev_ft": 3000,
+     "max_grade_pct": null,
+     "direction_note": "3,000 ft on the Glenn Highway, just west of Eureka Summit. Part of the same sustained climb.",
+     "rv_restriction": "No posted length limit found",
+     "seasonal": "Open year round",
+     "severity": "moderate",
+     "sources": [
+      "https://themilepost.com/articles/the-10-highest-highway-passes-in-alaska/"
+     ]
+    },
+    {
+     "name": "Thompson Pass",
+     "elev_ft": 2678,
+     "max_grade_pct": null,
+     "direction_note": "2,678 ft on the Richardson Highway. Southbound into Valdez this is the serious one: a sustained descent from the summit through Keystone Canyon to sea level in a short distance, in a corridor that is among the snowiest places in Alaska. Grade percentage not published on an Alaska DOT page, so left null rather than guessed.",
+     "rv_restriction": "No posted length limit found",
+     "seasonal": "Open year round but closes for avalanche control and severe weather; 10 August is not a concern",
+     "severity": "hard",
+     "sources": [
+      "https://themilepost.com/articles/the-10-highest-highway-passes-in-alaska/"
+     ]
+    }
+   ],
+   "verdict": "Doable but this is the hardest Alaska leg for brakes - the Thompson Pass descent into Valdez should be driven in low gear with the exhaust brake on from the summit, not managed on the service brakes."
+  },
+  {
+   "from": "jasper",
+   "to": "banff",
+   "route": "(Driven in REVERSE since the Dec 2026 re-plan — Jasper to Banff in late September; read the direction notes the other way round.) AB-1 to Lake Louise, then Highway 93 North (Icefields Parkway)",
+   "passes": [
+    {
+     "name": "Bow Summit",
+     "elev_ft": 6800,
+     "max_grade_pct": null,
+     "direction_note": "Bow Summit is 2,088 metres (6,800 feet) above sea level and is the highest point on the drive from Banff to Jasper. Grade percentage is not published in the official parkway planner, so null.",
+     "rv_restriction": "No posted length limit found",
+     "seasonal": "Open year round but subject to winter and shoulder-season closures; a 4 June crossing is normal",
+     "severity": "moderate",
+     "sources": [
+      "https://icefieldsparkway.com/assets/volumes/pdf/Icefields_Parkway_Planner_-_Downloadable_Doc.pdf"
+     ]
+    },
+    {
+     "name": "Sunwapta Pass",
+     "elev_ft": 6677,
+     "max_grade_pct": null,
+     "direction_note": "2,035 m / 6,677 ft, the second highest point on the Icefields Parkway, roughly 108 km southeast of Jasper. Northbound this is the descent past the Columbia Icefield toward the Sunwapta valley - the section known as the Big Bend. No official grade figure was found for the Big Bend, so it is null; treat it as the one place on the parkway to be in low gear.",
+     "rv_restriction": "No posted length limit found",
+     "seasonal": "Open year round with winter closures",
+     "severity": "hard",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sunwapta_Pass"
+     ]
+    }
+   ],
+   "verdict": "Fine in the coach and one of the best drives on the trip - the only planning item is fuel, since Saskatchewan River Crossing is the only service point on the 231 km / 144 mile parkway, so fill at Lake Louise before starting."
   }
  ]
 }

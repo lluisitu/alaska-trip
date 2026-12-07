@@ -3443,6 +3443,141 @@
      "howText": "Private park — call to book; no online window published."
     }
    ]
+  },
+  {
+   "stop": {
+    "id": "lone-pine",
+    "name": "Lone Pine, CA (Alabama Hills)",
+    "leg": "leg5",
+    "lat": 36.606,
+    "lng": -118.0629,
+    "nights": 1,
+    "arrive": "2027-12-27",
+    "depart": "2027-12-28",
+    "blurb": "Alabama Hills under the east face of the Sierra — rounded granite the colour of old bone with Mt Whitney standing 10,000ft above it. Every western you have ever seen was shot here.",
+    "note": "",
+    "alltrails": [
+     {
+      "name": "Mobius Arch Loop",
+      "uses": [
+       "hike"
+      ],
+      "note": "no AllTrails listing — official source"
+     }
+    ],
+    "offroad": [
+     {
+      "name": "Movie Road (Alabama Hills)",
+      "url": "https://www.blm.gov/visit/alabama-hills",
+      "distance": "about 6 miles of graded gravel looping off US-395 through the rock formations and back",
+      "difficulty": "not published as a grade. Graded dirt, no low range needed in dry conditions; the spurs off it get rougher",
+      "season": "NO CONFLICT. Open year-round at about 4,500 ft. The stop arrives 27 Dec 2027 — snow is uncommon this low, but a winter storm turns the graded dirt greasy and the spurs soft, so pick the day.",
+      "note": "Renamed from a vague plural to the one named route. BLM restricts vehicle and mountain-bike use to existing roads and trails — no cross-country driving in the Scenic Area, and the boulder fields are exactly where people are tempted. A free permit is needed to camp, not to drive; get it online, at the Eastern Sierra Interagency Visitor Center on US-395, or at the kiosks on Movie Road itself. BLM publishes a downloadable Movie Road brochure identifying the film locations, which is the point of the drive.",
+      "rig": "truck"
+     }
+    ],
+    "forum": "",
+    "camp": "Boulder Creek RV Resort or Portagee Joe CP, Lone Pine",
+    "activities": [
+     {
+      "name": "Mobius Arch Loop",
+      "detail": "Short walk to the arch that frames Mt Whitney — the classic Alabama Hills shot, best at sunrise.",
+      "entity": "Alabama Hills",
+      "links": [
+       {
+        "label": "Wikipedia — Alabama Hills",
+        "url": "https://en.wikipedia.org/wiki/Alabama_Hills"
+       }
+      ]
+     },
+     {
+      "name": "Museum of Western Film History",
+      "detail": "In town on US-395; 400+ films and series were shot in the Alabama Hills and the museum is the good kind of small.",
+      "entity": "Museum of Western Film History, Lone Pine",
+      "links": [
+       {
+        "label": "Wikipedia — Lone Pine, CA",
+        "url": "https://en.wikipedia.org/wiki/Lone_Pine%2C_California"
+       }
+      ]
+     },
+     {
+      "name": "Whitney Portal Road",
+      "detail": "Drive as far as the winter closure allows for the east-face view. The upper road is gated in winter — do not plan on reaching the trailhead.",
+      "entity": "Whitney Portal",
+      "links": [
+       {
+        "label": "Wikipedia — Whitney Portal, California",
+        "url": "https://en.wikipedia.org/wiki/Whitney_Portal%2C_California"
+       }
+      ]
+     }
+    ],
+    "nearbyTowns": [
+     {
+      "name": "Independence, CA",
+      "detail": "16 miles north; Manzanar National Historic Site sits between the two."
+     }
+    ],
+    "poi": [],
+    "weather": {
+     "flag": "orange",
+     "reason": "Late December in the Owens Valley at 3,700ft — cold nights, often below freezing, but usually dry and clear. Whitney Portal Road is gated above the winter closure."
+    },
+    "tempF": {
+     "avgMax": 56,
+     "avgMin": 31
+    },
+    "campResearch": {
+     "verdict": "Lone Pine replaces Bakersfield as the hop between Sequoia and Death Valley. It is a better night in every way: a real place rather than a parking stop, Alabama Hills on the doorstep for the truck, and — the actual reason — it puts Towne Pass at the start of a short morning instead of at the end of a 290-mile day. Book the in-town RV park rather than relying on dispersed BLM ground in holiday week.",
+     "paid_options": []
+    },
+    "scenicDrives": [
+     {
+      "name": "Movie Road, Alabama Hills",
+      "url": "https://www.blm.gov/visit/alabama-hills",
+      "note": "From the centre of Lone Pine, 2.7 mi west on Whitney Portal Road, then right onto Movie Road where the pavement ends. Graded gravel, about 6 mi through the rock maze past the western film locations before rejoining US-395; sources also describe a fuller 12 mi loop. BLM publishes a downloadable Movie Road brochure identifying the film sites. Congress designated the Alabama Hills a National Scenic Area in March 2019. Camping at designated sites needs the free Alabama Hills permit.",
+      "season": "No gate; usable year-round. Arrive 27 Dec 2027 — cold, low sun, which is the good light here. Graded gravel can wash after storms.",
+      "rig": "truck"
+     },
+     {
+      "name": "US-395 north through the Owens Valley",
+      "url": "https://bishopvisitor.com/itinerary/accessible-eastern-sierra-scenic-drives/",
+      "note": "The run up the middle of the Owens Valley with the Sierra crest on the left and the Inyo and White Mountains on the right. Caltrans has officially designated US-395 a state scenic highway from Fort Independence to Fort Springs Road in Inyo County, and again from the Inyo–Mono county line to south of Walker — the whole 200 mi is not uniformly designated. No single official byway page exists, so the Bishop visitor bureau's scenic-drives itinerary is the best available link.",
+      "season": "Open year-round as a primary route. Arrive 27 Dec 2027 — winter storms bring chain controls and closures on 395; check Caltrans before a long day north.",
+      "rig": "truck"
+     }
+    ],
+    "holidayEvents": [],
+    "campNotes": [
+     {
+      "t": "Replaces the old Bakersfield logistics night. Bakersfield split the drive but not the hard part — <b>the real hazard is Towne Pass</b>, 17 continuous miles of descent at up to 9% on westbound CA-190 into Death Valley.",
+      "k": "general"
+     },
+     {
+      "t": "From Lone Pine the pass comes at the start of a short morning with a rested driver and cold brakes, which is the whole point of stopping here rather than in the Central Valley.",
+      "k": "general"
+     },
+     {
+      "t": "Alabama Hills dispersed camping exists but is better scouted in the truck first; the two in-town options are the reliable choice for a 40ft coach at Christmas week.",
+      "k": "rig"
+     }
+    ],
+    "tz": "America/Los_Angeles"
+   },
+   "parked": {
+    "when": "2026-12-06",
+    "why": "One night broke the 2-3 night minimum; the Eastern Sierra stay at Bishop now covers the Alabama Hills as a day trip.",
+    "whereNext": "Alabama Hills day trip from bishop-eastern-sierra.",
+    "wasArrive": "2027-12-27",
+    "wasDepart": "2027-12-28",
+    "wasNights": 1,
+    "wasLeg": "leg5",
+    "wasTrip": "main"
+   },
+   "highlights": [],
+   "issues": [],
+   "bookings": []
   }
  ]
 }
